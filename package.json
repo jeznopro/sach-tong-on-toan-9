@@ -1,0 +1,20 @@
+{
+  "name": "sach-tong-on-toan-9",
+  "version": "1.0.0",
+  "description": "Sách Tổng Ôn Toán 9 – Tập 1 (Bàn Học Tương Tác & Hệ thống Nộp bài, Đáp án Giáo viên)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.6",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.7.1",
+    "jsonwebtoken": "^9.0.3"
+  }
+}

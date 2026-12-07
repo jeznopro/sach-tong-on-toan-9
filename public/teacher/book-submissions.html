@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài nộp Sách Tổng Ôn 9 & Kho Đáp án (Giáo viên)</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/toast.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <style>
+    .tab-bar {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      padding: 10px 18px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-color, #e2e8f0);
+      background: #fff;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      color: #475569;
+      transition: all 0.15s ease;
+    }
+    .tab-btn.active {
+      background: #2563eb;
+      color: #fff;
+      border-color: #2563eb;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.25);
+    }
+    .filter-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+      background: #f8fafc;
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+    }
+    .q-review-card {
+      background: #fff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 14px;
+    }
+    .q-review-card.ok { border-left: 5px solid #16a34a; }
+    .q-review-card.bad { border-left: 5px solid #dc2626; }
+    .q-review-card.essay { border-left: 5px solid #2563eb; }
+    .stu-ans-box {
+      margin-top: 10px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+    }
+    .stu-img-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .stu-img-thumb {
+      width: 140px;
+      height: 110px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid #94a3b8;
+      cursor: zoom-in;
+      background: #fff;
+    }
+    .official-sol-box {
+      margin-top: 10px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: #fefce8;
+      border: 1px dashed #ca8a04;
+    }
+    .q-book-img {
+      max-width: 100%;
+      max-height: 280px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      margin: 8px 0;
+      display: block;
+      background: #fff;
+      cursor: zoom-in;
+    }
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 9999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+    .badge-ok { background: #dcfce7; color: #166534; }
+    .badge-bad { background: #fee2e2; color: #991b1b; }
+    .badge-wait { background: #fef3c7; color: #92400e; }
+    .badge-info { background: #dbeafe; color: #1e40af; }
+
+    .lightbox-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.85);
+      z-index: 99999;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .lightbox-overlay.open { display: flex; }
+    .lightbox-overlay img {
+      max-width: 95vw;
+      max-height: 90vh;
+      border-radius: 10px;
+      background: #fff;
+      padding: 6px;
+    }
+    .subparts-grid { display: grid; gap: 6px 14px; margin: 8px 0; }
+    .subparts-grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .subparts-grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .subpart-item { padding: 5px 8px; background: #f8fafc; border-radius: 6px; border: 1px solid #e2e8f0; }
+
+    @media (max-width: 768px) {
+      .subparts-grid.cols-2, .subparts-grid.cols-3 { grid-template-columns: 1fr; }
+    }
+    @media print {
+      .navbar, .page-header, .tab-bar, .filter-bar, .no-print { display: none !important; }
+      body, .main-wrapper { background: #fff !important; margin: 0 !important; padding: 0 !important; }
+      .q-review-card { break-inside: avoid; border: 1px solid #cbd5e1; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="https://n-thi-v-o-10.vercel.app/teacher/index.html" target="_blank" rel="noopener" class="nav-brand">
+        <div class="brand-logo">∑</div>
+        <div class="brand-text">
+          <h1>TOÁN THCS</h1>
+          <p>Cổng Giáo Viên</p>
+        </div>
+      </a>
+
+      <button class="mobile-toggle" aria-label="Menu">&#9776;</button>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="https://n-thi-v-o-10.vercel.app/teacher/index.html" target="_blank" rel="noopener" class="nav-link"><span class="nav-icon">📊</span><span class="nav-text">Tổng quan</span></a></li>
+          <li><a href="https://n-thi-v-o-10.vercel.app/teacher/classes.html" target="_blank" rel="noopener" class="nav-link"><span class="nav-icon">👥</span><span class="nav-text">Lớp & Học sinh</span></a></li>
+          <li><a href="https://n-thi-v-o-10.vercel.app/teacher/assignments.html" target="_blank" rel="noopener" class="nav-link"><span class="nav-icon">📝</span><span class="nav-text">Quản lý bài tập</span></a></li>
+          <li><a href="https://n-thi-v-o-10.vercel.app/teacher/lessons.html" target="_blank" rel="noopener" class="nav-link"><span class="nav-icon">📖</span><span class="nav-text">Bài giảng lý thuyết</span></a></li>
+          <li><a href="/" class="nav-link"><span class="nav-icon">📚</span><span class="nav-text">Sách Tổng Ôn 9</span></a></li>
+          <li><a href="/teacher/book-submissions.html" class="nav-link active"><span class="nav-icon">📥</span><span class="nav-text">Bài nộp Sách 9</span></a></li>
+          <li><a href="https://n-thi-v-o-10.vercel.app/teacher/logs.html" target="_blank" rel="noopener" class="nav-link"><span class="nav-icon">📜</span><span class="nav-text">Nhật ký</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-user">
+        <div class="user-badge">
+          <div class="user-avatar">GV</div>
+          <div class="user-info">
+            <span class="user-name">Giáo viên</span>
+            <span class="user-role">Giáo viên Toán</span>
+          </div>
+        </div>
+        <button id="logout-btn" class="btn btn-secondary btn-sm" title="Đăng xuất" aria-label="Đăng xuất">🚪</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrapper">
+    <div class="page-header">
+      <div class="page-title">
+        <h2>📥 Bài nộp Sách Tổng Ôn 9 &amp; Kho Đáp án Chi tiết</h2>
+        <p>Xem bài giải tự luận + ảnh học sinh đã gửi và tra cứu/chỉnh sửa bộ đáp án 2.139 câu (chỉ Giáo viên xem)</p>
+      </div>
+      <div class="page-actions" style="display:flex; gap:8px; flex-wrap:wrap;">
+        <a href="/" class="btn btn-secondary">📚 Mở Sách Tổng Ôn</a>
+      </div>
+    </div>
+
+    <div class="tab-bar">
+      <button type="button" class="tab-btn active" id="tab-btn-subs" onclick="switchTab('subs')">📥 Bài học sinh đã nộp</button>
+      <button type="button" class="tab-btn" id="tab-btn-keys" onclick="switchTab('keys')">🔑 Kho Đáp án &amp; Lời giải chi tiết (2.139 câu)</button>
+    </div>
+
+    <!-- TAB 1: DANH SÁCH BÀI NỘP CỦA HỌC SINH -->
+    <section id="panel-subs">
+      <div class="card">
+        <div class="card-body">
+          <div class="filter-bar">
+            <div>
+              <label class="form-label" style="font-size:0.82rem;">Chương</label>
+              <select id="sub-filter-chapter" class="form-control" onchange="loadTeacherSubmissions()">
+                <option value="">Tất cả các chương</option>
+                <option value="0">Chương 0. Ôn tập lớp 8</option>
+                <option value="1">Chương 1. PT & BPT bậc nhất</option>
+                <option value="2">Chương 2. Hệ PT bậc nhất 2 ẩn</option>
+                <option value="3">Chương 3. Giải bài toán lập HPT</option>
+                <option value="4">Chương 4. Căn bậc hai & ba</option>
+                <option value="5">Chương 5. Hệ thức lượng △ vuông</option>
+                <option value="6">Chương 6. Đường tròn</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label" style="font-size:0.82rem;">Lớp học</label>
+              <select id="sub-filter-class" class="form-control" onchange="loadTeacherSubmissions()">
+                <option value="">Tất cả lớp</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label" style="font-size:0.82rem;">Trạng thái nhận xét</label>
+              <select id="sub-filter-status" class="form-control" onchange="loadTeacherSubmissions()">
+                <option value="all">Tất cả</option>
+                <option value="pending">⏳ Chưa nhận xét</option>
+                <option value="reviewed">✅ Đã nhận xét</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label" style="font-size:0.82rem;">Tìm học sinh / tên bài</label>
+              <input type="text" id="sub-filter-search" class="form-control" placeholder="Nhập tên học sinh hoặc bài..." oninput="debounceSubLoad()">
+            </div>
+          </div>
+
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Học sinh</th>
+                  <th>Lớp</th>
+                  <th>Đoạn / Bài trong sách</th>
+                  <th>Tự chấm (Đúng/Tổng)</th>
+                  <th>Tự luận &amp; Ảnh gửi GV</th>
+                  <th>Thời gian nộp</th>
+                  <th>Nhận xét GV</th>
+                  <th style="text-align:right;">Thao tác</th>
+                </tr>
+              </thead>
+              <tbody id="submissions-tbody">
+                <tr><td colspan="8" style="text-align:center; padding:24px; color:#64748b;">Đang tải danh sách bài nộp...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: KHO ĐÁP ÁN & LỜI GIẢI CHI TIẾT (CHỈ GV) -->
+    <section id="panel-keys" style="display:none;">
+      <div class="card">
+        <div class="card-body">
+          <div class="filter-bar no-print">
+            <div>
+              <label class="form-label" style="font-size:0.82rem;">Chọn Chương</label>
+              <select id="key-chapter-select" class="form-control" onchange="onKeyChapterChange()">
+                <option value="0">Chương 0. Ôn tập kiến thức lớp 8 (96 câu)</option>
+                <option value="1">Chương 1. Phương trình & BPT bậc nhất (445 câu)</option>
+                <option value="2">Chương 2. PT & Hệ PT bậc nhất hai ẩn (220 câu)</option>
+                <option value="3">Chương 3. Giải bài toán lập HPT (398 câu)</option>
+                <option value="4">Chương 4. Căn bậc hai & căn bậc ba (392 câu)</option>
+                <option value="5">Chương 5. Hệ thức lượng trong tam giác vuông (229 câu)</option>
+                <option value="6">Chương 6. Đường tròn (359 câu)</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label" style="font-size:0.82rem;">Chọn Bài tập</label>
+              <select id="key-ex-select" class="form-control" onchange="renderKeyCatalog()"></select>
+            </div>
+            <div>
+              <label class="form-label" style="font-size:0.82rem;">Lọc loại câu</label>
+              <select id="key-type-select" class="form-control" onchange="renderKeyCatalog()">
+                <option value="all">Tất cả câu</option>
+                <option value="objective">Chỉ câu tự chấm (TN / Đ-S / Điền số)</option>
+                <option value="essay">Chỉ câu Tự luận</option>
+                <option value="imgcheck">⚠️ Câu có hình vẽ cần lưu ý</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label" style="font-size:0.82rem;">Tìm nhanh câu / ID</label>
+              <input type="text" id="key-search-input" class="form-control" placeholder="Tìm đề bài, đáp số, ID..." oninput="renderKeyCatalog()">
+            </div>
+          </div>
+
+          <div class="no-print" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:14px;">
+            <span id="key-stats-label" style="font-size:0.88rem; font-weight:700; color:#475569;">Đang nạp dữ liệu...</span>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="window.print()">🖨️ In / Xuất PDF bài đang xem</button>
+          </div>
+
+          <div id="key-catalog-container"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL XEM CHI TIẾT BÀI NỘP & NHẬN XÉT -->
+  <div id="modal-sub-detail" class="custom-modal-overlay">
+    <div class="custom-modal" style="max-width:960px; width:96%;">
+      <div class="custom-modal-header">
+        <h3 class="custom-modal-title" id="detail-modal-title">Chi tiết bài nộp Sách Tổng Ôn</h3>
+        <button class="toast-close" onclick="closeModal('modal-sub-detail')">&times;</button>
+      </div>
+      <div class="custom-modal-body" style="max-height:78vh; overflow-y:auto;">
+        <div id="detail-header-info" style="background:#f8fafc; padding:14px; border-radius:10px; border:1px solid #e2e8f0; margin-bottom:14px;"></div>
+
+        <!-- Form chấm nhận xét của GV -->
+        <div style="background:#fffbeb; border:1.5px solid #f59e0b; border-radius:10px; padding:14px; margin-bottom:16px;">
+          <strong style="display:block; margin-bottom:8px;">👩‍🏫 Điểm &amp; Nhận xét của Giáo viên gửi cho học sinh:</strong>
+          <div style="display:grid; grid-template-columns: 140px 1fr auto; gap:10px; align-items:end;">
+            <div>
+              <label class="form-label" style="font-size:0.8rem;">Điểm (0–10, tùy chọn)</label>
+              <input type="number" step="0.25" min="0" max="10" id="review-score-input" class="form-control" placeholder="VD: 8.5">
+            </div>
+            <div>
+              <label class="form-label" style="font-size:0.8rem;">Lời nhận xét / Góp ý bài giải</label>
+              <input type="text" id="review-feedback-input" class="form-control" placeholder="VD: Câu 5 làm tốt, chú ý điều kiện xác định ở câu 7...">
+            </div>
+            <button type="button" class="btn btn-primary" onclick="saveSubmissionReview()">💾 Lưu nhận xét</button>
+          </div>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+          <strong>📋 Chi tiết từng câu hỏi:</strong>
+          <select id="detail-q-filter" class="form-control" style="width:auto;" onchange="renderDetailQuestions()">
+            <option value="all">Hiện tất cả các câu</option>
+            <option value="work">Chỉ câu học sinh có bài giải / đã chọn</option>
+            <option value="essay">Chỉ các câu Tự luận</option>
+            <option value="wrong">Chỉ các câu làm Sai</option>
+          </select>
+        </div>
+
+        <div id="detail-questions-list"></div>
+      </div>
+      <div class="custom-modal-footer">
+        <button type="button" class="btn btn-secondary" onclick="closeModal('modal-sub-detail')">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL CHỈNH SỬA ĐÁP ÁN CHUẨN (CHỈ GV) -->
+  <div id="modal-edit-key" class="custom-modal-overlay">
+    <div class="custom-modal" style="max-width:680px; width:95%;">
+      <div class="custom-modal-header">
+        <h3 class="custom-modal-title">✏️ Chỉnh sửa Đáp án &amp; Lời giải chi tiết</h3>
+        <button class="toast-close" onclick="closeModal('modal-edit-key')">&times;</button>
+      </div>
+      <div class="custom-modal-body">
+        <div id="edit-key-qinfo" style="font-size:0.85rem; color:#64748b; margin-bottom:10px;"></div>
+        <div class="form-group">
+          <label class="form-label">Đáp án chấm tự động (A/B/C/D, đáp số, hoặc JSON Đúng/Sai)</label>
+          <input type="text" id="edit-key-correct" class="form-control" placeholder='VD: B hoặc {"1":"T","2":"F"} hoặc 5'>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Đáp số / Kết luận ngắn</label>
+          <input type="text" id="edit-key-short" class="form-control" placeholder="VD: B hoặc x = 2">
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label">Lời giải chi tiết (hỗ trợ KaTeX $...$)</label>
+          <textarea id="edit-key-sol" class="form-control" rows="7"></textarea>
+        </div>
+      </div>
+      <div class="custom-modal-footer">
+        <button type="button" class="btn btn-secondary" onclick="closeModal('modal-edit-key')">Hủy</button>
+        <button type="button" class="btn btn-primary" onclick="saveKeyOverride()">💾 Lưu cập nhật</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="lightbox-overlay" id="lightbox-overlay" onclick="this.classList.remove('open')">
+    <img id="lightbox-img" src="" alt="Phóng to ảnh">
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/common.js"></script>
+  <script>
+    const pageState = {
+      manifest: null,
+      bookChapters: {},
+      teacherAnswers: {},
+      submissionsList: [],
+      currentDetail: null,
+      editingKey: null,
+      subSearchTimer: null
+    };
+
+    function openModal(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.add('active');
+    }
+
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.remove('active');
+    }
+
+    function openLightbox(src) {
+      const ov = document.getElementById('lightbox-overlay');
+      const im = document.getElementById('lightbox-img');
+      if (ov && im) { im.src = src; ov.classList.add('open'); }
+    }
+
+    function fixBookImgSrcs(html) {
+      if (!html) return '';
+      return String(html).replace(/src="(images\/[^"]+)"/g, 'src="/book/$1"');
+    }
+
+    function renderKaTeXInEl(el) {
+      if (!el || typeof renderMathInElement !== 'function') return;
+      try {
+        renderMathInElement(el, {
+          delimiters: [
+            { left: '$$', right: '$$', display: true },
+            { left: '$', right: '$', display: false },
+            { left: '\\(', right: '\\)', display: false },
+            { left: '\\[', right: '\\]', display: true }
+          ],
+          throwOnError: false
+        });
+      } catch (e) {}
+    }
+
+    function renderQuestionStem(q) {
+      if (!q) return '';
+      const blocksHtml = (q.stemBlocks || []).map(b => {
+        if (b.type === 'p') return `<div style="margin-bottom:6px;">${fixBookImgSrcs(b.html)}</div>`;
+        if (b.type === 'img') return `<img class="q-book-img" src="/book/${escapeHtml(b.src)}" onclick="openLightbox(this.src)">`;
+        if (b.type === 'subparts') {
+          const colsClass = b.cols >= 3 ? 'cols-3' : (b.cols === 2 ? 'cols-2' : '');
+          return `<div class="subparts-grid ${colsClass}">` +
+            b.items.map(it => `<div class="subpart-item"><strong>${escapeHtml(it.label)}</strong> ${fixBookImgSrcs(it.html)}</div>`).join('') +
+            `</div>`;
+        }
+        if (b.type === 'table') {
+          return `<div style="overflow-x:auto; margin:6px 0;"><table class="data-table" style="font-size:0.88rem;">` +
+            b.rows.map(r => `<tr>${r.map(c => `<td>${fixBookImgSrcs(c)}</td>`).join('')}</tr>`).join('') +
+            `</table></div>`;
+        }
+        return '';
+      }).join('');
+      const sideImgHtml = q.sideImage ? `<img class="q-book-img" src="/book/${escapeHtml(q.sideImage)}" onclick="openLightbox(this.src)">` : '';
+      let extraHtml = '';
+      if (q.choices) {
+        extraHtml = `<div style="margin-top:6px; font-size:0.9rem; color:#334155;">` +
+          q.choices.map(c => `<span style="margin-right:16px;"><strong>${escapeHtml(c.key)}.</strong> ${c.html}</span>`).join('') + `</div>`;
+      } else if (q.tfRows) {
+        extraHtml = `<ul style="margin:6px 0 0 18px; font-size:0.9rem;">` +
+          q.tfRows.map(r => `<li>${r.html}</li>`).join('') + `</ul>`;
+      }
+      return blocksHtml + sideImgHtml + extraHtml;
+    }
+
+    function switchTab(tab) {
+      document.getElementById('panel-subs').style.display = tab === 'subs' ? 'block' : 'none';
+      document.getElementById('panel-keys').style.display = tab === 'keys' ? 'block' : 'none';
+      document.getElementById('tab-btn-subs').classList.toggle('active', tab === 'subs');
+      document.getElementById('tab-btn-keys').classList.toggle('active', tab === 'keys');
+      if (tab === 'keys') {
+        onKeyChapterChange();
+      }
+    }
+
+    function debounceSubLoad() {
+      clearTimeout(pageState.subSearchTimer);
+      pageState.subSearchTimer = setTimeout(loadTeacherSubmissions, 250);
+    }
+
+    async function loadClassesFilter() {
+      try {
+        const res = await apiRequest('/api/classes');
+        const sel = document.getElementById('sub-filter-class');
+        if (sel && Array.isArray(res.classes)) {
+          sel.innerHTML = '<option value="">Tất cả lớp</option>' +
+            res.classes.map(c => `<option value="${c.id}">${escapeHtml(c.name)} (${escapeHtml(c.code)})</option>`).join('');
+        }
+      } catch (e) {}
+    }
+
+    async function loadTeacherSubmissions() {
+      const ch = document.getElementById('sub-filter-chapter').value;
+      const cls = document.getElementById('sub-filter-class').value;
+      const status = document.getElementById('sub-filter-status').value;
+      const q = document.getElementById('sub-filter-search').value.trim();
+
+      const params = new URLSearchParams({ bookId: 'toan9_tap1' });
+      if (ch !== '') params.set('chapterIdx', ch);
+      if (cls !== '') params.set('classId', cls);
+      if (status) params.set('reviewStatus', status);
+      if (q) params.set('q', q);
+
+      const tbody = document.getElementById('submissions-tbody');
+      try {
+        const res = await apiRequest('/api/book/teacher/submissions?' + params.toString());
+        pageState.submissionsList = res.submissions || [];
+        if (pageState.submissionsList.length === 0) {
+          tbody.innerHTML = '<tr><td colspan="8" style="text-align:center; padding:28px; color:#64748b;">Chưa có học sinh nào nộp bài trong Sách Tổng Ôn khớp bộ lọc này.</td></tr>';
+          return;
+        }
+        tbody.innerHTML = pageState.submissionsList.map(s => {
+          const autoBadge = s.autoTotal > 0
+            ? `<span class="badge-pill badge-ok">✅ ${s.autoCorrect}/${s.autoTotal}</span>`
+            : `<span style="color:#94a3b8; font-size:0.84rem;">Không có TN</span>`;
+          const essayInfo = `<span>📝 ${s.essayAnswered}/${s.essayCount} câu</span>` +
+            (s.imageCount > 0 ? ` <span class="badge-pill badge-info">🖼️ ${s.imageCount} ảnh</span>` : '');
+          const revBadge = s.teacherReviewedAt
+            ? `<span class="badge-pill badge-ok">${s.teacherScore !== null && s.teacherScore !== undefined ? s.teacherScore + 'đ · ' : ''}Đã nhận xét</span>`
+            : `<span class="badge-pill badge-wait">Chờ GV xem</span>`;
+          return `
+            <tr>
+              <td>
+                <strong>${escapeHtml(s.studentName)}</strong>
+                <div style="font-size:0.78rem; color:#64748b;">@${escapeHtml(s.studentUsername)}</div>
+              </td>
+              <td>${escapeHtml(s.classNames)}</td>
+              <td>
+                <div style="font-weight:600;">${escapeHtml(s.exerciseTitle || s.exerciseId)}</div>
+                <div style="font-size:0.76rem; color:#64748b;">Chương ${s.chapterIdx}</div>
+              </td>
+              <td>${autoBadge}</td>
+              <td>${essayInfo}</td>
+              <td style="font-size:0.84rem;">${formatDateTime(s.submittedAt)}</td>
+              <td>${revBadge}</td>
+              <td style="text-align:right;">
+                <button type="button" class="btn btn-primary btn-sm" onclick="openSubmissionDetail(${s.id})">👁️ Xem bài &amp; Chấm</button>
+              </td>
+            </tr>
+          `;
+        }).join('');
+      } catch (err) {
+        tbody.innerHTML = `<tr><td colspan="8" style="text-align:center; padding:24px; color:#dc2626;">Lỗi tải dữ liệu: ${escapeHtml(err.message)}</td></tr>`;
+      }
+    }
+
+    async function openSubmissionDetail(subId) {
+      try {
+        const res = await apiRequest(`/api/book/teacher/submissions/${subId}`);
+        pageState.currentDetail = res;
+        const s = res.submission;
+
+        document.getElementById('detail-modal-title').textContent = `📥 Bài nộp của ${s.studentName} — ${s.exerciseTitle}`;
+        document.getElementById('detail-header-info').innerHTML = `
+          <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+            <div>
+              <strong>Học sinh:</strong> ${escapeHtml(s.studentName)} (@${escapeHtml(s.studentUsername)}) · <strong>Lớp:</strong> ${escapeHtml(s.classNames)}<br>
+              <strong>Thời gian nộp:</strong> ${formatDateTime(s.submittedAt)}
+            </div>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+              ${s.autoTotal > 0 ? `<span class="badge-pill badge-ok">Tự chấm: ${s.autoCorrect}/${s.autoTotal} câu đúng</span>` : ''}
+              <span class="badge-pill badge-info">Tự luận đã làm: ${s.essayAnswered}/${s.essayCount} câu</span>
+            </div>
+          </div>
+        `;
+        document.getElementById('review-score-input').value = s.teacherScore !== null && s.teacherScore !== undefined ? s.teacherScore : '';
+        document.getElementById('review-feedback-input').value = s.teacherFeedback || '';
+
+        renderDetailQuestions();
+        openModal('modal-sub-detail');
+      } catch (err) {
+        showToast('Không tải được chi tiết bài nộp: ' + err.message, 'error');
+      }
+    }
+
+    function renderDetailQuestions() {
+      const container = document.getElementById('detail-questions-list');
+      const detail = pageState.currentDetail;
+      if (!detail || !detail.exercise) {
+        container.innerHTML = '<p style="color:#64748b;">Không có dữ liệu câu hỏi.</p>';
+        return;
+      }
+
+      const filter = document.getElementById('detail-q-filter').value;
+      const s = detail.submission;
+      const officialMap = detail.officialAnswers || {};
+      const questions = detail.exercise.questions || [];
+
+      const filtered = questions.filter(q => {
+        const qAns = (s.answers && s.answers[q.id]) || {};
+        const qg = (s.grading && s.grading[q.id]) || null;
+        const hasWork = Boolean(qAns.choice || qAns.fill || (qAns.essay || '').trim() || (qAns.images && qAns.images.length) || (qAns.tf && Object.keys(qAns.tf).length) || (qAns.checks && Object.keys(qAns.checks).length));
+        if (filter === 'work') return hasWork;
+        if (filter === 'essay') return q.type === 'essay';
+        if (filter === 'wrong') return qg && qg.isCorrect === false;
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = '<p style="text-align:center; padding:24px; color:#64748b;">Không có câu nào khớp bộ lọc này.</p>';
+        return;
+      }
+
+      container.innerHTML = filtered.map(q => {
+        const qAns = (s.answers && s.answers[q.id]) || {};
+        const qg = (s.grading && s.grading[q.id]) || null;
+        const off = officialMap[q.id] || {};
+
+        let cardCls = 'essay';
+        let statusTag = '<span class="badge-pill badge-info">Tự luận</span>';
+        if (q.type !== 'essay' && qg) {
+          if (qg.isCorrect === true) { cardCls = 'ok'; statusTag = '<span class="badge-pill badge-ok">✅ Đúng</span>'; }
+          else if (qg.isCorrect === false) { cardCls = 'bad'; statusTag = '<span class="badge-pill badge-bad">❌ Sai</span>'; }
+          else { statusTag = '<span class="badge-pill badge-wait">Chưa chấm</span>'; }
+        }
+
+        let stuChoiceLine = '';
+        if (q.type === 'mcq') stuChoiceLine = `<strong>Học sinh chọn:</strong> ${escapeHtml(qAns.choice || '(Bỏ trống)')} ${off.correctAnswer ? ` · <strong>Đáp án đúng:</strong> ${escapeHtml(off.correctAnswer)}` : ''}`;
+        if (q.type === 'fill') stuChoiceLine = `<strong>Học sinh điền:</strong> ${escapeHtml(qAns.fill || '(Bỏ trống)')} ${off.correctAnswer ? ` · <strong>Đáp số đúng:</strong> ${escapeHtml(String(off.correctAnswer))}` : ''}`;
+        if (q.type === 'tf' && q.tfRows) {
+          stuChoiceLine = `<strong>Trả lời Đúng/Sai:</strong> ` + q.tfRows.map(r => {
+            const v = qAns.tf?.[r.key];
+            const exp = off.correctAnswer?.[r.key];
+            return `${r.key}: ${v || '—'}${exp ? ` (Chuẩn: ${exp})` : ''}`;
+          }).join(' | ');
+        }
+        if (q.type === 'checklist' && q.checklistItems) {
+          stuChoiceLine = `<strong>Trả lời Đ/S:</strong> ` + q.checklistItems.map(it => {
+            const v = qAns.checks?.[it.key];
+            const exp = off.correctAnswer?.[it.key];
+            return `${it.key}: ${v || '—'}${exp ? ` (Chuẩn: ${exp})` : ''}`;
+          }).join(' | ');
+        }
+
+        const imgs = Array.isArray(qAns.images) ? qAns.images : [];
+        const imgsHtml = imgs.length > 0
+          ? `<div class="stu-img-grid">${imgs.map(im => `<img class="stu-img-thumb" src="${escapeHtml(im.dataUrl)}" onclick="openLightbox(this.src)" title="Bấm để phóng to">`).join('')}</div>`
+          : '';
+        const essayHtml = (qAns.essay || '').trim()
+          ? `<div style="margin-top:6px;">${formatMathAndMarkdown(qAns.essay)}</div>`
+          : (q.type === 'essay' && imgs.length === 0 ? '<div style="color:#64748b; font-style:italic;">(Học sinh chưa ghi/chụp bài giải câu này)</div>' : '');
+
+        return `
+          <div class="q-review-card ${cardCls}">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
+              <div><strong>${escapeHtml(q.label)}</strong> ${q.qid ? `<span style="color:#64748b; font-size:0.8rem;">(ID ${escapeHtml(q.qid)})</span>` : ''}</div>
+              ${statusTag}
+            </div>
+            <div>${renderQuestionStem(q)}</div>
+
+            <div class="stu-ans-box">
+              ${stuChoiceLine ? `<div style="margin-bottom:4px;">${stuChoiceLine}</div>` : ''}
+              ${essayHtml}
+              ${imgsHtml}
+            </div>
+
+            <details class="official-sol-box">
+              <summary style="cursor:pointer; font-weight:700; display:flex; justify-content:space-between; align-items:center;">
+                <span>🔑 Đáp án &amp; Lời giải chi tiết chuẩn (Chỉ Giáo viên)${off.shortAnswer ? ' — Đáp số: ' + escapeHtml(off.shortAnswer) : ''}</span>
+              </summary>
+              <div style="margin-top:8px;">
+                ${off.solution ? formatMathAndMarkdown(off.solution) : '<span style="color:#64748b;">Chưa có lời giải cho câu này.</span>'}
+                <div style="margin-top:8px;">
+                  <button type="button" class="btn btn-secondary btn-sm" onclick="openEditKeyModal(${s.chapterIdx}, '${q.id}', '${escapeHtml(q.label)}')">✏️ Sửa đáp án câu này</button>
+                </div>
+              </div>
+            </details>
+          </div>
+        `;
+      }).join('');
+
+      renderKaTeXInEl(container);
+    }
+
+    async function saveSubmissionReview() {
+      const detail = pageState.currentDetail;
+      if (!detail || !detail.submission) return;
+      const scoreVal = document.getElementById('review-score-input').value.trim();
+      const fbVal = document.getElementById('review-feedback-input').value.trim();
+      try {
+        const res = await apiRequest(`/api/book/teacher/submissions/${detail.submission.id}/review`, {
+          method: 'PUT',
+          body: JSON.stringify({
+            teacherScore: scoreVal === '' ? null : Number(scoreVal),
+            teacherFeedback: fbVal
+          })
+        });
+        detail.submission.teacherScore = res.review.teacherScore;
+        detail.submission.teacherFeedback = res.review.teacherFeedback;
+        detail.submission.teacherReviewedAt = res.review.teacherReviewedAt;
+        showToast('Đã lưu điểm và nhận xét cho học sinh!', 'success');
+        loadTeacherSubmissions();
+      } catch (err) {
+        showToast('Lỗi lưu nhận xét: ' + err.message, 'error');
+      }
+    }
+
+    // TAB 2: KHO ĐÁP ÁN & LỜI GIẢI CHI TIẾT
+    async function ensureBookChapterAndAnswers(chIdx) {
+      if (!pageState.bookChapters[chIdx]) {
+        const r = await fetch(`/book/data/ch${chIdx}.json`);
+        pageState.bookChapters[chIdx] = await r.json();
+      }
+      if (!pageState.teacherAnswers[chIdx]) {
+        const aRes = await apiRequest(`/api/book/teacher/answers/${chIdx}?bookId=toan9_tap1`);
+        pageState.teacherAnswers[chIdx] = aRes.answers || {};
+      }
+    }
+
+    async function onKeyChapterChange() {
+      const chIdx = Number(document.getElementById('key-chapter-select').value);
+      const exSel = document.getElementById('key-ex-select');
+      document.getElementById('key-catalog-container').innerHTML = '<p style="color:#64748b;">Đang tải đáp án chương ' + chIdx + '...</p>';
+      try {
+        await ensureBookChapterAndAnswers(chIdx);
+        const chData = pageState.bookChapters[chIdx];
+        const chManifest = pageState.manifest?.chapters?.find(c => c.chapterIdx === chIdx);
+
+        const options = ['<option value="all">-- Tất cả bài trong chương --</option>'];
+        if (chManifest && chManifest.topics) {
+          for (const tp of chManifest.topics) {
+            for (const exM of tp.exercises) {
+              if (!exM.isOnlineIdOnly) {
+                options.push(`<option value="${exM.id}">${escapeHtml(tp.title)} — ${escapeHtml(exM.title)} (${exM.questionCount} câu)</option>`);
+              }
+            }
+          }
+        }
+        exSel.innerHTML = options.join('');
+        renderKeyCatalog();
+      } catch (err) {
+        document.getElementById('key-catalog-container').innerHTML = `<p style="color:#dc2626;">Lỗi tải đáp án: ${escapeHtml(err.message)}</p>`;
+      }
+    }
+
+    function renderKeyCatalog() {
+      const chIdx = Number(document.getElementById('key-chapter-select').value);
+      const exFilter = document.getElementById('key-ex-select').value;
+      const typeFilter = document.getElementById('key-type-select').value;
+      const qText = document.getElementById('key-search-input').value.trim().toLowerCase();
+
+      const chData = pageState.bookChapters[chIdx];
+      const ansMap = pageState.teacherAnswers[chIdx] || {};
+      const container = document.getElementById('key-catalog-container');
+      if (!chData || !chData.exercises) return;
+
+      const blocks = [];
+      let shownCount = 0;
+
+      for (const [exId, ex] of Object.entries(chData.exercises)) {
+        if (ex.isOnlineIdOnly || !ex.questions || ex.questions.length === 0) continue;
+        if (exFilter !== 'all' && exId !== exFilter) continue;
+
+        const matchingQs = ex.questions.filter(q => {
+          const ans = ansMap[q.id] || {};
+          if (typeFilter === 'objective' && q.type === 'essay') return false;
+          if (typeFilter === 'essay' && q.type !== 'essay') return false;
+          if (typeFilter === 'imgcheck' && !ans.needsImageCheck) return false;
+          if (qText) {
+            const hay = `${q.label} ${q.qid || ''} ${ans.shortAnswer || ''} ${ans.solution || ''} ${JSON.stringify(q.stemBlocks || [])}`.toLowerCase();
+            if (!hay.includes(qText)) return false;
+          }
+          return true;
+        });
+
+        if (matchingQs.length === 0) continue;
+        shownCount += matchingQs.length;
+
+        blocks.push(`
+          <div style="margin: 18px 0 10px; padding: 10px 14px; background:#eff6ff; border-radius:8px; border-left:4px solid #2563eb; font-weight:700;">
+            ${escapeHtml(ex.banner || ex.title)} (ID ${escapeHtml(ex.bookId)} · ${matchingQs.length} câu)
+          </div>
+        ` + matchingQs.map(q => {
+          const ans = ansMap[q.id] || {};
+          const corStr = ans.correctAnswer
+            ? (typeof ans.correctAnswer === 'object' ? JSON.stringify(ans.correctAnswer) : String(ans.correctAnswer))
+            : '';
+          return `
+            <div class="q-review-card ${q.type === 'essay' ? 'essay' : 'ok'}">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
+                <div>
+                  <strong>${escapeHtml(q.label)}</strong>
+                  ${q.qid ? `<span style="color:#64748b; font-size:0.8rem;"> · ID ${escapeHtml(q.qid)}</span>` : ''}
+                  <span class="badge-pill badge-info">${escapeHtml(q.type.toUpperCase())}</span>
+                  ${ans.needsImageCheck ? '<span class="badge-pill badge-wait">⚠️ Có hình vẽ</span>' : ''}
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm no-print" onclick="openEditKeyModal(${chIdx}, '${q.id}', '${escapeHtml(q.label)}')">✏️ Sửa đáp án</button>
+              </div>
+              <div>${renderQuestionStem(q)}</div>
+              <div class="official-sol-box">
+                ${corStr ? `<div><strong>Đáp án tự chấm:</strong> ${escapeHtml(corStr)}</div>` : ''}
+                ${ans.shortAnswer ? `<div><strong>Đáp số / Kết luận:</strong> ${escapeHtml(ans.shortAnswer)}</div>` : ''}
+                <div style="margin-top:6px;">
+                  <strong>Lời giải chi tiết:</strong>
+                  <div style="margin-top:4px;">${ans.solution ? formatMathAndMarkdown(ans.solution) : '<span style="color:#64748b;">Chưa có lời giải.</span>'}</div>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join(''));
+      }
+
+      document.getElementById('key-stats-label').textContent = `Hiển thị ${shownCount} câu hỏi có đáp án chi tiết`;
+      container.innerHTML = blocks.join('') || '<p style="text-align:center; padding:24px; color:#64748b;">Không có câu hỏi khớp bộ lọc.</p>';
+      renderKaTeXInEl(container);
+    }
+
+    function openEditKeyModal(chIdx, questionId, label) {
+      pageState.editingKey = { chIdx, questionId };
+      const ans = pageState.teacherAnswers[chIdx]?.[questionId] || pageState.currentDetail?.officialAnswers?.[questionId] || {};
+      document.getElementById('edit-key-qinfo').textContent = `${label} (${questionId})`;
+      const corVal = ans.correctAnswer;
+      document.getElementById('edit-key-correct').value = (corVal !== undefined && corVal !== null)
+        ? (typeof corVal === 'object' ? JSON.stringify(corVal) : String(corVal))
+        : '';
+      document.getElementById('edit-key-short').value = ans.shortAnswer || '';
+      document.getElementById('edit-key-sol').value = ans.solution || '';
+      openModal('modal-edit-key');
+    }
+
+    async function saveKeyOverride() {
+      if (!pageState.editingKey) return;
+      const { chIdx, questionId } = pageState.editingKey;
+      const rawCorrect = document.getElementById('edit-key-correct').value.trim();
+      let parsedCorrect = rawCorrect || null;
+      if (rawCorrect.startsWith('{') || rawCorrect.startsWith('[')) {
+        try { parsedCorrect = JSON.parse(rawCorrect); } catch (e) {}
+      }
+      const shortAnswer = document.getElementById('edit-key-short').value.trim();
+      const solution = document.getElementById('edit-key-sol').value;
+
+      try {
+        const res = await apiRequest(`/api/book/teacher/answers/${encodeURIComponent(questionId)}`, {
+          method: 'PUT',
+          body: JSON.stringify({
+            bookId: 'toan9_tap1',
+            correctAnswer: parsedCorrect,
+            shortAnswer,
+            solution
+          })
+        });
+        if (!pageState.teacherAnswers[chIdx]) pageState.teacherAnswers[chIdx] = {};
+        pageState.teacherAnswers[chIdx][questionId] = res.answer;
+        if (pageState.currentDetail && pageState.currentDetail.officialAnswers) {
+          pageState.currentDetail.officialAnswers[questionId] = res.answer;
+          renderDetailQuestions();
+        }
+        closeModal('modal-edit-key');
+        if (document.getElementById('panel-keys').style.display !== 'none') {
+          renderKeyCatalog();
+        }
+        showToast('Đã cập nhật đáp án & lời giải chuẩn!', 'success');
+      } catch (err) {
+        showToast('Lỗi lưu đáp án: ' + err.message, 'error');
+      }
+    }
+
+    async function initPage() {
+      const user = await checkAuthAndLoad('teacher');
+      if (!user) return;
+      try {
+        const mRes = await fetch('/book/data/manifest.json');
+        pageState.manifest = await mRes.json();
+      } catch (e) {}
+      await Promise.all([loadClassesFilter(), loadTeacherSubmissions()]);
+    }
+
+    window.addEventListener('DOMContentLoaded', initPage);
+  </script>
+</body>
+</html>

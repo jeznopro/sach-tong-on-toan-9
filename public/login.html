@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập | Sách Tổng Ôn Toán 9 – Tập 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(135deg, #f8f5ef 0%, #eef2ec 100%);
+      color: #1f2421;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .login-card {
+      width: 100%;
+      max-width: 420px;
+      background: #ffffff;
+      border: 1px solid #e6dfd3;
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 18px 45px rgba(27, 54, 93, 0.08);
+    }
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #e8f5ee;
+      color: #166534;
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.65rem;
+      color: #1b365d;
+      line-height: 1.25;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      font-size: 0.88rem;
+      color: #5b6472;
+      line-height: 1.5;
+      margin-bottom: 22px;
+    }
+    .field { margin-bottom: 14px; }
+    label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: #334155;
+      margin-bottom: 6px;
+    }
+    input {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #d6d0c4;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #fcfbf8;
+      color: #1e293b;
+      transition: border-color .15s, box-shadow .15s;
+    }
+    input:focus {
+      outline: none;
+      border-color: #1b6b4a;
+      box-shadow: 0 0 0 3px rgba(27, 107, 74, 0.14);
+      background: #fff;
+    }
+    .btn-primary {
+      width: 100%;
+      padding: 12px 16px;
+      margin-top: 6px;
+      border: none;
+      border-radius: 10px;
+      background: #1b6b4a;
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background .15s, transform .08s;
+    }
+    .btn-primary:hover { background: #14543a; }
+    .btn-primary:disabled { opacity: 0.65; cursor: wait; }
+    .err-box {
+      display: none;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      color: #b91c1c;
+      font-size: 0.84rem;
+      padding: 10px 12px;
+      border-radius: 9px;
+      margin-bottom: 14px;
+    }
+    .footer-links {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid #eee8dc;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.83rem;
+    }
+    .footer-links a {
+      color: #1b6b4a;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .footer-links a:hover { text-decoration: underline; }
+    .note-box {
+      margin-top: 14px;
+      padding: 10px 12px;
+      background: #f6f3eb;
+      border-radius: 9px;
+      font-size: 0.8rem;
+      color: #5b6472;
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-card">
+    <div class="brand-badge">📘 SÁCH TỔNG ÔN TOÁN 9 – TẬP 1</div>
+    <h1>Đăng nhập Bàn Học</h1>
+    <p class="subtitle">Dùng chung tài khoản của hệ thống <b>Ôn thi vào 10</b> để tự động lưu tiến độ làm bài và nộp bài chấm ngay.</p>
+
+    <div id="err-box" class="err-box"></div>
+
+    <form id="login-form">
+      <div class="field">
+        <label for="username">Tên đăng nhập</label>
+        <input id="username" name="username" type="text" autocomplete="username" placeholder="Nhập tài khoản học sinh / giáo viên" required>
+      </div>
+      <div class="field">
+        <label for="password">Mật khẩu</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Nhập mật khẩu" required>
+      </div>
+      <button type="submit" id="submit-btn" class="btn-primary">Đăng nhập & Mở Sách →</button>
+    </form>
+
+    <div class="note-box">
+      💡 Học sinh làm đến đâu tự động lưu lên đám mây đến đó; giáo viên đăng nhập sẽ có thêm mục <b>Bài nộp HS & Kho Đáp án 2.139 câu</b>.
+    </div>
+
+    <div class="footer-links">
+      <a href="/">← Mở sách (chế độ đọc)</a>
+      <a href="https://n-thi-v-o-10.vercel.app/" target="_blank" rel="noopener">🏠 Về Web Ôn vào 10</a>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById('login-form');
+    const errBox = document.getElementById('err-box');
+    const submitBtn = document.getElementById('submit-btn');
+
+    // Nếu đã đăng nhập sẵn thì chuyển thẳng vào sách
+    fetch('/api/auth/me', { credentials: 'include' })
+      .then(r => r.ok ? r.json() : null)
+      .then(data => {
+        if (data && data.user) {
+          const next = new URLSearchParams(window.location.search).get('next');
+          window.location.href = (next && next.startsWith('/')) ? next : '/';
+        }
+      })
+      .catch(() => {});
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      errBox.style.display = 'none';
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Đang đăng nhập...';
+
+      try {
+        const res = await fetch('/api/auth/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          credentials: 'include',
+          body: JSON.stringify({
+            username: document.getElementById('username').value.trim(),
+            password: document.getElementById('password').value
+          })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.success) {
+          throw new Error(data.message || 'Đăng nhập thất bại.');
+        }
+        const next = new URLSearchParams(window.location.search).get('next');
+        window.location.href = (next && next.startsWith('/')) ? next : '/';
+      } catch (err) {
+        errBox.textContent = err.message || 'Không thể kết nối máy chủ.';
+        errBox.style.display = 'block';
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Đăng nhập & Mở Sách →';
+      }
+    });
+  </script>
+</body>
+</html>
