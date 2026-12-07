@@ -1,0 +1,679 @@
+{
+  "bookId": "toan9_tap1",
+  "chapterIdx": 0,
+  "chapterTitle": "Chương 0. Ôn tập kiến thức lớp 8",
+  "answers": {
+    "ex_0_01_01_499002_q1": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $4x$",
+      "solution": "Áp dụng hằng đẳng thức bình phương của một tổng $(A+B)^2 = A^2 + 2AB + B^2$, ta có:\n$$(x+2)^2 = x^2 + 2 \\cdot x \\cdot 2 + 2^2 = x^2 + 4x + 4$$\nVậy biểu thức cần điền vào ô vuông là $4x$. Chọn đáp án **B**.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q2": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $9y^2$",
+      "solution": "Áp dụng hằng đẳng thức bình phương của một tổng $(A+B)^2 = A^2 + 2AB + B^2$, ta có:\n$$(x+3y)^2 = x^2 + 2 \\cdot x \\cdot 3y + (3y)^2 = x^2 + 6xy + 9y^2$$\nVậy biểu thức cần điền vào ô vuông là $9y^2$. Chọn đáp án **D**.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q3": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $(2x-3)^2=4x^2-12x+9$",
+      "solution": "Áp dụng hằng đẳng thức bình phương của một hiệu $(A-B)^2 = A^2 - 2AB + B^2$, ta có:\n$$(2x-3)^2 = (2x)^2 - 2 \\cdot 2x \\cdot 3 + 3^2 = 4x^2 - 12x + 9$$\nĐối chiếu với các phương án, khẳng định đúng là B. Chọn đáp án **B**.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q4": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $24x$",
+      "solution": "Ta viết lại biểu thức đã cho dưới dạng hằng đẳng thức bình phương của một hiệu $(A-B)^2 = A^2 - 2AB + B^2$:\n$$9x^2 - \\square + 16 = (3x)^2 - \\square + 4^2$$\nVới $A = 3x$ và $B = 4$, để biểu thức trở thành hằng đẳng thức $(3x-4)^2$ thì biểu thức trong ô vuông là:\n$$2AB = 2 \\cdot 3x \\cdot 4 = 24x$$\nChọn đáp án **B**.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q5": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $(x-5)^2$",
+      "solution": "Ta có:\n$$25 - 10x + x^2 = x^2 - 10x + 25 = x^2 - 2 \\cdot x \\cdot 5 + 5^2 = (x-5)^2$$\nVậy biểu thức được viết dưới dạng bình phương của một hiệu là $(x-5)^2$. Chọn đáp án **C**.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q6": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $(y-2x)^2$",
+      "solution": "Ta có:\n$$4x^2 + y^2 - 4xy = y^2 - 4xy + 4x^2 = y^2 - 2 \\cdot y \\cdot 2x + (2x)^2 = (y-2x)^2$$\n(Lưu ý rằng $(2x-y)^2 = (y-2x)^2$). Chọn đáp án **B**.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q7": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $4$",
+      "solution": "Áp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A-B)(A+B)$, ta có:\n$$(x+y)^2 - (x-y)^2 = [(x+y) - (x-y)][(x+y) + (x-y)] = (2y)(2x) = 4xy$$\nBiểu thức rút gọn bằng $4xy$ có thừa số $4$, nên trong các đáp án đã cho, số phù hợp là $4$. Chọn đáp án **C**.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q8": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $5x^2+25x-4$",
+      "solution": "Ta thực hiện khai triển và rút gọn biểu thức:\n$$5x(6x+1) - (5x-2)^2 = (30x^2 + 5x) - (25x^2 - 20x + 4)$$\n$$= 30x^2 + 5x - 25x^2 + 20x - 4 = 5x^2 + 25x - 4$$\nChọn đáp án **C**.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q9": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $4047$",
+      "solution": "Áp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A-B)(A+B)$, ta có:\n$$2024^2 - 2023^2 = (2024 - 2023)(2024 + 2023) = 1 \\cdot 4047 = 4047$$\nChọn đáp án **D**.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q10": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $(x-4y)(x+4y)$",
+      "solution": "Áp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A-B)(A+B)$, ta có:\n$$x^2 - 16y^2 = x^2 - (4y)^2 = (x-4y)(x+4y)$$\nChọn đáp án **A**.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q11": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "x = 1",
+      "solution": "Ta có:\n$(5x-1)^{2}-(5x-4)(5x+4)=7$\n$\\Leftrightarrow (25x^{2}-10x+1)-(25x^{2}-16)=7$\n$\\Leftrightarrow 25x^{2}-10x+1-25x^{2}+16=7$\n$\\Leftrightarrow -10x+17=7$\n$\\Leftrightarrow -10x=-10$\n$\\Leftrightarrow x=1$.\nVậy chọn đáp án B.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q12": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "144",
+      "solution": "Ta có hằng đẳng thức:\n$(x+y)^{2}=(x-y)^{2}+4xy$.\nThay $x-y=8$ và $xy=20$ vào biểu thức trên, ta được:\n$(x+y)^{2}=8^{2}+4\\cdot 20=64+80=144$.\nVậy chọn đáp án A.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q1": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "6xy(x-2y)",
+      "solution": "Đặt nhân tử chung $6xy$ ra ngoài:\n$6x^{2}y-12xy^{2}=6xy\\cdot x - 6xy\\cdot 2y = 6xy(x-2y)$.\nVậy chọn đáp án C.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q2": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "(x-4y)(x+4y)",
+      "solution": "Áp dụng hằng đẳng thức hiệu hai bình phương $A^{2}-B^{2}=(A-B)(A+B)$, ta có:\n$x^{2}-16y^{2}=x^{2}-(4y)^{2}=(x-4y)(x+4y)$.\nVậy chọn đáp án A.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q3": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "5(x-2)(x+2)",
+      "solution": "Đặt nhân tử chung $5$ ra ngoài rồi áp dụng hằng đẳng thức hiệu hai bình phương:\n$5x^{2}-20=5(x^{2}-4)=5(x^{2}-2^{2})=5(x-2)(x+2)$.\nVậy chọn đáp án C.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q1": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "EF/KI = DF/HI",
+      "solution": "Vì $\\Delta DEF \\backsim \\Delta HKI$ nên các cặp cạnh tương ứng tỉ lệ theo đúng thứ tự đỉnh:\n$\\frac{DE}{HK}=\\frac{EF}{KI}=\\frac{DF}{HI}$.\nDo đó khẳng định $\\frac{EF}{KI}=\\frac{DF}{HI}$ là đúng.\nVậy chọn đáp án C.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q2": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "ΔABC ∽ ΔPMN",
+      "solution": "Xét $\\Delta ABC$ và $\\Delta PMN$ có:\n$\\widehat{A}=\\widehat{P}$ (giả thiết),\n$\\widehat{C}=\\widehat{N}$ (giả thiết).\nSuy ra $\\Delta ABC \\backsim \\Delta PMN$ (g.g) theo đúng thứ tự các đỉnh tương ứng là $A \\leftrightarrow P$, $B \\leftrightarrow M$, $C \\leftrightarrow N$.\nVậy chọn đáp án B.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q3": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "Hai tam giác bằng nhau thì đồng dạng.",
+      "solution": "Hai tam giác bằng nhau thì đồng dạng với nhau theo tỉ số đồng dạng $k=1$.\nCác khẳng định còn lại đều sai vì:\n- Hai tam giác đồng dạng chỉ bằng nhau khi tỉ số đồng dạng $k=1$.\n- Hai tam giác cân hoặc hai tam giác vuông nói chung không nhất thiết có các cặp góc tương ứng bằng nhau nên không luôn đồng dạng.\nVậy chọn đáp án A.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q4": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "∠BAC = ∠EDF",
+      "solution": "Xét $\\Delta ABC$ và $\\Delta DEF$ đã có $\\frac{AB}{DE}=\\frac{AC}{DF}$.\nĐể hai tam giác đồng dạng theo trường hợp cạnh – góc – cạnh (c.g.c), hai góc xen giữa hai cặp cạnh tỉ lệ đó phải bằng nhau, tức là $\\widehat{BAC}=\\widehat{EDF}$.\nVậy chọn đáp án B.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q5": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "40°",
+      "solution": "Trong tam giác $ABC$ vuông tại $A$, ta có:\n$\\widehat{B}+\\widehat{C}=90^{\\circ} \\Rightarrow \\widehat{C}=90^{\\circ}-\\widehat{B}=90^{\\circ}-50^{\\circ}=40^{\\circ}$.\nVì $\\Delta ABC \\backsim \\Delta DEF$ nên hai góc tương ứng bằng nhau:\n$\\widehat{F}=\\widehat{C}=40^{\\circ}$.\nVậy chọn đáp án A.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q6": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "$4\\text{ cm}$",
+      "solution": "Xét $\\Delta ABC$ có $\\widehat{C} = 180^\\circ - \\widehat{A} - \\widehat{B} = 180^\\circ - 70^\\circ - 80^\\circ = 30^\\circ$.\nXét $\\Delta MNP$ có $\\widehat{P} = 180^\\circ - \\widehat{M} - \\widehat{N} = 180^\\circ - 80^\\circ - 30^\\circ = 70^\\circ$.\nSuy ra $\\widehat{A} = \\widehat{P} = 70^\\circ$, $\\widehat{B} = \\widehat{M} = 80^\\circ$, $\\widehat{C} = \\widehat{N} = 30^\\circ$.\nDo đó $\\Delta ABC \\backsim \\Delta PMN$ (g-g).\nTa có tỉ số cạnh tương ứng: $\\frac{AB}{PM} = \\frac{BC}{MN} \\Rightarrow \\frac{2}{MP} = \\frac{4}{8} \\Rightarrow MP = \\frac{2 \\cdot 8}{4} = 4\\text{ cm}$.\nVậy chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q7": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "$AH\\cdot AB=AC\\cdot BC$",
+      "solution": "Trong $\\Delta ABC$ vuông tại $A$ có đường cao $AH$, theo các hệ thức lượng trong tam giác vuông ta có:\n- $AB^2 = BH \\cdot BC$ (nên A đúng).\n- $AH^2 = BH \\cdot CH$ (nên C đúng).\n- $AH \\cdot BC = AB \\cdot AC$ (nên D đúng).\nKhẳng định $AH \\cdot AB = AC \\cdot BC$ là sai. Vậy chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q8": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "$\\frac{1}{k}$",
+      "solution": "Nếu $\\Delta ABC \\backsim \\Delta DEF$ theo tỉ số $k$ thì $\\frac{AB}{DE} = k$, suy ra $\\frac{DE}{AB} = \\frac{1}{k}$.\nVậy $\\Delta DEF \\backsim \\Delta ABC$ theo tỉ số $\\frac{1}{k}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q9": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "$\\frac{3}{2}$",
+      "solution": "Vì $\\Delta ABC \\backsim \\Delta DHE$ theo tỉ số $\\frac{2}{3}$ nên $\\Delta DHE \\backsim \\Delta ABC$ theo tỉ số $\\frac{3}{2}$.\nTỉ số hai đường cao tương ứng của hai tam giác đồng dạng bằng tỉ số đồng dạng, nên tỉ số hai đường cao tương ứng của $\\Delta DHE$ và $\\Delta ABC$ là $\\frac{3}{2}$. Vậy chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q10": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "$49\\text{ cm}$",
+      "solution": "Chu vi tam giác $ABC$ là $C_{\\Delta ABC} = AB + AC + BC = 5 + 5 + 4 = 14\\text{ cm}$.\nVì $\\Delta ABC \\backsim \\Delta MNP$ theo tỉ số $\\frac{2}{7}$ nên tỉ số chu vi của hai tam giác cũng bằng $\\frac{2}{7}$:\n$\\frac{C_{\\Delta ABC}}{C_{\\Delta MNP}} = \\frac{2}{7} \\Rightarrow C_{\\Delta MNP} = \\frac{14 \\cdot 7}{2} = 49\\text{ cm}$.\nVậy chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q1": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "$10\\text{ cm}$",
+      "solution": "Vì $\\Delta ABC \\backsim \\Delta MNP$ nên $\\frac{AB}{MN} = \\frac{BC}{NP}$.\nThay số ta được $\\frac{4}{5} = \\frac{8}{NP} \\Rightarrow NP = \\frac{8 \\cdot 5}{4} = 10\\text{ cm}$.\nVậy chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q2": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "$\\frac{AB}{DE}=\\frac{BC}{EF}$",
+      "solution": "Nếu $\\Delta ABC \\backsim \\Delta DEF$ thì các cặp cạnh tương ứng tỉ lệ là:\n$\\frac{AB}{DE} = \\frac{BC}{EF} = \\frac{AC}{DF}$.\nDo đó khẳng định đúng là $\\frac{AB}{DE} = \\frac{BC}{EF}$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q3": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "$\\frac{AB}{A'B'}=2$",
+      "solution": "Vì $\\Delta ABC \\backsim \\Delta A'B'C'$ theo tỉ số đồng dạng bằng $2$ nên tỉ số các cạnh tương ứng là:\n$\\frac{AB}{A'B'} = \\frac{BC}{B'C'} = \\frac{AC}{A'C'} = 2$.\nDo đó khẳng định đúng là $\\frac{AB}{A'B'} = 2$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q4": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "$14\\text{ cm}, 15\\text{ cm}, 16\\text{ cm}$ và $7\\text{ cm}, 7\\text{ cm}, 8\\text{ cm}$",
+      "solution": "Xét tỉ số các cạnh tương ứng (theo thứ tự từ bé đến lớn) của từng cặp tam giác:\n- A: $\\frac{2}{10} = \\frac{3}{15} = \\frac{4}{20} = \\frac{1}{5} \\Rightarrow$ đồng dạng (c-c-c).\n- B: $\\frac{2}{1} = \\frac{2}{1} = \\frac{2}{1} = 2 \\Rightarrow$ đồng dạng (c-c-c).\n- C: $\\frac{3}{9} = \\frac{4}{12} = \\frac{6}{18} = \\frac{1}{3} \\Rightarrow$ đồng dạng (c-c-c).\n- D: $\\frac{14}{7} = 2$, $\\frac{15}{7} \\neq 2$, $\\frac{16}{8} = 2 \\Rightarrow$ ba cạnh không tỉ lệ nên hai tam giác không đồng dạng.\nVậy chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q5": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "$6\\text{ cm}$",
+      "solution": "Vì $\\Delta ABC \\backsim \\Delta MNP$ theo tỉ số $k = \\frac{1}{3}$ nên $\\frac{AB}{MN} = \\frac{1}{3}$.\nVới $AB = 2\\text{ cm}$, ta có $\\frac{2}{MN} = \\frac{1}{3} \\Rightarrow MN = 2 \\cdot 3 = 6\\text{ cm}$.\nVậy chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q6": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "k = 4/3",
+      "solution": "Vì $\\Delta ABC \\backsim \\Delta A^{'}B^{'}C^{'}$ nên tỉ số đồng dạng là tỉ số của hai cạnh tương ứng:\n$$k = \\frac{AB}{A^{'}B^{'}} = \\frac{4}{3}.$$\nVậy chọn đáp án **D**.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q7": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "2,1 cm",
+      "solution": "Từ hình vẽ, ta có $D$ nằm trên đoạn $AC$ và $\\widehat{ABD} = \\widehat{BCA}$.\nXét $\\Delta ABD$ và $\\Delta ACB$ có:\n- $\\widehat{A}$ chung;\n- $\\widehat{ABD} = \\widehat{ACB}$ (theo giả thiết).\n\nSuy ra $\\Delta ABD \\backsim \\Delta ACB$ (g.g).\nDo đó:\n$$\\frac{AB}{AC} = \\frac{AD}{AB} \\Rightarrow AD = \\frac{AB^2}{AC} = \\frac{5^2}{12} = \\frac{25}{12} \\approx 2,1\\text{ cm}.$$\nVậy chọn đáp án **C**.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q8": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "18 cm",
+      "solution": "Vì $\\Delta ABC \\backsim \\Delta DEF$ theo tỉ số $\\frac{1}{3}$ nên:\n$$\\frac{BC}{EF} = \\frac{1}{3} \\Rightarrow EF = 3 \\cdot BC = 3 \\cdot 6 = 18\\text{ cm}.$$\nVậy chọn đáp án **B**.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q9": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "3/5",
+      "solution": "Vì $\\Delta ABC \\backsim \\Delta DEF$ theo tỉ số $\\frac{3}{5}$ nên $\\frac{AB}{DE} = \\frac{BC}{EF} = \\frac{3}{5}$ và $\\widehat{B} = \\widehat{E}$.\nDo $AM$, $DN$ lần lượt là các đường trung tuyến ứng với $BC$, $EF$ nên $BM = \\frac{1}{2}BC$, $EN = \\frac{1}{2}EF$, suy ra $\\frac{BM}{EN} = \\frac{BC}{EF} = \\frac{3}{5}$.\nXét $\\Delta ABM$ và $\\Delta DEN$ có $\\frac{AB}{DE} = \\frac{BM}{EN} = \\frac{3}{5}$ và $\\widehat{B} = \\widehat{E}$, suy ra $\\Delta ABM \\backsim \\Delta DEN$ (c.g.c).\nDo đó $\\frac{AM}{DN} = \\frac{AB}{DE} = \\frac{3}{5}$.\nVậy chọn đáp án **B**.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q10": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "BH = 3,2 cm",
+      "solution": "Xét $\\Delta HBA$ và $\\Delta ABC$ có:\n- $\\widehat{AHB} = \\widehat{BAC} = 90^\\circ$;\n- $\\widehat{B}$ chung.\n\nSuy ra $\\Delta HBA \\backsim \\Delta ABC$ (g.g).\nDo đó:\n$$\\frac{BH}{AB} = \\frac{AB}{BC} \\Rightarrow BH = \\frac{AB^2}{BC} = \\frac{4^2}{5} = \\frac{16}{5} = 3,2\\text{ cm}.$$\nVậy chọn đáp án **A**.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q25": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$141\\,750\\,000$ đồng",
+      "solution": "Quan sát hình vẽ, lối đi rộng $3\\text{ m}$ bao quanh sân vận động ở cả bốn phía nên chiều dài và chiều rộng của phần sân trồng cỏ đều giảm đi $2 \\cdot 3 = 6\\text{ (m)}$ so với kích thước ban đầu.\n\nChiều dài phần sân trồng cỏ là:\n$$5x + 3y - 6\\text{ (m)}$$\n\nChiều rộng phần sân trồng cỏ là:\n$$5x - 3y - 6\\text{ (m)}$$\n\nDiện tích phần sân trồng cỏ là:\n$$S = (5x + 3y - 6)(5x - 3y - 6) = \\big[(5x - 6) + 3y\\big]\\big[(5x - 6) - 3y\\big] = (5x - 6)^2 - 9y^2\\text{ (m}^2\\text{)}$$\n\nThay $x = 12$ và $y = 3$ vào biểu thức diện tích $S$, ta được:\n$$S = (5 \\cdot 12 - 6)^2 - 9 \\cdot 3^2 = 54^2 - 81 = 2916 - 81 = 2835\\text{ (m}^2\\text{)}$$\n\nSố tiền trồng cỏ cho mặt sân trên là:\n$$2835 \\cdot 50\\,000 = 141\\,750\\,000\\text{ (đồng)}$$\n\nVậy số tiền trồng cỏ cho mặt sân là $141\\,750\\,000$ đồng.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q13": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $9y^{2}$; b) $x^{2}$; c) $16y^{2}$ và $x$; d) $4x^{2}$ và $3y$",
+      "solution": "Áp dụng các hằng đẳng thức đáng nhớ để tìm biểu thức thích hợp thay cho $\\square$:\n\na) Sử dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\nTa có $(x - 3y)(x + 3y) = x^2 - (3y)^2 = x^2 - 9y^2$.\nVậy biểu thức cần điền vào $\\square$ là $9y^2$.\n\nb) Tương tự câu a, áp dụng hiệu hai bình phương:\n$(2x - y)(2x + y) = (2x)^2 - y^2 = 4x^2 - y^2$.\nSo sánh với $4\\square - y^2$, ta điền $x^2$ vào $\\square$.\n\nc) Áp dụng hằng đẳng thức bình phương của một tổng $(A + B)^2 = A^2 + 2AB + B^2$:\nTa có $x^2 + 8xy + \\square = x^2 + 2\\cdot x \\cdot 4y + (4y)^2 = (x + 4y)^2$.\nVậy ô thứ nhất là $16y^2$ và ô thứ hai là $x$.\n\nd) Áp dụng hằng đẳng thức bình phương của một hiệu $(A - B)^2 = A^2 - 2AB + B^2$:\nTa có $9y^2 = (3y)^2$ và $12xy = 2\\cdot (2x)\\cdot (3y)$. Do đó $(2x - 3y)^2 = 4x^2 - 12xy + 9y^2$.\nVậy ô thứ nhất là $4x^2$ và ô thứ hai là $3y$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q14": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $x^{2}$ và $5$; b) $4$ và $2$; c) $6xy$ và $3y$; d) $y^{2}$ và $2x$",
+      "solution": "Vận dụng các hằng đẳng thức đáng nhớ để điền vào chỗ trống:\n\na) Ta thấy $-10x + 25 = -2\\cdot x \\cdot 5 + 5^2$. Theo hằng đẳng thức bình phương của một hiệu $(A - B)^2 = A^2 - 2AB + B^2$, ta được:\n$x^2 - 10x + 25 = (x - 5)^2$.\nVậy hai chỗ trống lần lượt là $x^2$ và $5$.\n\nb) Quan sát $-4x^2 + x^4 = -2\\cdot 2\\cdot x^2 + (x^2)^2$. Áp dụng bình phương của một hiệu:\n$4 - 4x^2 + x^4 = (2 - x^2)^2$.\nVậy hai chỗ trống lần lượt là $4$ và $2$.\n\nc) Ta có $9y^2 = (3y)^2$. Áp dụng bình phương của một hiệu với $A = x$ và $B = 3y$:\n$x^2 - 6xy + 9y^2 = (x - 3y)^2$.\nVậy hai chỗ trống lần lượt là $6xy$ và $3y$.\n\nd) Nhận thấy $4x^2 - y^4 = (2x)^2 - (y^2)^2$. Áp dụng hằng đẳng thức hiệu hai bình phương:\n$(2x + y^2)(2x - y^2) = 4x^2 - y^4$.\nVậy hai chỗ trống lần lượt là $y^2$ và $2x$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q15": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $(x+2)^{2}$; b) $(4a-2b)^{2}$",
+      "solution": "Áp dụng hằng đẳng thức bình phương của một tổng $(A + B)^2 = A^2 + 2AB + B^2$ và bình phương của một hiệu $(A - B)^2 = A^2 - 2AB + B^2$ để viết các đa thức dưới dạng bình phương:\n\na) Xét biểu thức $x^2 + 4x + 4$:\nTa phân tích hạng tử giữa và hạng tử cuối: $4x = 2\\cdot x \\cdot 2$ và $4 = 2^2$.\nDo đó: $x^2 + 4x + 4 = x^2 + 2\\cdot x\\cdot 2 + 2^2 = (x + 2)^2$.\n\nb) Xét biểu thức $16a^2 - 16ab + 4b^2$:\nTa viết $16a^2 = (4a)^2$, $4b^2 = (2b)^2$ và kiểm tra hạng tử ở giữa: $16ab = 2\\cdot (4a)\\cdot (2b)$.\nDo đó: $16a^2 - 16ab + 4b^2 = (4a)^2 - 2\\cdot 4a\\cdot 2b + (2b)^2 = (4a - 2b)^2$.\n(Hoặc có thể đặt nhân tử chung để viết thành $4(2a - b)^2$).",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q16": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $(x-3y)^{2}$; b) $(2x+1)^{2}$",
+      "solution": "Áp dụng hằng đẳng thức bình phương của một hiệu $(A - B)^2 = A^2 - 2AB + B^2$ và bình phương của một tổng $(A + B)^2 = A^2 + 2AB + B^2$ để biến đổi các đa thức:\n\na) Xét đa thức $x^2 - 6xy + 9y^2$:\nTa nhận thấy $9y^2 = (3y)^2$ và $6xy = 2\\cdot x\\cdot 3y$.\nVậy $x^2 - 6xy + 9y^2 = x^2 - 2\\cdot x\\cdot 3y + (3y)^2 = (x - 3y)^2$.\n\nb) Xét đa thức $4x^2 + 4x + 1$:\nTa nhận thấy $4x^2 = (2x)^2$, $1 = 1^2$ và $4x = 2\\cdot 2x\\cdot 1$.\nVậy $4x^2 + 4x + 1 = (2x)^2 + 2\\cdot 2x\\cdot 1 + 1^2 = (2x + 1)^2$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q17": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $-12xy$; b) $25x^{2}+25y^{2}$",
+      "solution": "a) Để rút gọn $(x - 3y)^2 - (x + 3y)^2$, ta áp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$ với $A = x - 3y$ và $B = x + 3y$:\n$(x - 3y)^2 - (x + 3y)^2 = [(x - 3y) - (x + 3y)][(x - 3y) + (x + 3y)]$\n$= (x - 3y - x - 3y)(x - 3y + x + 3y) = (-6y)\\cdot (2x) = -12xy$.\n\nb) Để rút gọn $(3x + 4y)^2 + (4x - 3y)^2$, ta khai triển từng bình phương theo hằng đẳng thức $(A \\pm B)^2 = A^2 \\pm 2AB + B^2$:\n$(3x + 4y)^2 + (4x - 3y)^2 = (9x^2 + 24xy + 16y^2) + (16x^2 - 24xy + 9y^2)$\nNhóm các hạng tử đồng dạng:\n$= (9x^2 + 16x^2) + (24xy - 24xy) + (16y^2 + 9y^2) = 25x^2 + 25y^2$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q18": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $A=3y^{2}$; b) $B=(x-4y)^{2}$",
+      "solution": "a) Ta khai triển từng biểu thức trong $A$ và thu gọn các hạng tử đồng dạng:\n$A = (x - 2y)^2 - (3x + y)^2 + 2x(4x + 5y)$\n$= (x^2 - 4xy + 4y^2) - (9x^2 + 6xy + y^2) + (8x^2 + 10xy)$\n$= x^2 - 4xy + 4y^2 - 9x^2 - 6xy - y^2 + 8x^2 + 10xy$\n$= (x^2 - 9x^2 + 8x^2) + (-4xy - 6xy + 10xy) + (4y^2 - y^2) = 3y^2$.\n\nb) Quan sát biểu thức $B = (x - 2y)^2 - 4y(x - 2y) + 4y^2$, ta thấy $4y(x - 2y) = 2\\cdot (x - 2y)\\cdot 2y$ và $4y^2 = (2y)^2$.\nÁp dụng hằng đẳng thức bình phương của một hiệu $M^2 - 2MN + N^2 = (M - N)^2$ với $M = x - 2y$ và $N = 2y$, ta có:\n$B = [(x - 2y) - 2y]^2 = (x - 4y)^2$ (hoặc $x^2 - 8xy + 16y^2$).",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q19": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $A=2x^{2}-6x+49$; b) $B=x^{2}+7x-12$",
+      "solution": "a) Ta thực hiện nhân đơn thức với đa thức và áp dụng hằng đẳng thức hiệu hai bình phương cho $(7 - x)(7 + x)$:\n$A = 3x(x - 2) + (7 - x)(7 + x)$\n$= 3x^2 - 6x + (7^2 - x^2)$\n$= 3x^2 - 6x + 49 - x^2$\n$= (3x^2 - x^2) - 6x + 49 = 2x^2 - 6x + 49$.\n\nb) Ta thực hiện nhân hai đa thức $(x - 1)(3 + 2x)$ và khai triển bình phương $(x - 3)^2$:\n$B = (x - 1)(3 + 2x) - (x - 3)^2$\n$= (3x + 2x^2 - 3 - 2x) - (x^2 - 6x + 9)$\n$= (2x^2 + x - 3) - x^2 + 6x - 9$\n$= (2x^2 - x^2) + (x + 6x) + (-3 - 9) = x^2 + 7x - 12$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q20": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $251001$; b) $10000$; c) $2496$",
+      "solution": "Áp dụng các hằng đẳng thức đáng nhớ để tính nhanh:\n\na) Tách $501 = 500 + 1$ rồi áp dụng hằng đẳng thức bình phương của một tổng:\n$501^2 = (500 + 1)^2 = 500^2 + 2\\cdot 500\\cdot 1 + 1^2 = 250000 + 1000 + 1 = 251001$.\n\nb) Nhận thấy $24\\cdot 88 = 2\\cdot 88\\cdot 12$, biểu thức có dạng bình phương của một tổng:\n$88^2 + 24\\cdot 88 + 12^2 = 88^2 + 2\\cdot 88\\cdot 12 + 12^2 = (88 + 12)^2 = 100^2 = 10000$.\n\nc) Biểu diễn $52 = 50 + 2$ và $48 = 50 - 2$, áp dụng hằng đẳng thức hiệu hai bình phương:\n$52\\cdot 48 = (50 + 2)(50 - 2) = 50^2 - 2^2 = 2500 - 4 = 2496$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q21": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $a^{4}-1$; b) $4xy$",
+      "solution": "a) Áp dụng liên tiếp hằng đẳng thức hiệu hai bình phương $(A - B)(A + B) = A^2 - B^2$:\n$(a - 1)(a + 1)(a^2 + 1) = [(a - 1)(a + 1)](a^2 + 1) = (a^2 - 1)(a^2 + 1) = (a^2)^2 - 1^2 = a^4 - 1$.\n\nb) Có thể áp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$ với $A = xy + 1$ và $B = xy - 1$:\n$(xy + 1)^2 - (xy - 1)^2 = [(xy + 1) - (xy - 1)][(xy + 1) + (xy - 1)]$\n$= (xy + 1 - xy + 1)(xy + 1 + xy - 1) = 2 \\cdot (2xy) = 4xy$.\n(Ngoài ra có thể khai triển từng bình phương rồi rút gọn: $(x^2y^2 + 2xy + 1) - (x^2y^2 - 2xy + 1) = 4xy$).",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q22": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$B=425$",
+      "solution": "Ta biến đổi biểu thức $B = x^2 + y^2$ về dạng chứa tổng $(x + y)$ và tích $xy$ bằng cách thêm và bớt $2xy$:\n$B = x^2 + y^2 = (x^2 + 2xy + y^2) - 2xy = (x + y)^2 - 2xy$.\n\nThay $x + y = 15$ và $xy = -100$ theo giả thiết vào biểu thức trên, ta được:\n$B = 15^2 - 2\\cdot (-100) = 225 + 200 = 425$.\n\nVậy giá trị của biểu thức $B$ là $425$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q23": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Điều phải chứng minh",
+      "solution": "a) Biến đổi vế phải $(VP)$ của đẳng thức:\n$VP = (a + b)^2 - 4ab = (a^2 + 2ab + b^2) - 4ab = a^2 + (2ab - 4ab) + b^2 = a^2 - 2ab + b^2 = (a - b)^2$.\nNhận thấy $VP = VT$. Vậy $(a - b)^2 = (a + b)^2 - 4ab$ (điều phải chứng minh).\n\nb) Biến đổi vế trái $(VT)$ của đẳng thức bằng cách khai triển hai bình phương:\n$VT = (x + y)^2 + (x - y)^2 = (x^2 + 2xy + y^2) + (x^2 - 2xy + y^2)$\n$= (x^2 + x^2) + (2xy - 2xy) + (y^2 + y^2) = 2x^2 + 2y^2 = 2(x^2 + y^2)$.\nNhận thấy $VT = VP$. Vậy $(x + y)^2 + (x - y)^2 = 2(x^2 + y^2)$ (điều phải chứng minh).",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q24": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Điều phải chứng minh",
+      "solution": "a) Biến đổi vế trái $(VT)$ của đẳng thức:\n$VT = (a^2 - 1)^2 + 4a^2 = [(a^2)^2 - 2\\cdot a^2\\cdot 1 + 1^2] + 4a^2 = a^4 - 2a^2 + 1 + 4a^2$\n$= a^4 + (-2a^2 + 4a^2) + 1 = a^4 + 2a^2 + 1 = (a^2)^2 + 2\\cdot a^2\\cdot 1 + 1^2 = (a^2 + 1)^2$.\nNhận thấy $VT = VP$. Vậy đẳng thức được chứng minh.\n\nb) Biến đổi vế trái $(VT)$ của đẳng thức:\n$VT = (x - y)^2 + (x + y)^2 + 2(x^2 - y^2)$\n$= (x^2 - 2xy + y^2) + (x^2 + 2xy + y^2) + 2x^2 - 2y^2$\n$= (x^2 + x^2 + 2x^2) + (-2xy + 2xy) + (y^2 + y^2 - 2y^2) = 4x^2$.\nNhận thấy $VT = VP$. Vậy đẳng thức được chứng minh.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q26": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $\\min M = 1$ tại $x = 2$; b) $\\min N = -\\frac{13}{4}$ tại $y = \\frac{1}{2}$; c) $\\min P = \\frac{11}{4}$ tại $x = 2, y = -\\frac{1}{2}$",
+      "solution": "Ta biến đổi từng biểu thức về dạng tổng các bình phương cộng với một hằng số:\n\na) Ta có $M = x^{2} - 4x + 5 = (x^{2} - 4x + 4) + 1 = (x - 2)^{2} + 1$.\nVì $(x - 2)^{2} \\ge 0$ với mọi $x \\in \\mathbb{R}$ nên $M \\ge 1$. Dấu \"$=$\" xảy ra khi $x - 2 = 0 \\Leftrightarrow x = 2$.\nVậy giá trị nhỏ nhất của $M$ là $1$ tại $x = 2$.\n\nb) Ta có $N = y^{2} - y - 3 = \\left(y^{2} - 2 \\cdot y \\cdot \\frac{1}{2} + \\frac{1}{4}\\right) - \\frac{13}{4} = \\left(y - \\frac{1}{2}\\right)^{2} - \\frac{13}{4}$.\nVì $\\left(y - \\frac{1}{2}\\right)^{2} \\ge 0$ với mọi $y \\in \\mathbb{R}$ nên $N \\ge -\\frac{13}{4}$. Dấu \"$=$\" xảy ra khi $y = \\frac{1}{2}$.\nVậy giá trị nhỏ nhất của $N$ là $-\\frac{13}{4}$ tại $y = \\frac{1}{2}$.\n\nc) Ta có $P = x^{2} + y^{2} - 4x + y + 7 = (x^{2} - 4x + 4) + \\left(y^{2} + y + \\frac{1}{4}\\right) + \\frac{11}{4} = (x - 2)^{2} + \\left(y + \\frac{1}{2}\\right)^{2} + \\frac{11}{4}$.\nVì $(x - 2)^{2} \\ge 0$ và $\\left(y + \\frac{1}{2}\\right)^{2} \\ge 0$ với mọi $x, y \\in \\mathbb{R}$ nên $P \\ge \\frac{11}{4}$.\nDấu \"$=$\" xảy ra khi $x = 2$ và $y = -\\frac{1}{2}$. Vậy giá trị nhỏ nhất của $P$ là $\\frac{11}{4}$ tại $x = 2$ và $y = -\\frac{1}{2}$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q27": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$P = -1$",
+      "solution": "Từ giả thiết $x^{2} + y^{2} - 2x + 4y + 5 = 0$, ta tách $5 = 1 + 4$ rồi nhóm các hạng tử theo từng biến để tạo thành hằng đẳng thức bình phương của một tổng hoặc một hiệu:\n$(x^{2} - 2x + 1) + (y^{2} + 4y + 4) = 0$\n$\\Leftrightarrow (x - 1)^{2} + (y + 2)^{2} = 0$.\n\nVì $(x - 1)^{2} \\ge 0$ và $(y + 2)^{2} \\ge 0$ với mọi số thực $x, y$, nên tổng của hai biểu thức không âm bằng $0$ khi và chỉ khi đồng thời cả hai biểu thức cùng bằng $0$:\n$\\begin{cases} x - 1 = 0 \\\\ y + 2 = 0 \\end{cases} \\Leftrightarrow \\begin{cases} x = 1 \\\\ y = -2 \\end{cases}$.\n\nThay $x = 1$ và $y = -2$ vào biểu thức $P$, ta được:\n$P = (1 + (-2))^{2025} = (-1)^{2025} = -1$.\nVậy giá trị của biểu thức $P$ là $-1$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q28": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $\\max A = 6$ tại $x = 2$; b) $\\max B = \\frac{9}{4}$ tại $x = \\frac{1}{2}$",
+      "solution": "Ta đặt dấu trừ ra ngoài để đưa biểu thức về dạng hằng số trừ đi bình phương của một hiệu:\n\na) Ta có $A = -x^{2} + 4x + 2 = -(x^{2} - 4x + 4) + 6 = -(x - 2)^{2} + 6$.\nVì $(x - 2)^{2} \\ge 0$ với mọi $x \\in \\mathbb{R}$ nên $-(x - 2)^{2} \\le 0$, suy ra $A = -(x - 2)^{2} + 6 \\le 6$.\nDấu \"$=$\" xảy ra khi $x - 2 = 0 \\Leftrightarrow x = 2$.\nVậy giá trị lớn nhất của $A$ là $6$ tại $x = 2$.\n\nb) Ta có $B = x - x^{2} + 2 = -\\left(x^{2} - x + \\frac{1}{4}\\right) + \\frac{9}{4} = -\\left(x - \\frac{1}{2}\\right)^{2} + \\frac{9}{4}$.\nVì $\\left(x - \\frac{1}{2}\\right)^{2} \\ge 0$ với mọi $x \\in \\mathbb{R}$ nên $-\\left(x - \\frac{1}{2}\\right)^{2} \\le 0$, suy ra $B \\le \\frac{9}{4}$.\nDấu \"$=$\" xảy ra khi $x - \\frac{1}{2} = 0 \\Leftrightarrow x = \\frac{1}{2}$.\nVậy giá trị lớn nhất của $B$ là $\\frac{9}{4}$ tại $x = \\frac{1}{2}$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q29": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Điều phải chứng minh",
+      "solution": "Từ đẳng thức đã cho $a^{2} + b^{2} + c^{2} = ab + bc + ca$, ta chuyển vế rồi nhân cả hai vế với $2$:\n$2(a^{2} + b^{2} + c^{2} - ab - bc - ca) = 0$\n$\\Leftrightarrow 2a^{2} + 2b^{2} + 2c^{2} - 2ab - 2bc - 2ca = 0$.\n\nNhóm các hạng tử thành tổng của ba bình phương:\n$(a^{2} - 2ab + b^{2}) + (b^{2} - 2bc + c^{2}) + (c^{2} - 2ca + a^{2}) = 0$\n$\\Leftrightarrow (a - b)^{2} + (b - c)^{2} + (c - a)^{2} = 0$.\n\nVì $(a - b)^{2} \\ge 0$, $(b - c)^{2} \\ge 0$ và $(c - a)^{2} \\ge 0$ với mọi số thực $a, b, c$, nên tổng của chúng bằng $0$ khi và chỉ khi từng bình phương đều bằng $0$:\n$\\begin{cases} a - b = 0 \\\\ b - c = 0 \\\\ c - a = 0 \\end{cases} \\Leftrightarrow a = b = c$.\nVậy ta có điều phải chứng minh.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_01_499002_q30": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $\\min M = \\frac{4047}{2}$ tại $x = \\frac{3}{2}, y = \\frac{1}{2}$; b) $\\min N = -5$ tại $x = 7, y = 1$",
+      "solution": "a) Ta nhóm các hạng tử chứa $x$ để tạo bình phương đúng:\n$M = [x^{2} - 2x(y + 1) + (y + 1)^{2}] - (y + 1)^{2} + 3y^{2} + 2025$\n$= (x - y - 1)^{2} + 2y^{2} - 2y + 2024$\n$= (x - y - 1)^{2} + 2\\left(y^{2} - y + \\frac{1}{4}\\right) + 2024 - \\frac{1}{2}$\n$= (x - y - 1)^{2} + 2\\left(y - \\frac{1}{2}\\right)^{2} + \\frac{4047}{2}$.\nVì $(x - y - 1)^{2} \\ge 0$ và $2\\left(y - \\frac{1}{2}\\right)^{2} \\ge 0$ nên $M \\ge \\frac{4047}{2}$. Dấu \"$=$\" xảy ra khi $y = \\frac{1}{2}$ và $x = y + 1 = \\frac{3}{2}$. Vậy $\\min M = \\frac{4047}{2}$ tại $x = \\frac{3}{2}, y = \\frac{1}{2}$.\n\nb) Ta nhóm các hạng tử chứa $x$:\n$N = x^{2} - 2x(y + 6) + (y + 6)^{2} - (y + 6)^{2} + 6y^{2} + 2y + 36$\n$= (x - y - 6)^{2} - (y^{2} + 12y + 36) + 6y^{2} + 2y + 36$\n$= (x - y - 6)^{2} + 5y^{2} - 10y$\n$= (x - y - 6)^{2} + 5(y - 1)^{2} - 5 \\ge -5$.\nDấu \"$=$\" xảy ra khi $y = 1$ và $x = y + 6 = 7$. Vậy $\\min N = -5$ tại $x = 7, y = 1$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q1": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $a^{3} - 125$; b) $x^{3} + 8y^{3}$",
+      "solution": "Áp dụng các hằng đẳng thức hiệu hai lập phương $A^{3} - B^{3} = (A - B)(A^{2} + AB + B^{2})$ và tổng hai lập phương $A^{3} + B^{3} = (A + B)(A^{2} - AB + B^{2})$, ta có:\n\na) $(a - 5)(a^{2} + 5a + 25) = (a - 5)(a^{2} + a \\cdot 5 + 5^{2}) = a^{3} - 5^{3} = a^{3} - 125$.\n\nb) $(x + 2y)(x^{2} - 2xy + 4y^{2}) = (x + 2y)[x^{2} - x \\cdot (2y) + (2y)^{2}] = x^{3} + (2y)^{3} = x^{3} + 8y^{3}$.\n\nVậy đa thức thu được ở câu a) là $a^{3} - 125$ và ở câu b) là $x^{3} + 8y^{3}$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q2": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $(x+3)(x^{2}-3x+9)$; b) $\\left(x-\\frac{1}{2}\\right)\\left(x^{2}+\\frac{1}{2}x+\\frac{1}{4}\\right)$; c) $(2x+y)(4x^{2}-2xy+y^{2})$; d) $(2x-3y)(4x^{2}+6xy+9y^{2})$",
+      "solution": "Áp dụng hằng đẳng thức tổng hai lập phương $A^{3} + B^{3} = (A + B)(A^{2} - AB + B^{2})$ và hiệu hai lập phương $A^{3} - B^{3} = (A - B)(A^{2} + AB + B^{2})$:\n\na) $x^{3} + 27 = x^{3} + 3^{3} = (x + 3)(x^{2} - 3x + 9)$.\n\nb) $x^{3} - \\frac{1}{8} = x^{3} - \\left(\\frac{1}{2}\\right)^{3} = \\left(x - \\frac{1}{2}\\right)\\left(x^{2} + \\frac{1}{2}x + \\frac{1}{4}\\right)$.\n\nc) $8x^{3} + y^{3} = (2x)^{3} + y^{3} = (2x + y)[(2x)^{2} - 2xy + y^{2}] = (2x + y)(4x^{2} - 2xy + y^{2})$.\n\nd) $8x^{3} - 27y^{3} = (2x)^{3} - (3y)^{3} = (2x - 3y)[(2x)^{2} + 2x \\cdot 3y + (3y)^{2}] = (2x - 3y)(4x^{2} + 6xy + 9y^{2})$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q3": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $x^{3} + 64$; b) $8x^{3} - y^{3}$",
+      "solution": "Áp dụng hằng đẳng thức tổng hai lập phương $(A + B)(A^{2} - AB + B^{2}) = A^{3} + B^{3}$ và hiệu hai lập phương $(A - B)(A^{2} + AB + B^{2}) = A^{3} - B^{3}$:\n\na) $(x + 4)(x^{2} - 4x + 16) = (x + 4)(x^{2} - x \\cdot 4 + 4^{2}) = x^{3} + 4^{3} = x^{3} + 64$.\n\nb) $(4x^{2} + 2xy + y^{2})(2x - y) = (2x - y)[(2x)^{2} + 2x \\cdot y + y^{2}] = (2x)^{3} - y^{3} = 8x^{3} - y^{3}$.\n\nVậy các biểu thức được viết dưới dạng tổng hoặc hiệu hai lập phương lần lượt là $x^{3} + 4^{3}$ (hay $x^{3} + 64$) và $(2x)^{3} - y^{3}$ (hay $8x^{3} - y^{3}$).",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q4": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $(5x-4)(5x+4)$; b) $(4a-3b)(4a+3b)$; c) $(2x+1)(4x^{2}-2x+1)$; d) $(5x+3y)(25x^{2}-15xy+9y^{2})$; e) $(2x-5)(4x^{2}+10x+25)$; g) $(3x-y)(9x^{2}+3xy+y^{2})$",
+      "solution": "Áp dụng các hằng đẳng thức hiệu hai bình phương, tổng hai lập phương và hiệu hai lập phương:\n\na) $25x^{2} - 16 = (5x)^{2} - 4^{2} = (5x - 4)(5x + 4)$.\n\nb) $16a^{2} - 9b^{2} = (4a)^{2} - (3b)^{2} = (4a - 3b)(4a + 3b)$.\n\nc) $8x^{3} + 1 = (2x)^{3} + 1^{3} = (2x + 1)(4x^{2} - 2x + 1)$.\n\nd) $125x^{3} + 27y^{3} = (5x)^{3} + (3y)^{3} = (5x + 3y)(25x^{2} - 15xy + 9y^{2})$.\n\ne) $8x^{3} - 125 = (2x)^{3} - 5^{3} = (2x - 5)(4x^{2} + 10x + 25)$.\n\ng) $27x^{3} - y^{3} = (3x)^{3} - y^{3} = (3x - y)(9x^{2} + 3xy + y^{2})$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q5": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $8x$; b) lần lượt là $3x$ và $9x^{2}$",
+      "solution": "Áp dụng hằng đẳng thức tổng hai lập phương và hiệu hai lập phương:\n\na) Ta có $x^{3} + 512 = x^{3} + 8^{3} = (x + 8)(x^{2} - x \\cdot 8 + 8^{2}) = (x + 8)(x^{2} - 8x + 64)$.\nSo sánh với vế phải $(x + 8)(x^{2} - \\square + 64)$, biểu thức thích hợp cần thay vào $\\square$ là $8x$.\n\nb) Ta có $27x^{3} - 8y^{3} = (3x)^{3} - (2y)^{3} = (3x - 2y)[(3x)^{2} + (3x)(2y) + (2y)^{2}] = (3x - 2y)(9x^{2} + 6xy + 4y^{2})$.\nSo sánh với vế phải $(\\square - 2y)(\\square + 6xy + 4y^{2})$, các biểu thức thích hợp cần thay vào hai ô $\\square$ lần lượt là $3x$ và $9x^{2}$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q6": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $28y^{3}$; b) $(x - 2y)(x^{2} + 2xy + 4y^{2})$",
+      "solution": "a) Đối với đa thức $27y^{3} + y^{3}$, ta có thể đặt nhân tử chung $y^{3}$ hoặc áp dụng hằng đẳng thức tổng hai lập phương:\n$27y^{3} + y^{3} = y^{3}(27 + 1) = 28y^{3}$ (hoặc viết theo tổng hai lập phương: $(3y)^{3} + y^{3} = (3y + y)(9y^{2} - 3y^{2} + y^{2}) = 4y \\cdot 7y^{2} = 28y^{3}$).\n\nb) Áp dụng hằng đẳng thức hiệu hai lập phương $A^{3} - B^{3} = (A - B)(A^{2} + AB + B^{2})$ với $A = x$ và $B = 2y$:\n$x^{3} - 8y^{3} = x^{3} - (2y)^{3} = (x - 2y)[x^{2} + x \\cdot (2y) + (2y)^{2}] = (x - 2y)(x^{2} + 2xy + 4y^{2})$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q7": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $4$; b) $144$; c) $35$; d) $387$",
+      "solution": "Sử dụng các hằng đẳng thức biến đổi theo tổng, hiệu và tích hai số:\n\na) Ta có $(x - y)^{2} = x^{2} - 2xy + y^{2} = (x^{2} + 2xy + y^{2}) - 4xy = (x + y)^{2} - 4xy$.\nThay $x + y = 12$ và $xy = 35$, ta được: $(x - y)^{2} = 12^{2} - 4 \\cdot 35 = 144 - 140 = 4$.\n\nb) Ta có $(x + y)^{2} = (x - y)^{2} + 4xy$.\nThay $x - y = 8$ và $xy = 20$, ta được: $(x + y)^{2} = 8^{2} + 4 \\cdot 20 = 64 + 80 = 144$.\n\nc) Ta có $x^{3} + y^{3} = (x + y)^{3} - 3xy(x + y)$.\nThay $x + y = 5$ và $xy = 6$, ta được: $x^{3} + y^{3} = 5^{3} - 3 \\cdot 6 \\cdot 5 = 125 - 90 = 35$.\n\nd) Ta có $x^{3} - y^{3} = (x - y)^{3} + 3xy(x - y)$.\nThay $x - y = 3$ và $xy = 40$, ta được: $x^{3} - y^{3} = 3^{3} + 3 \\cdot 40 \\cdot 3 = 27 + 360 = 387$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q8": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "C = 4; D = 4; E = 35; G = -65 (đều không phụ thuộc vào x)",
+      "solution": "Để chứng minh giá trị của mỗi biểu thức không phụ thuộc vào biến $x$, ta thực hiện rút gọn từng biểu thức bằng các hằng đẳng thức đáng nhớ:\n\na) $C = (3x-1)^2 + (3x+1)^2 - 2(3x-1)(3x+1)$\nÁp dụng hằng đẳng thức bình phương của một hiệu $A^2 - 2AB + B^2 = (A-B)^2$ với $A = 3x-1$ và $B = 3x+1$, ta được:\n$C = [(3x-1) - (3x+1)]^2 = (3x - 1 - 3x - 1)^2 = (-2)^2 = 4$.\n\nb) $D = (x+2)^3 - (x-2)^3 - 12(x^2+1)$\nKhai triển lập phương của tổng và hiệu:\n$D = (x^3 + 6x^2 + 12x + 8) - (x^3 - 6x^2 + 12x - 8) - 12x^2 - 12$\n$= x^3 + 6x^2 + 12x + 8 - x^3 + 6x^2 - 12x + 8 - 12x^2 - 12 = 4$.\n\nc) $E = (x+3)(x^2-3x+9) - (x-2)(x^2+2x+4)$\nÁp dụng tổng và hiệu hai lập phương:\n$E = (x^3 + 3^3) - (x^3 - 2^3) = x^3 + 27 - x^3 + 8 = 35$.\n\nd) $G = (2x-1)(4x^2+2x+1) - 8(x+2)(x^2-2x+4)$\n$= [(2x)^3 - 1^3] - 8(x^3 + 2^3) = (8x^3 - 1) - 8(x^3 + 8) = 8x^3 - 1 - 8x^3 - 64 = -65$.\n\nKết quả các biểu thức đều là hằng số nên giá trị của chúng không phụ thuộc vào biến $x$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q9": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "2x^3",
+      "solution": "Đặt biểu thức cần rút gọn là $A$:\n$A = (x-2y)(x^2+2xy+4y^2) + (x+2y)(x^2-2xy+4y^2)$.\n\nNhận thấy từng tích trong biểu thức có dạng của hằng đẳng thức hiệu hai lập phương $a^3 - b^3 = (a-b)(a^2+ab+b^2)$ và tổng hai lập phương $a^3 + b^3 = (a+b)(a^2-ab+b^2)$ với $a = x$ và $b = 2y$:\n- Ta có $(x-2y)(x^2 + x \\cdot 2y + (2y)^2) = x^3 - (2y)^3 = x^3 - 8y^3$.\n- Ta có $(x+2y)(x^2 - x \\cdot 2y + (2y)^2) = x^3 + (2y)^3 = x^3 + 8y^3$.\n\nThay vào biểu thức $A$, ta được:\n$A = (x^3 - 8y^3) + (x^3 + 8y^3) = x^3 - 8y^3 + x^3 + 8y^3 = 2x^3$.\n\nVậy biểu thức sau khi rút gọn là $2x^3$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q10": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) 125x^3 + 75x^2 + 15x + 1; b) x^3 - 6x^2y + 12xy^2 - 8y^3; c) 64x^3 + 125; d) 216x^3 - 1/27",
+      "solution": "Áp dụng các hằng đẳng thức đáng nhớ về lập phương của một tổng, lập phương của một hiệu, tổng và hiệu hai lập phương, ta viết các biểu thức thành đa thức như sau:\n\na) $(5x+1)^3 = (5x)^3 + 3 \\cdot (5x)^2 \\cdot 1 + 3 \\cdot 5x \\cdot 1^2 + 1^3$\n$= 125x^3 + 3 \\cdot 25x^2 + 15x + 1 = 125x^3 + 75x^2 + 15x + 1$.\n\nb) $(x-2y)^3 = x^3 - 3 \\cdot x^2 \\cdot 2y + 3 \\cdot x \\cdot (2y)^2 - (2y)^3$\n$= x^3 - 6x^2y + 12xy^2 - 8y^3$.\n\nc) $(4x+5)(16x^2-20x+25) = (4x+5)[(4x)^2 - 4x \\cdot 5 + 5^2]$\n$= (4x)^3 + 5^3 = 64x^3 + 125$.\n\nd) $\\left(6x-\\frac{1}{3}\\right)\\left(36x^2+2x+\\frac{1}{9}\\right) = \\left(6x-\\frac{1}{3}\\right)\\left[(6x)^2 + 6x \\cdot \\frac{1}{3} + \\left(\\frac{1}{3}\\right)^2\\right]$\n$= (6x)^3 - \\left(\\frac{1}{3}\\right)^3 = 216x^3 - \\frac{1}{27}$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q11": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) M = x^3 + 27; b) N = 1 - 27x^3; c) P = x^3 - 1/8; d) Q = 8x^3 + 27y^3",
+      "solution": "Áp dụng các hằng đẳng thức tổng hai lập phương $A^3 + B^3 = (A+B)(A^2-AB+B^2)$ và hiệu hai lập phương $A^3 - B^3 = (A-B)(A^2+AB+B^2)$ để thực hiện các phép tính:\n\na) $M = (x+3)(x^2-3x+9) = (x+3)(x^2 - x \\cdot 3 + 3^2) = x^3 + 3^3 = x^3 + 27$.\n\nb) $N = (1-3x)(1+3x+9x^2) = (1-3x)[1^2 + 1 \\cdot 3x + (3x)^2] = 1^3 - (3x)^3 = 1 - 27x^3$.\n\nc) $P = \\left(x-\\frac{1}{2}\\right)\\left(x^2+\\frac{x}{2}+\\frac{1}{4}\\right) = \\left(x-\\frac{1}{2}\\right)\\left[x^2 + x \\cdot \\frac{1}{2} + \\left(\\frac{1}{2}\\right)^2\\right] = x^3 - \\left(\\frac{1}{2}\\right)^3 = x^3 - \\frac{1}{8}$.\n\nd) $Q = (2x+3y)(4x^2-6xy+9y^2) = (2x+3y)[(2x)^2 - 2x \\cdot 3y + (3y)^2] = (2x)^3 + (3y)^3 = 8x^3 + 27y^3$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q12": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) (x+1)(x^2-x+1); b) (x-1/3)(x^2+x/3+1/9); c) (x-3y)(x^2+3xy+9y^2); d) (3x+2y)(9x^2-6xy+4y^2)",
+      "solution": "Áp dụng hằng đẳng thức tổng hai lập phương $A^3+B^3=(A+B)(A^2-AB+B^2)$ và hiệu hai lập phương $A^3-B^3=(A-B)(A^2+AB+B^2)$, ta viết các biểu thức dưới dạng tích:\n\na) $x^3 + 1 = x^3 + 1^3 = (x+1)(x^2 - x \\cdot 1 + 1^2) = (x+1)(x^2-x+1)$.\n\nb) $x^3 - \\frac{1}{27} = x^3 - \\left(\\frac{1}{3}\\right)^3 = \\left(x - \\frac{1}{3}\\right)\\left[x^2 + x \\cdot \\frac{1}{3} + \\left(\\frac{1}{3}\\right)^2\\right] = \\left(x - \\frac{1}{3}\\right)\\left(x^2 + \\frac{x}{3} + \\frac{1}{9}\\right)$.\n\nc) $x^3 - 27y^3 = x^3 - (3y)^3 = (x-3y)[x^2 + x \\cdot 3y + (3y)^2] = (x-3y)(x^2+3xy+9y^2)$.\n\nd) $27x^3 + 8y^3 = (3x)^3 + (2y)^3 = (3x+2y)[(3x)^2 - 3x \\cdot 2y + (2y)^2] = (3x+2y)(9x^2-6xy+4y^2)$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q13": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) x^3 - 27; b) 27x^3 - 1; c) 1 - x^3/8; d) x^3/27 - y^3",
+      "solution": "Sử dụng hằng đẳng thức hiệu hai lập phương $(A-B)(A^2+AB+B^2) = A^3 - B^3$ để đơn giản hóa từng biểu thức:\n\na) $(x-3)(x^2+3x+9) = (x-3)(x^2 + x \\cdot 3 + 3^2) = x^3 - 3^3 = x^3 - 27$.\n\nb) $(3x-1)(9x^2+3x+1) = (3x-1)[(3x)^2 + 3x \\cdot 1 + 1^2] = (3x)^3 - 1^3 = 27x^3 - 1$.\n\nc) $\\left(1-\\frac{x}{2}\\right)\\left(1+\\frac{x}{2}+\\frac{x^2}{4}\\right) = \\left(1-\\frac{x}{2}\\right)\\left[1^2 + 1 \\cdot \\frac{x}{2} + \\left(\\frac{x}{2}\\right)^2\\right] = 1^3 - \\left(\\frac{x}{2}\\right)^3 = 1 - \\frac{x^3}{8}$.\n\nd) $\\left(\\frac{x}{3}-y\\right)\\left(\\frac{x^2}{9}+\\frac{xy}{3}+y^2\\right) = \\left(\\frac{x}{3}-y\\right)\\left[\\left(\\frac{x}{3}\\right)^2 + \\frac{x}{3} \\cdot y + y^2\\right] = \\left(\\frac{x}{3}\\right)^3 - y^3 = \\frac{x^3}{27} - y^3$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q14": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a^3 + b^3 = 28",
+      "solution": "1. Chứng minh đẳng thức:\nBiến đổi vế phải ($\\text{VP}$), áp dụng hằng đẳng thức lập phương của một tổng $(a+b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$:\n$$\\text{VP} = (a+b)^3 - 3ab(a+b) = a^3 + 3a^2b + 3ab^2 + b^3 - 3a^2b - 3ab^2$$\nThu gọn các hạng tử đồng dạng:\n$$\\text{VP} = a^3 + b^3 + (3a^2b - 3a^2b) + (3ab^2 - 3ab^2) = a^3 + b^3 = \\text{VT}.$$\nVậy $a^3 + b^3 = (a+b)^3 - 3ab(a+b)$ (điều phải chứng minh).\n\n2. Áp dụng:\nThay $a+b = 4$ và $ab = 3$ vào đẳng thức vừa chứng minh ở trên, ta có:\n$$a^3 + b^3 = (a+b)^3 - 3ab(a+b) = 4^3 - 3 \\cdot 3 \\cdot 4 = 64 - 36 = 28.$$\nVậy $a^3 + b^3 = 28$.",
+      "needsImageCheck": false
+    },
+    "ex_0_01_02_499003_q15": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) 1330; b) 378",
+      "solution": "a) Áp dụng hằng đẳng thức hiệu hai lập phương $A^3 - B^3 = (A-B)(A^2+AB+B^2)$ với $A = 11$ và $B = 1$:\n$$11^3 - 1 = 11^3 - 1^3 = (11-1)(11^2 + 11 \\cdot 1 + 1^2) = 10 \\cdot (121 + 11 + 1) = 10 \\cdot 133 = 1330.$$\n\nb) Ta biến đổi biểu thức $x^3 - y^3$ theo $x-y$ và $xy$ bằng cách sử dụng hằng đẳng thức lập phương của một hiệu $(x-y)^3 = x^3 - 3x^2y + 3xy^2 - y^3 = x^3 - y^3 - 3xy(x-y)$.\nSuy ra:\n$$x^3 - y^3 = (x-y)^3 + 3xy(x-y).$$\nThay $x-y = 6$ và $xy = 9$ vào biểu thức trên, ta được:\n$$x^3 - y^3 = 6^3 + 3 \\cdot 9 \\cdot 6 = 216 + 162 = 378.$$\nVậy giá trị của $x^3 - y^3$ là $378$.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q4": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) (x+3)(x-3+y); b) (x+1)(xy+x-1)",
+      "solution": "Sử dụng phương pháp nhóm hạng tử, dùng hằng đẳng thức và đặt nhân tử chung để phân tích các đa thức sau thành nhân tử:\n\na) $A = x^2 - 9 + xy + 3y$\nNhóm hai hạng tử đầu và hai hạng tử cuối:\n$A = (x^2 - 9) + (xy + 3y)$\nÁp dụng hằng đẳng thức hiệu hai bình phương $x^2 - 9 = (x-3)(x+3)$ và đặt nhân tử chung $y$ ở nhóm thứ hai:\n$A = (x-3)(x+3) + y(x+3) = (x+3)(x-3+y)$.\n\nb) $B = x^2y + x^2 + xy - 1$\nNhóm các hạng tử có nhân tử chung $xy$ và cặp hiệu hai bình phương $x^2 - 1$:\n$B = (x^2y + xy) + (x^2 - 1) = xy(x+1) + (x-1)(x+1)$\nĐặt nhân tử chung $(x+1)$ ra ngoài:\n$B = (x+1)(xy + x - 1)$.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q5": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) (x-5)^2; b) (x-3-y)(x-3+y); c) (x-2y-3)(x-2y+3); d) x(x-3-y)(x-3+y)",
+      "solution": "Vận dụng phương pháp đặt nhân tử chung, nhóm hạng tử và các hằng đẳng thức đáng nhớ:\n\na) $A = x^2 - 10x + 25 = x^2 - 2 \\cdot x \\cdot 5 + 5^2 = (x-5)^2$.\n\nb) $B = (x-3)^2 - y^2 = [(x-3) - y][(x-3) + y] = (x-3-y)(x-3+y)$.\n\nc) $C = x^2 - 4xy + 4y^2 - 9 = (x^2 - 4xy + 4y^2) - 3^2$\n$= (x-2y)^2 - 3^2 = (x-2y-3)(x-2y+3)$.\n\nd) $D = x^3 - 6x^2 - xy^2 + 9x$\nTrước hết đặt nhân tử chung $x$ ra ngoài:\n$D = x(x^2 - 6x + 9 - y^2)$\nNhóm ba hạng tử đầu trong ngoặc thành hằng đẳng thức bình phương của một hiệu:\n$D = x[(x^2 - 6x + 9) - y^2] = x[(x-3)^2 - y^2]$\nTiếp tục áp dụng hiệu hai bình phương:\n$D = x(x-3-y)(x-3+y)$.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q6": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) 3xy(x-1)^2; b) (y+z)(x-13); c) (x-5y)(a-b); d) (x-y)(x+y+4)",
+      "solution": "Phân tích các đa thức thành nhân tử bằng cách đặt nhân tử chung, nhóm hạng tử và dùng hằng đẳng thức:\n\na) $A = 3x^3y - 6x^2y + 3xy = 3xy(x^2 - 2x + 1) = 3xy(x-1)^2$.\n\nb) $B = xy + xz - 13y - 13z = (xy + xz) - (13y + 13z)$\n$= x(y+z) - 13(y+z) = (y+z)(x-13)$.\n\nc) $C = ax - 5ay - bx + 5by = (ax - 5ay) - (bx - 5by)$\n$= a(x-5y) - b(x-5y) = (x-5y)(a-b)$.\n\nd) $D = x^2 - y^2 + 4x - 4y = (x^2 - y^2) + (4x - 4y)$\n$= (x-y)(x+y) + 4(x-y) = (x-y)(x+y+4)$.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q7": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) (2x+1-3y)(2x+1+3y); b) (2y-3-6x)(2y-3+6x); c) x(xy-1)^2; d) (x-y)(x^2-5xy+7y^2)",
+      "solution": "Sử dụng phương pháp tách, nhóm hạng tử kết hợp với hằng đẳng thức đáng nhớ:\n\na) $A = 4x^2 - 9y^2 + 4x + 1 = (4x^2 + 4x + 1) - 9y^2 = (2x+1)^2 - (3y)^2$\n$= (2x+1-3y)(2x+1+3y)$.\n\nb) $B = 4y^2 - 36x^2 - 12y + 9 = (4y^2 - 12y + 9) - 36x^2 = (2y-3)^2 - (6x)^2$\n$= (2y-3-6x)(2y-3+6x)$.\n\nc) $C = x^3y^2 - 2x^2y + x = x(x^2y^2 - 2xy + 1) = x[(xy)^2 - 2 \\cdot xy \\cdot 1 + 1^2] = x(xy-1)^2$.\n\nd) $D = x^3 - 6x^2y + 12xy^2 - 7y^3$\nTách $-7y^3 = -8y^3 + y^3$ để tạo thành hằng đẳng thức lập phương của một hiệu:\n$D = (x^3 - 6x^2y + 12xy^2 - 8y^3) + y^3 = (x-2y)^3 + y^3$\nÁp dụng tổng hai lập phương:\n$D = (x-2y+y)[(x-2y)^2 - (x-2y)y + y^2]$\n$= (x-y)(x^2 - 4xy + 4y^2 - xy + 2y^2 + y^2) = (x-y)(x^2 - 5xy + 7y^2)$.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q8": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $(x+4)(7x-2)$; b) $(x-7)(x-2)(x+2)$; c) $(x-5)(8-x)$; d) $(y-4)(x-2)(x+2)$",
+      "solution": "Áp dụng các phương pháp đặt nhân tử chung, nhóm hạng tử và dùng hằng đẳng thức hiệu hai bình phương $a^2 - b^2 = (a-b)(a+b)$:\n\na) $A = (4x+1)^2 - (3x-3)^2 = [(4x+1) - (3x-3)][(4x+1) + (3x-3)] = (4x+1-3x+3)(4x+1+3x-3) = (x+4)(7x-2)$.\n\nb) $B = x^2(x-7) + 4(7-x) = x^2(x-7) - 4(x-7) = (x-7)(x^2-4) = (x-7)(x-2)(x+2)$.\n\nc) $C = (x^2-25) + (3-2x)(x-5) = (x-5)(x+5) + (3-2x)(x-5) = (x-5)(x+5+3-2x) = (x-5)(8-x)$.\n\nd) $D = (x^2y - 4x^2) + (16 - 4y) = x^2(y-4) - 4(y-4) = (y-4)(x^2-4) = (y-4)(x-2)(x+2)$.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q9": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $(x-1)(x-2)$; b) $(x-3)(x+2)$; c) $(x-2)(2x-1)$; d) $(x+5)(3x-1)$",
+      "solution": "Sử dụng phương pháp tách hạng tử bậc nhất để nhóm nhân tử chung đối với tam thức bậc hai $ax^2 + bx + c$:\n\na) $A = x^2 - 3x + 2 = x^2 - x - 2x + 2 = x(x-1) - 2(x-1) = (x-1)(x-2)$.\n\nb) $B = x^2 - x - 6 = x^2 - 3x + 2x - 6 = x(x-3) + 2(x-3) = (x-3)(x+2)$.\n\nc) $C = 2x^2 - 5x + 2 = 2x^2 - 4x - x + 2 = 2x(x-2) - (x-2) = (x-2)(2x-1)$.\n\nd) $D = 3x^2 + 14x - 5 = 3x^2 + 15x - x - 5 = 3x(x+5) - (x+5) = (x+5)(3x-1)$.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q10": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $(2x-1)^2$; b) $(2x-3)(2x+1)$; c) $(2x-3)(2x+5)$; d) $(x-5y)(x+y)$",
+      "solution": "Áp dụng hằng đẳng thức bình phương một tổng/hiệu và hiệu hai bình phương hoặc tách hạng tử:\n\na) $A = 4x^2 - 4x + 1 = (2x)^2 - 2\\cdot 2x \\cdot 1 + 1^2 = (2x-1)^2$.\n\nb) $B = 4x^2 - 4x - 3 = (4x^2 - 4x + 1) - 4 = (2x-1)^2 - 2^2 = (2x-1-2)(2x-1+2) = (2x-3)(2x+1)$.\n\nc) $C = 4x^2 + 4x - 15 = (4x^2 + 4x + 1) - 16 = (2x+1)^2 - 4^2 = (2x+1-4)(2x+1+4) = (2x-3)(2x+5)$.\n\nd) $D = x^2 - 4xy - 5y^2 = x^2 - 5xy + xy - 5y^2 = x(x-5y) + y(x-5y) = (x-5y)(x+y)$.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q11": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $(x-y-3)(x+y-3)$; b) $(2x-y+2)(2x+y-2)$; c) $(y+z)(x+z)$; d) $(x-2y)(x-2y+z)$",
+      "solution": "Nhóm các hạng tử thích hợp để xuất hiện hằng đẳng thức hoặc nhân tử chung:\n\na) $A = (x^2 - 6x + 9) - y^2 = (x-3)^2 - y^2 = (x-3-y)(x-3+y) = (x-y-3)(x+y-3)$.\n\nb) $B = 4x^2 - (y^2 - 4y + 4) = (2x)^2 - (y-2)^2 = [2x - (y-2)][2x + (y-2)] = (2x-y+2)(2x+y-2)$.\n\nc) $C = (xy + xz) + (z^2 + yz) = x(y+z) + z(y+z) = (y+z)(x+z)$.\n\nd) $D = (x^2 - 4xy + 4y^2) + (xz - 2yz) = (x-2y)^2 + z(x-2y) = (x-2y)(x-2y+z)$.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q12": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $(2x-3y)^2$; b) $(x+2)^3$; c) $(2y-1)^3$; d) $(2x-y)(2x+3y)$; e) $(3y+2)(9y^2-6y+4)$; g) $(4-5x)(16+20x+25x^2)$",
+      "solution": "Áp dụng trực tiếp các hằng đẳng thức đáng nhớ:\n\na) $A = 4x^2 - 12xy + 9y^2 = (2x)^2 - 2\\cdot 2x \\cdot 3y + (3y)^2 = (2x-3y)^2$.\n\nb) $B = x^3 + 6x^2 + 12x + 8 = x^3 + 3\\cdot x^2\\cdot 2 + 3\\cdot x\\cdot 2^2 + 2^3 = (x+2)^3$.\n\nc) $C = 8y^3 - 12y^2 + 6y - 1 = (2y)^3 - 3\\cdot (2y)^2\\cdot 1 + 3\\cdot 2y \\cdot 1^2 - 1^3 = (2y-1)^3$.\n\nd) $D = (2x+y)^2 - 4y^2 = (2x+y)^2 - (2y)^2 = (2x+y-2y)(2x+y+2y) = (2x-y)(2x+3y)$.\n\ne) $E = 27y^3 + 8 = (3y)^3 + 2^3 = (3y+2)[(3y)^2 - 3y\\cdot 2 + 2^2] = (3y+2)(9y^2-6y+4)$.\n\ng) $F = 64 - 125x^3 = 4^3 - (5x)^3 = (4-5x)[4^2 + 4\\cdot 5x + (5x)^2] = (4-5x)(16+20x+25x^2)$.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q13": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $(a+3b-1)(a+3b+1)$; b) $-2(2x-5)$; c) $5(x+3y)(1-3x)$; d) $(x-y)(x^2+2xy+y^2-x)$; e) $(a-b-3)(a+b-3)$; f) $(x-y-1)(x^2-2x+1+xy-y+y^2)$",
+      "solution": "a) $A = (a^2 + 6ab + 9b^2) - 1 = (a+3b)^2 - 1^2 = (a+3b-1)(a+3b+1)$.\n\nb) $B = (4x^2 - 25) + (2x+7)(5-2x) = (2x-5)(2x+5) - (2x+7)(2x-5) = (2x-5)(2x+5-2x-7) = -2(2x-5)$.\n\nc) $C = 5(x+3y) - 15x(x+3y) = 5(x+3y)(1-3x)$.\n\nd) $D = (x-y)(x+y)^2 - x(x-y) = (x-y)[(x+y)^2 - x] = (x-y)(x^2+2xy+y^2-x)$.\n\ne) $E = (a^2 - 6a + 9) - b^2 = (a-3)^2 - b^2 = (a-3-b)(a-3+b) = (a-b-3)(a+b-3)$.\n\nf) $F = (x^3 - 3x^2 + 3x - 1) - y^3 = (x-1)^3 - y^3 = (x-1-y)[(x-1)^2 + (x-1)y + y^2] = (x-y-1)(x^2-2x+1+xy-y+y^2)$.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q14": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $2xy(x+y-1)(x+y+1)$; b) $(x-y)(x-y+4)$; c) $(x+y)(x+y-1)(x+y+1)$; d) $(x-y-2z)(x-y+2z)$; e) $(x+y)(x-y-1)$; f) $(x-y-z)(x-y+z)$",
+      "solution": "a) $A = 2xy(x^2 + y^2 + 2xy - 1) = 2xy[(x+y)^2 - 1] = 2xy(x+y-1)(x+y+1)$.\n\nb) $B = (x^2 - 2xy + y^2) + (4x - 4y) = (x-y)^2 + 4(x-y) = (x-y)(x-y+4)$.\n\nc) $C = (x^3 + 3x^2y + 3xy^2 + y^3) - (x+y) = (x+y)^3 - (x+y) = (x+y)[(x+y)^2 - 1] = (x+y)(x+y-1)(x+y+1)$.\n\nd) $D = (x^2 - 2xy + y^2) - 4z^2 = (x-y)^2 - (2z)^2 = (x-y-2z)(x-y+2z)$.\n\ne) $E = (x^2 - y^2) - (x+y) = (x-y)(x+y) - (x+y) = (x+y)(x-y-1)$.\n\nf) $F = (x^2 - 2xy + y^2) - z^2 = (x-y)^2 - z^2 = (x-y-z)(x-y+z)$.",
+      "needsImageCheck": false
+    },
+    "ex_0_02_01_499005_q15": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$n = 3$",
+      "solution": "Ta phân tích đa thức $A$ thành nhân tử:\n$$A = (n^2 + 10)^2 - 36n^2 = (n^2 + 10)^2 - (6n)^2 = (n^2 - 6n + 10)(n^2 + 6n + 10).$$\nVới $n \\in \\mathbb{N}$, ta có:\n$n^2 - 6n + 10 = (n - 3)^2 + 1 \\ge 1 > 0$ và $n^2 + 6n + 10 \\ge 10 > 1$.\nHơn nữa, vì $n \\ge 0$ nên $n^2 - 6n + 10 \\le n^2 + 6n + 10$.\nDo $A$ là tích của hai số nguyên dương lớn hơn hoặc bằng $1$, để $A$ là số nguyên tố thì thừa số nhỏ hơn phải bằng $1$:\n$$n^2 - 6n + 10 = 1 \\Leftrightarrow (n - 3)^2 + 1 = 1 \\Leftrightarrow (n - 3)^2 = 0 \\Leftrightarrow n = 3.$$\nThử lại với $n = 3 \\in \\mathbb{N}$: $A = 1 \\cdot (3^2 + 6 \\cdot 3 + 10) = 37$, là số nguyên tố.\nVậy $n = 3$ là giá trị cần tìm.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q11": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) Điều phải chứng minh; b) $MK = 4,8\\text{ cm}$",
+      "solution": "a) Xét $\\Delta KMP$ và $\\Delta MNP$ có:\n$\\widehat{MKP} = \\widehat{NMP} = 90^\\circ$ (vì $MK \\perp NP$ tại $K$ và $\\Delta MNP$ vuông tại $M$);\n$\\widehat{P}$ là góc chung.\nSuy ra $\\Delta KMP \\backsim \\Delta MNP$ (g.g).\n\nb) Áp dụng định lí Pythagore cho $\\Delta MNP$ vuông tại $M$, ta có:\n$$NP^2 = MN^2 + MP^2 = 6^2 + 8^2 = 36 + 64 = 100 \\Rightarrow NP = 10\\text{ cm}.$$\nVì $\\Delta KMP \\backsim \\Delta MNP$ (chứng minh ở câu a) nên các cặp cạnh tương ứng tỉ lệ:\n$$\\frac{MK}{MN} = \\frac{MP}{NP} \\Rightarrow MK = \\frac{MN \\cdot MP}{NP} = \\frac{6 \\cdot 8}{10} = 4,8\\text{ cm}.$$\nVậy độ dài đường cao $MK$ là $4,8\\text{ cm}$.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q12": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) Điều phải chứng minh; b) $S_{HAB} = 8,64\\text{ cm}^2$",
+      "solution": "a) Xét $\\Delta HBA$ và $\\Delta ABC$ có:\n$\\widehat{AHB} = \\widehat{CAB} = 90^\\circ$ (vì $AH \\perp BC$ và $\\Delta ABC$ vuông tại $A$);\n$\\widehat{B}$ là góc chung.\nSuy ra $\\Delta HBA \\backsim \\Delta ABC$ (g.g).\n\nb) Áp dụng định lí Pythagore cho $\\Delta ABC$ vuông tại $A$:\n$$BC^2 = AB^2 + AC^2 = 6^2 + 8^2 = 100 \\Rightarrow BC = 10\\text{ cm}.$$\nVì $\\Delta HBA \\backsim \\Delta ABC$ nên ta có tỉ số đồng dạng:\n$$\\frac{HB}{AB} = \\frac{HA}{AC} = \\frac{AB}{BC} = \\frac{6}{10} = \\frac{3}{5}.$$\nTừ đó tính được: $HB = \\frac{3}{5} \\cdot 6 = 3,6\\text{ cm}$ và $HA = \\frac{3}{5} \\cdot 8 = 4,8\\text{ cm}$.\nTam giác $HAB$ vuông tại $H$ nên diện tích tam giác $HAB$ là:\n$$S_{HAB} = \\frac{1}{2} \\cdot HB \\cdot HA = \\frac{1}{2} \\cdot 3,6 \\cdot 4,8 = 8,64\\text{ cm}^2.$$",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q13": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Điều phải chứng minh",
+      "solution": "a) Xét $\\Delta AHB$ và $\\Delta CAB$ có $\\widehat{AHB} = \\widehat{CAB} = 90^\\circ$ và $\\widehat{B}$ chung nên $\\Delta AHB \\backsim \\Delta CAB$ (g.g).\n\nb) Từ $\\Delta AHB \\backsim \\Delta CAB$ suy ra $\\frac{AH}{CA} = \\frac{AB}{CB}$, hay $AH \\cdot CB = AB \\cdot AC$.\n\nc) Vì $D, E$ lần lượt là hình chiếu của $H$ trên $AB, AC$ nên $HD \\perp AB$, $HE \\perp AC$, suy ra tứ giác $ADHE$ có ba góc vuông $\\widehat{DAE} = \\widehat{ADH} = \\widehat{AEH} = 90^\\circ$, do đó $ADHE$ là hình chữ nhật, kéo theo $AD = HE$.\nXét $\\Delta ADH$ và $\\Delta HDB$ có $\\widehat{ADH} = \\widehat{HDB} = 90^\\circ$ và $\\widehat{DAH} = \\widehat{DHB}$ (cùng phụ với $\\widehat{AHD}$), suy ra $\\Delta ADH \\backsim \\Delta HDB$ (g.g), do đó $\\frac{DA}{HD} = \\frac{HD}{DB} \\Rightarrow HD^2 = DA \\cdot DB$.\nChứng minh tương tự, $\\Delta AEH \\backsim \\Delta HEC$ (g.g) $\\Rightarrow HE^2 = EA \\cdot EC$.\nÁp dụng định lí Pythagore trong $\\Delta ADH$ vuông tại $D$ (với $AD = HE$), ta có:\n$$AH^2 = HD^2 + AD^2 = HD^2 + HE^2 = DA \\cdot DB + EA \\cdot EC.$$",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q14": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Điều phải chứng minh",
+      "solution": "a) Xét $\\Delta ADB$ và $\\Delta KDC$ có:\n$\\widehat{DAB} = \\widehat{DKC} = 90^\\circ$ (do $\\Delta ABC$ vuông tại $A$ và $CK \\perp BD$ tại $K$);\n$\\widehat{ADB} = \\widehat{KDC}$ (hai góc đối đỉnh).\nSuy ra $\\Delta ADB \\backsim \\Delta KDC$ (g.g).\n\nb) Từ $\\Delta ADB \\backsim \\Delta KDC$ suy ra $\\frac{DA}{DK} = \\frac{DB}{DC}$, hay $DA \\cdot DC = DB \\cdot DK$.\n\nc) Xét $\\Delta BIK$ và $\\Delta BCK$ có: $\\widehat{BKI} = \\widehat{BKC} = 90^\\circ$, cạnh $BK$ chung, $\\widehat{IBK} = \\widehat{CBK}$ (do $BD$ là tia phân giác góc $ABC$). Suy ra $\\Delta BIK = \\Delta BCK$ (g.c.g), dẫn đến $BI = BC$.\nMặt khác, theo tính chất đường phân giác $BD$ trong $\\Delta ABC$, ta có:\n$$\\frac{DA}{DC} = \\frac{AB}{BC} \\Rightarrow \\frac{DA}{AB} = \\frac{DC}{BC} = \\frac{DA + DC}{AB + BC} = \\frac{AC}{AB + BC} \\Rightarrow DC = \\frac{AC \\cdot BC}{AB + BC}.$$\nÁp dụng định lí Pythagore trong $\\Delta ABC$ vuông tại $A$: $AC^2 = BC^2 - AB^2 = (BC - AB)(BC + AB)$.\nKhi đó:\n$$AB \\cdot BI + AC \\cdot DC = AB \\cdot BC + \\frac{AC^2 \\cdot BC}{AB + BC} = AB \\cdot BC + (BC - AB) \\cdot BC = BC^2.$$",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q15": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Điều phải chứng minh",
+      "solution": "a) Xét $\\Delta MNC$ và $\\Delta ABC$ có:\n- $\\widehat{NMC} = \\widehat{BAC} = 90^\\circ$ (do $MN \\perp BC$ và $\\Delta ABC$ vuông tại $A$).\n- $\\widehat{C}$ là góc chung.\nSuy ra $\\Delta MNC \\backsim \\Delta ABC$ (g.g).\n\nb) Từ $\\Delta MNC \\backsim \\Delta ABC$ (câu a), ta có tỉ lệ các cạnh tương ứng:\n$\\frac{MN}{AB} = \\frac{MC}{AC} \\Rightarrow MN = \\frac{MC \\cdot AB}{AC}$ (1).\nMặt khác, trong $\\Delta ABC$, $AM$ là đường phân giác của $\\widehat{BAC}$ ($M \\in BC$), nên theo tính chất đường phân giác của tam giác, ta có:\n$\\frac{MB}{MC} = \\frac{AB}{AC} \\Rightarrow MB = \\frac{MC \\cdot AB}{AC}$ (2).\nTừ (1) và (2) suy ra $MN = MB$ (điều phải chứng minh).",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q16": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Điều phải chứng minh",
+      "solution": "a) Xét $\\Delta MNP$ và $\\Delta HNM$ có:\n- $\\widehat{NMP} = \\widehat{NHM} = 90^\\circ$ (do $\\Delta MNP$ vuông tại $M$ và $MH \\perp NP$).\n- $\\widehat{N}$ là góc chung.\nSuy ra $\\Delta MNP \\backsim \\Delta HNM$ (g.g).\n\nb) Vì $D$ và $E$ lần lượt là trung điểm của $MN$ và $NP$ nên $DE$ là đường trung bình của $\\Delta MNP$.\nDo đó $DE = \\frac{1}{2}MP \\Rightarrow MP = 2DE \\Rightarrow MP^2 = 4DE^2$.\nXét $\\Delta MNP$ và $\\Delta HMP$ có:\n- $\\widehat{NMP} = \\widehat{PHM} = 90^\\circ$.\n- $\\widehat{P}$ là góc chung.\nSuy ra $\\Delta MNP \\backsim \\Delta HMP$ (g.g), từ đó có $\\frac{MP}{HP} = \\frac{NP}{MP} \\Rightarrow HP \\cdot NP = MP^2$.\nVậy $HP \\cdot NP = 4DE^2$ (điều phải chứng minh).",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q17": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) DB = 2 cm; b) Điều phải chứng minh",
+      "solution": "a) Trong $\\Delta ABC$, $CD$ là tia phân giác của $\\widehat{ACB}$ ($D \\in AB$). Áp dụng tính chất đường phân giác của tam giác, ta có:\n$\\frac{DA}{DB} = \\frac{CA}{CB} \\Rightarrow \\frac{3}{DB} = \\frac{6}{4} \\Rightarrow DB = \\frac{3 \\cdot 4}{6} = 2\\text{ (cm)}$.\n\nb) Vì $E$ đối xứng với $B$ qua $C$ nên $C$ là trung điểm của $BE$, suy ra $BC = CE$.\nVì $DK \\parallel BC$ (nên $DI \\parallel BC$ và $IK \\parallel CE$), theo hệ quả định lí Thalès:\n- Trong $\\Delta ABC$: $\\frac{DI}{BC} = \\frac{AI}{AC}$.\n- Trong $\\Delta ACE$: $\\frac{IK}{CE} = \\frac{AI}{AC}$.\nSuy ra $\\frac{DI}{BC} = \\frac{IK}{CE}$, mà $BC = CE$ nên $DI = IK$. Vì $I$ nằm giữa $D$ và $K$ nên $I$ là trung điểm của $DK$.\nLại có $DI \\parallel BC \\Rightarrow \\widehat{IDC} = \\widehat{DCB}$ (so le trong), mà $\\widehat{ICD} = \\widehat{DCB}$ (giả thiết) nên $\\widehat{IDC} = \\widehat{ICD}$. Do đó $\\Delta IDC$ cân tại $I$, suy ra $IC = ID = \\frac{1}{2}DK$.\nTrong $\\Delta CDK$ có đường trung tuyến $CI = \\frac{1}{2}DK$ nên $\\Delta CDK$ vuông tại $C$, hay $CK \\perp CD$.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_01_499007_q18": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Điều phải chứng minh",
+      "solution": "a) Xét $\\Delta ADB$ và $\\Delta AEC$ có:\n- $\\widehat{ADB} = \\widehat{AEC} = 90^\\circ$ (do $BD \\perp AC$, $CE \\perp AB$).\n- $\\widehat{A}$ là góc chung.\nSuy ra $\\Delta ADB \\backsim \\Delta AEC$ (g.g).\n\nb) Từ $\\Delta ADB \\backsim \\Delta AEC$ suy ra $\\frac{AD}{AE} = \\frac{AB}{AC} \\Rightarrow \\frac{AD}{AB} = \\frac{AE}{AC}$.\nXét $\\Delta ADE$ và $\\Delta ABC$ có $\\frac{AD}{AB} = \\frac{AE}{AC}$ và $\\widehat{A}$ chung, nên $\\Delta ADE \\backsim \\Delta ABC$ (c.g.c).\nSuy ra $\\widehat{ADE} = \\widehat{ABC}$.\n\nc) Tương tự câu a) và b), ta có $\\Delta AFC \\backsim \\Delta BDC$ (g.g) $\\Rightarrow \\frac{CF}{CD} = \\frac{CA}{CB}$, suy ra $\\Delta CDF \\backsim \\Delta CBA$ (c.g.c) $\\Rightarrow \\widehat{CDF} = \\widehat{CBA} = \\widehat{ABC}$.\nVì $\\Delta ABC$ nhọn nên $H$ nằm trong tam giác và $D, E, F$ nằm trên các cạnh tương ứng. Ta có:\n$\\widehat{EDH} = 90^\\circ - \\widehat{ADE} = 90^\\circ - \\widehat{ABC}$ và $\\widehat{FDH} = 90^\\circ - \\widehat{CDF} = 90^\\circ - \\widehat{ABC}$.\nDo đó $\\widehat{EDH} = \\widehat{FDH}$, tức $DH$ là tia phân giác trong của $\\widehat{EDM}$ (với $H$ nằm trên đoạn $EM$).\nÁp dụng tính chất đường phân giác trong $\\Delta DEM$:\n$\\frac{HE}{HM} = \\frac{DE}{DM} \\Rightarrow DE \\cdot HM = HE \\cdot DM$.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q11": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Điều phải chứng minh",
+      "solution": "a) Xét $\\Delta ABD$ và $\\Delta HAD$ có:\n- $\\widehat{BAD} = \\widehat{AHD} = 90^\\circ$ (do $ABCD$ là hình chữ nhật và $AH \\perp BD$).\n- $\\widehat{ADB}$ là góc chung.\nSuy ra $\\Delta ABD \\backsim \\Delta HAD$ (g.g).\n\nb) Vì $DE$ là tia phân giác của $\\widehat{ADB}$ nên $\\widehat{ADE} = \\widehat{HDI}$.\nTrong $\\Delta ADE$ vuông tại $A$, $\\widehat{AED} = 90^\\circ - \\widehat{ADE}$.\nTrong $\\Delta HDI$ vuông tại $H$, $\\widehat{HID} = 90^\\circ - \\widehat{HDI}$.\nSuy ra $\\widehat{AED} = \\widehat{HID}$. Mà $\\widehat{AIE} = \\widehat{HID}$ (hai góc đối đỉnh) nên $\\widehat{AIE} = \\widehat{AEI}$.\nVậy $\\Delta AIE$ cân tại $A$, suy ra $AI = AE$.\nTrong $\\Delta ABD$, $DE$ là phân giác nên $\\frac{EA}{EB} = \\frac{DA}{DB}$.\nTrong $\\Delta HAD$, $DI$ là phân giác nên $\\frac{IH}{IA} = \\frac{DH}{DA}$.\nTừ $\\Delta ABD \\backsim \\Delta HAD$ (câu a) suy ra $\\frac{DA}{DB} = \\frac{DH}{DA}$.\nDo đó $\\frac{EA}{EB} = \\frac{IH}{IA} \\Rightarrow EA \\cdot IA = IH \\cdot EB$. Thay $IA = AE$, ta được $AE^2 = IH \\cdot EB$.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q12": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Điều phải chứng minh",
+      "solution": "a) Xét $\\Delta BHF$ và $\\Delta CHE$ có $\\widehat{BFH} = \\widehat{CEH} = 90^\\circ$ và $\\widehat{BHF} = \\widehat{CHE}$ (đối đỉnh), nên $\\Delta BHF \\backsim \\Delta CHE$ (g.g).\nSuy ra $\\frac{HF}{HE} = \\frac{HB}{HC} \\Rightarrow \\frac{HF}{HB} = \\frac{HE}{HC}$.\nKết hợp $\\widehat{FHE} = \\widehat{BHC}$ (đối đỉnh), suy ra $\\Delta FHE \\backsim \\Delta BHC$ (c.g.c) $\\Rightarrow \\widehat{FEH} = \\widehat{HCB}$.\n\nb) Tứ giác $BHCI$ có hai đường chéo $BC$ và $HI$ cắt nhau tại trung điểm $D$ của mỗi đường nên $BHCI$ là hình bình hành, suy ra $BH = CI$ và $CI \\parallel BH$.\nVì $BH \\perp AC$ nên $CI \\perp AC$, tức $\\widehat{ICA} = 90^\\circ$.\nXét $\\Delta BHF$ và $\\Delta AFC$ có $\\widehat{BFH} = \\widehat{AFC} = 90^\\circ$ và $\\widehat{HBF} = \\widehat{FAC}$ (cùng phụ $\\widehat{ACB}$), nên $\\Delta BHF \\backsim \\Delta AFC$ (g.g) $\\Rightarrow \\frac{BH}{AC} = \\frac{BF}{FC}$.\nThay $BH = CI$, ta có $\\frac{CI}{BF} = \\frac{AC}{FC}$, kết hợp $\\widehat{ICA} = \\widehat{BFC} = 90^\\circ$ suy ra $\\Delta ICA \\backsim \\Delta BFC$ (c.g.c).\nDo đó $\\widehat{IAC} = \\widehat{BCF} = \\widehat{HCB} = \\widehat{FEH}$ (theo câu a).\nGọi $K$ là giao điểm của $AI$ và $EF$. Trong $\\Delta AKE$, vì $\\widehat{KAE} = \\widehat{FEH}$ nên $\\widehat{KAE} + \\widehat{KEA} = \\widehat{FEH} + \\widehat{FEA} = \\widehat{HEA} = 90^\\circ$. Suy ra $\\widehat{AKE} = 90^\\circ$, hay $AI \\perp EF$.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q13": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) Điều phải chứng minh; b) AH = 4,8 cm; c) Điều phải chứng minh",
+      "solution": "a) Xét $\\Delta HBA$ và $\\Delta ABC$ có:\n- $\\widehat{BHA} = \\widehat{BAC} = 90^\\circ$ (do $AH \\perp BC$ và $\\Delta ABC$ vuông tại $A$).\n- $\\widehat{B}$ là góc chung.\nSuy ra $\\Delta HBA \\backsim \\Delta ABC$ (g.g).\n\nb) Áp dụng định lí Pythagore trong $\\Delta ABC$ vuông tại $A$:\n$BC = \\sqrt{AB^2 + AC^2} = \\sqrt{6^2 + 8^2} = 10\\text{ (cm)}$.\nTừ $\\Delta HBA \\backsim \\Delta ABC$ (câu a), ta có:\n$\\frac{AH}{AC} = \\frac{AB}{BC} \\Rightarrow AH = \\frac{AB \\cdot AC}{BC} = \\frac{6 \\cdot 8}{10} = 4{,}8\\text{ (cm)}$.\n\nc) Trong $\\Delta ABH$, $BM$ là đường phân giác của $\\widehat{ABH}$ nên $\\frac{MA}{MH} = \\frac{BA}{BH}$.\nTrong $\\Delta ABC$, $BN$ là đường phân giác của $\\widehat{ABC}$ nên $\\frac{NA}{NC} = \\frac{BA}{BC} \\Rightarrow \\frac{NC}{NA} = \\frac{BC}{BA}$.\nMặt khác, từ $\\Delta HBA \\backsim \\Delta ABC$ suy ra $\\frac{BA}{BH} = \\frac{BC}{BA}$.\nDo đó $\\frac{MA}{MH} = \\frac{NC}{NA} \\Rightarrow MA \\cdot NA = MH \\cdot NC$ (điều phải chứng minh).",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q14": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Điều phải chứng minh",
+      "solution": "a) Xét $\\Delta CHM$ và $\\Delta CAH$ có $\\widehat{CMH} = \\widehat{CHA} = 90^\\circ$ và $\\widehat{C}$ chung, nên $\\Delta CHM \\backsim \\Delta CAH$ (g.g).\n\nb) Vì $\\Delta ABC$ cân tại $A$ có đường cao $AH$ nên $H$ là trung điểm của $BC$, suy ra $CH = \\frac{1}{2}BC$.\nXét $\\Delta CBK$ và $\\Delta CAH$ có $\\widehat{CKB} = \\widehat{CHA} = 90^\\circ$ và $\\widehat{C}$ chung, nên $\\Delta CBK \\backsim \\Delta CAH$ (g.g).\nSuy ra $\\frac{CB}{CA} = \\frac{CK}{CH} \\Rightarrow BC \\cdot CH = CK \\cdot CA$.\nThay $CH = \\frac{1}{2}BC$ ta được $BC \\cdot \\frac{1}{2}BC = CK \\cdot CA \\Rightarrow BC^2 = 2CK \\cdot CA$.\n\nc) Từ $\\Delta CHM \\backsim \\Delta CAH$ suy ra $\\Delta AHM \\backsim \\Delta CHM$ (do $\\widehat{AMH} = \\widehat{HMC} = 90^\\circ$ và $\\widehat{HAM} = 90^\\circ - \\widehat{C} = \\widehat{CHM}$), nên $\\frac{AH}{CH} = \\frac{HM}{MC}$.\nThay $CH = \\frac{BC}{2}$ và $HM = 2HI$ (do $I$ là trung điểm $HM$), ta được:\n$\\frac{AH}{BC/2} = \\frac{2HI}{MC} \\Rightarrow \\frac{AH}{BC} = \\frac{HI}{MC}$.\nLại có $\\widehat{AHI} = \\widehat{AHM} = 90^\\circ - \\widehat{HAM} = \\widehat{BCM}$.\nDo đó $\\Delta AIH \\backsim \\Delta BMC$ (c.g.c), suy ra $\\widehat{HAI} = \\widehat{CBM}$.\nGọi $P = AH \\cap BM$ và $Q = AI \\cap BM$. Trong $\\Delta APQ$ và $\\Delta BPH$ có $\\widehat{PAQ} = \\widehat{PBH}$ và $\\widehat{APQ} = \\widehat{BPH}$ (đối đỉnh) nên $\\widehat{AQP} = \\widehat{BHP} = 90^\\circ$, tức $AI \\perp BM$.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q15": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Điều phải chứng minh",
+      "solution": "a) Xét $\\Delta AHC$ và $\\Delta BEC$ có:\n- $\\widehat{AHC} = \\widehat{BEC} = 90^\\circ$ (do $AH \\perp BC$, $BE \\perp AC$).\n- $\\widehat{C}$ là góc chung.\nSuy ra $\\Delta AHC \\backsim \\Delta BEC$ (g.g).\n\nb) Xét $\\Delta MAE$ và $\\Delta MBH$ có:\n- $\\widehat{MEA} = \\widehat{MHB} = 90^\\circ$.\n- $\\widehat{AME} = \\widehat{BMH}$ (hai góc đối đỉnh).\nSuy ra $\\Delta MAE \\backsim \\Delta MBH$ (g.g), từ đó có $\\frac{MA}{MB} = \\frac{ME}{MH} \\Rightarrow MA \\cdot MH = ME \\cdot MB$.\n\nc) Ta có $HI \\perp AC$ và $BE \\perp AC \\Rightarrow HI \\parallel BE$. Áp dụng định lí Thalès trong $\\Delta CBE$:\n$\\frac{CI}{CE} = \\frac{CH}{CB} \\Rightarrow CI = \\frac{CE \\cdot CH}{CB} \\Rightarrow \\frac{CI}{CA} = \\frac{CE \\cdot CH}{CA \\cdot CB}$.\nTương tự, $EK \\perp BC$ và $AH \\perp BC \\Rightarrow EK \\parallel AH$. Áp dụng định lí Thalès trong $\\Delta CAH$:\n$\\frac{CK}{CH} = \\frac{CE}{CA} \\Rightarrow CK = \\frac{CE \\cdot CH}{CA} \\Rightarrow \\frac{CK}{CB} = \\frac{CE \\cdot CH}{CA \\cdot CB}$.\nSuy ra $\\frac{CI}{CA} = \\frac{CK}{CB}$. Theo định lí Thalès đảo trong $\\Delta CAB$ (với $I \\in AC, K \\in BC$), ta suy ra $IK \\parallel AB$.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q16": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Điều phải chứng minh",
+      "solution": "a) Xét $\\Delta CHA$ và $\\Delta CFD$ có $\\widehat{CHA} = \\widehat{CFD} = 90^\\circ$ và $\\widehat{C}$ chung, suy ra $\\Delta CHA \\backsim \\Delta CFD$ (g.g).\n\nb) Từ $\\Delta CHA \\backsim \\Delta CFD$ suy ra $\\frac{CD}{CA} = \\frac{DF}{AH}$. Vì $D$ thuộc tia phân giác $\\widehat{BAC}$ và $DE \\perp AB, DF \\perp AC$ nên $DE = DF$, suy ra $\\frac{CD}{CA} = \\frac{DE}{AH}$.\nXét $\\Delta AED$ và $\\Delta AFD$ vuông tại $E, F$ có $AD$ chung và $\\widehat{EAD} = \\widehat{FAD}$ nên $\\Delta AED = \\Delta AFD$ (cạnh huyền - góc nhọn), suy ra $AE = AF$. Do đó $AD$ là trung trực của $EF$, tức $AD \\perp EF$ tại $K$.\nTrong $\\Delta KFD$ vuông tại $K$ và $\\Delta AFD$ vuông tại $F$: $\\widehat{KFD} = 90^\\circ - \\widehat{FDK} = 90^\\circ - \\widehat{FDA} = \\widehat{FAD} = \\widehat{EAD}$.\n\nc) Hạ $EM \\perp DJ$ ($M \\in DJ$) và $FN \\perp DJ$ ($N \\in DJ$). Do $\\Delta ABC$ nhọn nên $E, F$ nằm về hai phía của đường thẳng $DJ$, $J$ nằm giữa $E$ và $F$, và $EM \\parallel FN$.\nSuy ra $\\Delta JEM \\backsim \\Delta JFN$ (g.g) $\\Rightarrow \\frac{JE}{JF} = \\frac{EM}{FN}$.\nTa có $\\widehat{EDM} = 90^\\circ - \\widehat{BDE} = \\widehat{B}$ và $\\widehat{FDN} = 90^\\circ - \\widehat{CDF} = \\widehat{C}$, nên $\\Delta EDM \\backsim \\Delta ABH$ (g.g) $\\Rightarrow \\frac{EM}{DE} = \\frac{AH}{AB}$ và $\\Delta FDN \\backsim \\Delta ACH$ (g.g) $\\Rightarrow \\frac{FN}{DF} = \\frac{AH}{AC}$.\nVì $DE = DF$ nên $\\frac{EM}{FN} = \\frac{AC}{AB}$. Theo tính chất phân giác $AD$, $\\frac{DC}{BD} = \\frac{AC}{AB}$.\nVậy $\\frac{JE}{JF} = \\frac{DC}{BD} \\Rightarrow JF \\cdot DC = JE \\cdot BD$.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q17": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) Điều phải chứng minh; BD = 5 cm; AH = 2,4 cm; b, c) Điều phải chứng minh",
+      "solution": "a) Xét $\\Delta ADH$ và $\\Delta BDA$ có $\\widehat{AHD} = \\widehat{BAD} = 90^\\circ$ và $\\widehat{ADB}$ chung, nên $\\Delta ADH \\backsim \\Delta BDA$ (g.g).\nTa có $AD = BC = 3\\text{ cm}$. Áp dụng định lí Pythagore trong $\\Delta ABD$ vuông tại $A$:\n$BD = \\sqrt{AB^2 + AD^2} = \\sqrt{4^2 + 3^2} = 5\\text{ (cm)}$.\nTừ $\\Delta ADH \\backsim \\Delta BDA \\Rightarrow \\frac{AH}{AB} = \\frac{AD}{BD} \\Rightarrow AH = \\frac{4 \\cdot 3}{5} = 2{,}4\\text{ (cm)}$.\n\nb) Xét $\\Delta AHB$ và $\\Delta BCD$ có $\\widehat{AHB} = \\widehat{BCD} = 90^\\circ$ và $\\widehat{ABH} = \\widehat{BDC}$ (so le trong do $AB \\parallel CD$), suy ra $\\Delta AHB \\backsim \\Delta BCD$ (g.g).\nTừ đó $\\frac{BH}{CD} = \\frac{AB}{BD} \\Rightarrow BH \\cdot BD = AB \\cdot CD$. Vì $AB = CD$ nên $BH \\cdot BD = CD^2$.\n\nc) Vì $AF \\perp BD$ tại $H$ nên $\\widehat{BHE} = 90^\\circ$ và $\\widehat{DHF} = 90^\\circ$.\nTrong $\\Delta BHE$ vuông tại $H$ và $\\Delta BCE$ vuông tại $C$ có $I$ là trung điểm của cạnh huyền $BE$, nên $IH = IC = \\frac{1}{2}BE$.\nTrong $\\Delta DHF$ vuông tại $H$ và $\\Delta DCF$ vuông tại $C$ có $K$ là trung điểm của cạnh huyền $DF$, nên $KH = KC = \\frac{1}{2}DF$.\nDo $IH = IC$ và $KH = KC$ ($I \\neq K$) nên $IK$ là đường trung trực của đoạn thẳng $CH$, suy ra $IK \\perp CH$.",
+      "needsImageCheck": false
+    },
+    "ex_0_03_02_499008_q18": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a, b) Điều phải chứng minh; c) H, M, K thẳng hàng; bốn điểm A, B, K, C cách đều trung điểm của AK",
+      "solution": "a) Xét $\\Delta ADB$ và $\\Delta AEC$ có $\\widehat{ADB} = \\widehat{AEC} = 90^\\circ$ (do $BD \\perp AC$, $CE \\perp AB$) và $\\widehat{A}$ chung, nên $\\Delta ADB \\backsim \\Delta AEC$ (g.g).\n\nb) Xét $\\Delta HEB$ và $\\Delta HDC$ có $\\widehat{HEB} = \\widehat{HDC} = 90^\\circ$ và $\\widehat{EHB} = \\widehat{DHC}$ (hai góc đối đỉnh), suy ra $\\Delta HEB \\backsim \\Delta HDC$ (g.g).\nTừ đó có $\\frac{HE}{HD} = \\frac{HB}{HC} \\Rightarrow HE \\cdot HC = HD \\cdot HB$.\n\nc) Ta có $BH \\perp AC$ và $CK \\perp AC \\Rightarrow BH \\parallel CK$; lại có $CH \\perp AB$ và $BK \\perp AB \\Rightarrow CH \\parallel BK$.\nSuy ra tứ giác $BHCK$ là hình bình hành. Vì $M$ là trung điểm của đường chéo $BC$ nên $M$ cũng là trung điểm của đường chéo $HK$. Vậy ba điểm $H, M, K$ thẳng hàng.\nGọi $O$ là trung điểm của đoạn thẳng $AK$.\n- $\\Delta ABK$ vuông tại $B$ ($BK \\perp AB$) có $BO$ là đường trung tuyến ứng với cạnh huyền $AK$, nên $OB = OA = OK = \\frac{1}{2}AK$.\n- $\\Delta ACK$ vuông tại $C$ ($CK \\perp AC$) có $CO$ là đường trung tuyến ứng với cạnh huyền $AK$, nên $OC = OA = OK = \\frac{1}{2}AK$.\nSuy ra $OA = OB = OK = OC$. Vậy bốn điểm $A, B, K, C$ cách đều trung điểm $O$ của đoạn thẳng $AK$.",
+      "needsImageCheck": false
+    }
+  }
+}

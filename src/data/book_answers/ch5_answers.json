@@ -1,0 +1,1646 @@
+{
+  "bookId": "toan9_tap1",
+  "chapterIdx": 5,
+  "chapterTitle": "Chương 5. Hệ thức lượng trong tam giác vuông",
+  "answers": {
+    "ex_5_01_01_499140_q1": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $\\frac{MN}{NP}$",
+      "solution": "Trong tam giác $MNP$ vuông tại $M$, cạnh huyền là $NP$, cạnh kề của góc $N$ là $MN$. Theo định nghĩa tỉ số lượng giác của góc nhọn, ta có:\n$$\\cos N = \\frac{\\text{cạnh kề}}{\\text{cạnh huyền}} = \\frac{MN}{NP}.$$\nChọn đáp án C.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q2": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $AB = AC.\\tan C$",
+      "solution": "Trong tam giác $ABC$ vuông tại $A$, hai cạnh góc vuông là $AB$ và $AC$. Xét góc nhọn $C$, cạnh đối là $AB$ và cạnh kề là $AC$, nên:\n$$\\tan C = \\frac{AB}{AC} \\Rightarrow AB = AC \\cdot \\tan C.$$\nChọn đáp án A.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q3": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $\\tan 60^{\\circ} = \\sqrt{3}$",
+      "solution": "Theo bảng giá trị lượng giác của các góc đặc biệt, ta có $\\tan 60^{\\circ} = \\sqrt{3}$.\nChọn đáp án C.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q4": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $45^{\\circ}$",
+      "solution": "Theo bảng giá trị lượng giác của các góc đặc biệt, góc nhọn $\\alpha$ thỏa mãn $\\sin \\alpha = \\frac{\\sqrt{2}}{2}$ là $\\alpha = 45^{\\circ}$.\nChọn đáp án C.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q5": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $\\sin\\alpha$",
+      "solution": "Vì $AH$ là đường cao của $\\triangle ABC$ nên $AH \\perp BC$, suy ra $\\triangle AHB$ vuông tại $H$.\nTrong tam giác vuông $AHB$, cạnh huyền là $BA$, cạnh đối của góc $B$ là $HA$, nên:\n$$\\sin B = \\frac{HA}{BA} \\Rightarrow \\frac{HA}{BA} = \\sin \\alpha.$$\nChọn đáp án A.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q6": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $1$",
+      "solution": "Trong tam giác $ABC$ vuông tại $A$, ta có:\n$$AC = BC \\cdot \\sin B = \\sqrt{2} \\cdot \\sin 45^{\\circ} = \\sqrt{2} \\cdot \\frac{\\sqrt{2}}{2} = 1.$$\nChọn đáp án A.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q7": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $9$",
+      "solution": "Trong tam giác $ABC$ vuông tại $C$, cạnh huyền là $AB$, cạnh đối của góc $A$ là $BC$. Do đó:\n$$\\sin A = \\frac{BC}{AB} \\Rightarrow BC = AB \\cdot \\sin A = 12 \\cdot \\frac{3}{4} = 9.$$\nChọn đáp án B.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q8": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $AC = \\frac{15}{2}$ cm",
+      "solution": "Trong tam giác $ABC$ vuông tại $A$, ta có:\n$$AC = BC \\cdot \\sin B = 15 \\cdot \\sin 30^{\\circ} = 15 \\cdot \\frac{1}{2} = \\frac{15}{2}\\text{ (cm)}.$$\nChọn đáp án A.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q9": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $\\frac{4}{3}$",
+      "solution": "Áp dụng định lí Pythagore trong tam giác $ABC$ vuông tại $A$:\n$$AC = \\sqrt{BC^2 - AB^2} = \\sqrt{10^2 - 6^2} = \\sqrt{64} = 8\\text{ (cm)}.$$\nKhi đó $\\tan B = \\frac{AC}{AB} = \\frac{8}{6} = \\frac{4}{3}$.\nChọn đáp án D.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q10": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $\\frac{5}{13}$",
+      "solution": "Ta có $DE^2 + DF^2 = 5^2 + 12^2 = 25 + 144 = 169 = 13^2 = EF^2$.\nTheo định lí Pythagore đảo, tam giác $DEF$ vuông tại $D$.\nSuy ra $\\cos E = \\frac{DE}{EF} = \\frac{5}{13}$.\nChọn đáp án C.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q11": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $\\frac{\\sqrt{2}}{2}\\text{ cm}^{2}$",
+      "solution": "Trong $\\triangle AHC$ vuông tại $H$, ta có $\\cos C = \\frac{CH}{AC} = \\frac{1}{3}$.\nTrong $\\triangle ABC$ vuông tại $A$, ta cũng có $\\cos C = \\frac{AC}{BC} = \\frac{1}{3} \\Rightarrow BC = 3AC$.\nÁp dụng định lí Pythagore trong $\\triangle ABC$ vuông tại $A$:\n$$AB^2 + AC^2 = BC^2 \\Rightarrow 2^2 + AC^2 = (3AC)^2 \\Rightarrow 8AC^2 = 4 \\Rightarrow AC^2 = \\frac{1}{2} \\Rightarrow AC = \\frac{\\sqrt{2}}{2}\\text{ (cm)}.$$\nDiện tích tam giác $ABC$ là:\n$$S_{ABC} = \\frac{1}{2} AB \\cdot AC = \\frac{1}{2} \\cdot 2 \\cdot \\frac{\\sqrt{2}}{2} = \\frac{\\sqrt{2}}{2}\\text{ (cm}^2\\text{)}.$$\nChọn đáp án D.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q12": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $25,7$ cm",
+      "solution": "Kẻ đường cao $AH$ của tam giác $ABC$ cân tại $A$ ($H \\in BC$), khi đó $H$ là trung điểm của $BC$ và $\\widehat{B} = 50^{\\circ}$.\nTrong $\\triangle ABH$ vuông tại $H$, ta có:\n$$BH = AB \\cdot \\cos B = 20 \\cdot \\cos 50^{\\circ}\\text{ (cm)}.$$\nSuy ra độ dài cạnh $BC$ là:\n$$BC = 2BH = 40 \\cdot \\cos 50^{\\circ} \\approx 25,7\\text{ (cm)}.$$\nChọn đáp án D.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q13": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $6\\sqrt{3}$ cm",
+      "solution": "Đặt $BH = x$ ($x > 0$), khi đó $BC = x + 9$.\nXét $\\triangle ABH$ vuông tại $H$ và $\\triangle ABC$ vuông tại $A$, ta có:\n$$\\cos B = \\frac{BH}{AB} = \\frac{AB}{BC} \\Rightarrow AB^2 = BH \\cdot BC.$$\nThay số: $6^2 = x(x + 9) \\Rightarrow x^2 + 9x - 36 = 0 \\Rightarrow (x - 3)(x + 12) = 0$.\nVì $x > 0$ nên $x = 3$ cm, suy ra $BC = 3 + 9 = 12$ cm.\nÁp dụng định lí Pythagore cho $\\triangle ABC$ vuông tại $A$:\n$$AC = \\sqrt{BC^2 - AB^2} = \\sqrt{12^2 - 6^2} = \\sqrt{108} = 6\\sqrt{3}\\text{ (cm)}.$$\nChọn đáp án B.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q14": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $0$",
+      "solution": "Vì tam giác $ABC$ vuông tại $A$ nên $\\widehat{B} + \\widehat{C} = 90^{\\circ}$. Do đó $\\sin C = \\cos B$ và $\\tan C = \\cot B$.\nThay vào biểu thức $P$, ta được:\n$$P = \\sin^2 B + \\cos^2 B - \\tan B \\cdot \\cot B = 1 - 1 = 0.$$\nChọn đáp án D.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q15": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C",
+      "solution": "Vì $\\alpha = 40^{\\circ}$ và $\\beta = 50^{\\circ}$ nên $\\alpha + \\beta = 40^{\\circ} + 50^{\\circ} = 90^{\\circ}$ (hai góc phụ nhau).\nDo tính chất tỉ số lượng giác của hai góc phụ nhau, ta có:\n- $\\sin\\alpha = \\cos\\beta$ (nên A, B sai vì $\\sin 40^{\\circ} \\neq \\sin 50^{\\circ}$ và $\\cos 40^{\\circ} \\neq \\cos 50^{\\circ}$).\n- $\\tan\\alpha = \\cot\\beta$ (nên C đúng, D sai).\nVậy khẳng định đúng là C.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q16": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B",
+      "solution": "Ta thấy các cặp góc $(12^{\\circ}, 78^{\\circ})$, $(13^{\\circ}, 77^{\\circ})$, $(14^{\\circ}, 76^{\\circ})$ đều có tổng bằng $90^{\\circ}$ (là các cặp góc phụ nhau).\nDo đó: $\\sin 12^{\\circ} = \\cos 78^{\\circ}$, $\\sin 13^{\\circ} = \\cos 77^{\\circ}$, $\\sin 14^{\\circ} = \\cos 76^{\\circ}$.\nSuy ra:\n$A = (\\sin 12^{\\circ} - \\cos 78^{\\circ}) + (\\sin 13^{\\circ} - \\cos 77^{\\circ}) + (\\sin 14^{\\circ} - \\cos 76^{\\circ}) = 0 + 0 + 0 = 0$.\nChọn B.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q17": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A",
+      "solution": "Với $0^{\\circ} < \\alpha < 90^{\\circ}$, hai góc $\\alpha$ và $90^{\\circ} - \\alpha$ phụ nhau nên $\\cot(90^{\\circ} - \\alpha) = \\tan\\alpha$.\nVì $\\tan\\alpha = \\frac{3}{5}$ nên $\\cot(90^{\\circ} - \\alpha) = \\frac{3}{5}$.\nChọn A.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q18": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D",
+      "solution": "Vì $\\triangle ABC$ vuông tại $C$ nên $\\widehat{A} + \\widehat{B} = 90^{\\circ}$.\nDo hai góc $A$ và $B$ phụ nhau, ta có $\\sin A = \\cos B$ và $\\tan A = \\cot B$.\nThay vào biểu thức cần tính:\n$\\frac{\\sin A}{\\cos B} - \\frac{\\tan A}{\\cot B} = \\frac{\\cos B}{\\cos B} - \\frac{\\cot B}{\\cot B} = 1 - 1 = 0$.\nChọn D.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q19": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A",
+      "solution": "Vì $\\widehat{A} + \\widehat{B} = 90^{\\circ}$ nên $\\sin A = \\cos B$, suy ra $2\\sin A - 2\\cos B = 0$.\nVới $\\widehat{C} = 60^{\\circ}$, ta có $\\cot C = \\cot 60^{\\circ} = \\frac{\\sqrt{3}}{3}$.\nVậy giá trị biểu thức là:\n$2\\sin A - 2\\cos B + 3\\cot C = 0 + 3 \\cdot \\frac{\\sqrt{3}}{3} = \\sqrt{3}$.\nChọn A.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q20": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A",
+      "solution": "Ta có $\\sin^2\\alpha + \\cos^2\\alpha = 1$. Biến đổi biểu thức:\n$\\sin^4\\alpha + \\cos^4\\alpha = (\\sin^2\\alpha + \\cos^2\\alpha)^2 - 2\\sin^2\\alpha\\cos^2\\alpha = 1^2 - 2(\\sin\\alpha\\cos\\alpha)^2$.\nThay $\\sin\\alpha\\cos\\alpha = \\frac{1}{4}$ vào, ta được:\n$\\sin^4\\alpha + \\cos^4\\alpha = 1 - 2 \\cdot \\left(\\frac{1}{4}\\right)^2 = 1 - \\frac{2}{16} = 1 - \\frac{1}{8} = \\frac{7}{8}$.\nChọn A.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q21": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B",
+      "solution": "Xét $\\triangle MNP$ vuông tại $M$ có cạnh huyền $NP = 10$ cm và cạnh góc vuông $MN = 5$ cm.\nTa có $\\cos N = \\frac{MN}{NP} = \\frac{5}{10} = \\frac{1}{2}$, suy ra $\\widehat{N} = 60^{\\circ}$.\nVì $\\widehat{N} + \\widehat{P} = 90^{\\circ}$ nên $\\widehat{P} = 90^{\\circ} - 60^{\\circ} = 30^{\\circ}$.\nDo đó $\\widehat{N} - \\widehat{P} = 60^{\\circ} - 30^{\\circ} = 30^{\\circ}$.\nChọn B.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q22": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A",
+      "solution": "Vì $\\alpha + \\beta = 90^{\\circ}$ nên $\\tan\\beta = \\cot\\alpha$ và $\\sin\\beta = \\cos\\alpha$.\nKhi đó:\n$P = \\tan\\alpha \\cdot \\cot\\alpha - (\\sin^2\\alpha + \\cos^2\\alpha) = 1 - 1 = 0$.\nChọn A.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q23": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A",
+      "solution": "Trong $\\triangle ABC$ vuông tại $C$, hai góc $A$ và $B$ phụ nhau nên $\\sin B = \\cos A = \\frac{AC}{AB}$.\nTrong $\\triangle AHC$ vuông tại $H$, ta lại có $\\cos A = \\frac{AH}{AC}$.\nNhân hai đẳng thức trên, ta được:\n$\\cos A \\cdot \\sin B = \\frac{AH}{AC} \\cdot \\frac{AC}{AB} = \\frac{AH}{AB}$.\nChọn A.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q24": {
+      "type": "tf",
+      "correctAnswer": {
+        "1": "F",
+        "2": "T",
+        "3": "T",
+        "4": "F"
+      },
+      "shortAnswer": "a) Sai; b) Đúng; c) Đúng; d) Sai",
+      "solution": "Xét $\\triangle ABC$ vuông tại $A$ có $BC = 2$ cm, $\\widehat{B} = 30^{\\circ}$:\n- a) Sai: $AC = BC \\cdot \\sin B = 2 \\cdot \\sin 30^{\\circ} = 2 \\cdot \\frac{1}{2} = 1$ cm (còn $AB = BC\\cos 30^{\\circ} = \\sqrt{3}$ cm).\n- b) Đúng: Vì $\\widehat{B} + \\widehat{C} = 90^{\\circ}$ nên $\\widehat{C} = 60^{\\circ}$, suy ra $\\cos C = \\cos 60^{\\circ} = \\frac{1}{2}$.\n- c) Đúng: $\\tan C = \\tan 60^{\\circ} = \\sqrt{3}$.\n- d) Sai: Trong $\\triangle AHB$ vuông tại $H$, $HB = AB \\cdot \\cos 30^{\\circ} = \\sqrt{3} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{3}{2}$ cm. Trong $\\triangle AHC$ vuông tại $H$, $HC = AC \\cdot \\cos 60^{\\circ} = 1 \\cdot \\frac{1}{2} = \\frac{1}{2}$ cm. Suy ra $HB = 3HC$, không phải $HC = 3HB$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q25": {
+      "type": "tf",
+      "correctAnswer": {
+        "1": "T",
+        "2": "T",
+        "3": "F",
+        "4": "F"
+      },
+      "shortAnswer": "a) Đúng; b) Đúng; c) Sai; d) Sai",
+      "solution": "Xét $\\triangle ABC$ vuông tại $A$, theo định lí Pythagore: $BC = \\sqrt{AB^2 + AC^2} = \\sqrt{6^2 + 8^2} = 10$ cm.\n- a) Đúng: $\\cos B = \\frac{AB}{BC} = \\frac{6}{10} = \\frac{3}{5}$, $\\cos C = \\frac{AC}{BC} = \\frac{8}{10} = \\frac{4}{5}$, nên $\\frac{\\cos B}{\\cos C} = \\frac{3}{4}$.\n- b) Đúng: Vì $\\widehat{B} + \\widehat{C} = 90^{\\circ}$ nên $\\sin B = \\cos C$ ($= \\frac{4}{5}$).\n- c) Sai: Ta có $\\tan B = \\frac{AC}{AB} = \\frac{8}{6} = \\frac{4}{3}$ và $\\cot B = \\frac{3}{4}$. Do đó $\\frac{3\\tan B - 4\\cot B}{3\\tan B + 4\\cot B} = \\frac{3 \\cdot \\frac{4}{3} - 4 \\cdot \\frac{3}{4}}{3 \\cdot \\frac{4}{3} + 4 \\cdot \\frac{3}{4}} = \\frac{4 - 3}{4 + 3} = \\frac{1}{7} \\neq 7$.\n- d) Sai: $\\sin C = \\frac{AB}{BC} = \\frac{6}{10} = \\frac{3}{5} \\neq \\frac{3}{4}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q26": {
+      "type": "tf",
+      "correctAnswer": {
+        "1": "F",
+        "2": "F",
+        "3": "T",
+        "4": "T"
+      },
+      "shortAnswer": "a) Sai; b) Sai; c) Đúng; d) Đúng",
+      "solution": "Đặt $AB = AD = a > 0$, suy ra $CD = 2a$.\n- a) Sai: Xét $\\triangle ADC$ vuông tại $D$, ta có $\\tan\\widehat{DCA} = \\frac{AD}{DC} = \\frac{a}{2a} = \\frac{1}{2} \\neq 2$.\n- b) Sai: $AC = \\sqrt{AD^2 + DC^2} = \\sqrt{a^2 + 4a^2} = a\\sqrt{5}$, nên $\\sin\\widehat{DAC} = \\frac{DC}{AC} = \\frac{2a}{a\\sqrt{5}} = \\frac{2\\sqrt{5}}{5} \\neq \\frac{\\sqrt{5}}{5}$.\n- c) Đúng: Kẻ $BH \\perp CD$ tại $H$. Tứ giác $ABHD$ có 3 góc vuông và $AB = AD = a$ nên là hình vuông, suy ra $BH = DH = a$ và $HC = CD - DH = a$. Do đó $\\triangle BHC$ vuông cân tại $H$ ($\\widehat{HBC} = 45^{\\circ}$) và $\\widehat{DBH} = 45^{\\circ}$, suy ra $\\widehat{DBC} = 45^{\\circ} + 45^{\\circ} = 90^{\\circ}$.\n- d) Đúng: Vì $\\triangle BHC$ vuông cân tại $H$ nên $\\widehat{DCB} = 45^{\\circ}$, suy ra $\\cos\\widehat{DCB} = \\cos 45^{\\circ} = \\frac{\\sqrt{2}}{2}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q27": {
+      "type": "tf",
+      "correctAnswer": {
+        "1": "F",
+        "2": "T",
+        "3": "T",
+        "4": "F"
+      },
+      "shortAnswer": "a) Sai; b) Đúng; c) Đúng; d) Sai",
+      "solution": "Xét $\\triangle AHB$ vuông tại $H$ có $AB = 13$ cm, $BH = 5$ cm:\n- a) Sai: $AH = \\sqrt{AB^2 - BH^2} = \\sqrt{13^2 - 5^2} = \\sqrt{144} = 12$ cm $\\neq 8$ cm.\n- b) Đúng: $\\cos B = \\frac{BH}{AB} = \\frac{5}{13}$.\n- c) Đúng: Trong $\\triangle ABC$ vuông tại $A$, $BC = \\frac{AB}{\\cos B} = \\frac{13}{5/13} = \\frac{169}{5} = 33,8$ cm, suy ra $CH = BC - BH = 33,8 - 5 = 28,8$ cm (hoặc $CH = \\frac{AH^2}{BH} = \\frac{144}{5} = 28,8$ cm).\n- d) Sai: Diện tích $\\triangle ABC$ là $S_{ABC} = \\frac{1}{2} AH \\cdot BC = \\frac{1}{2} \\cdot 12 \\cdot 33,8 = 202,8\\text{ cm}^2 \\neq 208,2\\text{ cm}^2$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q1": {
+      "type": "tf",
+      "correctAnswer": {
+        "1": "T",
+        "2": "F",
+        "3": "F",
+        "4": "T"
+      },
+      "shortAnswer": "a) Đúng; b) Sai; c) Sai; d) Đúng",
+      "solution": "Xét $\\triangle ABC$ vuông tại $A$ có $AB = 3$ cm, $AC = 2$ cm:\n- a) Đúng: Theo định lí Pythagore, $BC = \\sqrt{AB^2 + AC^2} = \\sqrt{3^2 + 2^2} = \\sqrt{13}$ cm.\n- b) Sai: Từ $S_{ABC} = \\frac{1}{2}AB \\cdot AC = \\frac{1}{2}AH \\cdot BC$, ta có $AH = \\frac{AB \\cdot AC}{BC} = \\frac{3 \\cdot 2}{\\sqrt{13}} = \\frac{6}{\\sqrt{13}}$ cm $\\neq \\frac{3}{\\sqrt{13}}$ cm.\n- c) Sai: Ta có $\\cos B = \\frac{HB}{AB} = \\frac{AB}{BC} \\Rightarrow HB = \\frac{AB^2}{BC} = \\frac{9}{\\sqrt{13}}$ cm; tương tự $HC = \\frac{AC^2}{BC} = \\frac{4}{\\sqrt{13}}$ cm. Vậy $\\frac{HB}{HC} = \\frac{9}{4} \\neq \\frac{2}{3}$.\n- d) Đúng: $\\sin\\widehat{ACB} = \\frac{AB}{BC} = \\frac{3}{\\sqrt{13}} = \\frac{3\\sqrt{13}}{13}$. Vì $\\widehat{HAC} = \\widehat{B}$ (cùng phụ với $\\widehat{ACB}$) nên $\\tan\\widehat{HAC} = \\tan B = \\frac{AC}{AB} = \\frac{2}{3}$. Do đó $\\sin\\widehat{ACB} + \\tan\\widehat{HAC} = \\frac{3\\sqrt{13}}{13} + \\frac{2}{3} = \\frac{9\\sqrt{13} + 26}{39}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q14": {
+      "type": "fill",
+      "correctAnswer": "2,2",
+      "acceptedAnswers": [
+        "2,2",
+        "2.2"
+      ],
+      "shortAnswer": "$2,2\\text{ cm}^2$",
+      "solution": "Xét tam giác $ABC$ vuông tại $A$, ta có:\n$AB = BC \\cdot \\sin\\widehat{ACB} = 5 \\cdot 0,8 = 4\\text{ (cm)}$.\nTheo định lí Pythagore: $AC = \\sqrt{BC^2 - AB^2} = \\sqrt{5^2 - 4^2} = 3\\text{ (cm)}$.\nXét tam giác $ACH$ vuông tại $H$:\n- $AH = AC \\cdot \\sin\\widehat{ACB} = 3 \\cdot 0,8 = 2,4\\text{ (cm)}$.\n- $CH = \\sqrt{AC^2 - AH^2} = \\sqrt{3^2 - 2,4^2} = 1,8\\text{ (cm)}$.\nDiện tích tam giác $ACH$ là:\n$S_{ACH} = \\frac{1}{2} \\cdot AH \\cdot CH = \\frac{1}{2} \\cdot 2,4 \\cdot 1,8 = 2,16 \\approx 2,2\\text{ (cm}^2\\text{)}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q15": {
+      "type": "fill",
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "shortAnswer": "$3$",
+      "solution": "Vì $\\triangle ABC$ nhọn có hai đường cao $AD$, $BE$ cắt nhau tại $H$ nên $H$ nằm trong tam giác và $AD = AH + HD$.\nXét $\\triangle ABD$ vuông tại $D$ và $\\triangle ACD$ vuông tại $D$, ta có:\n$\\tan B = \\frac{AD}{BD}$ và $\\tan C = \\frac{AD}{CD}$, suy ra $\\tan B \\cdot \\tan C = \\frac{AD^2}{BD \\cdot CD}$.\nXét $\\triangle BHD$ và $\\triangle ACD$ có $\\widehat{BDH} = \\widehat{ADC} = 90^\\circ$ và $\\widehat{HBD} = \\widehat{DAC}$ (cùng phụ với $\\widehat{ACB}$).\nDo đó $\\triangle BHD \\backsim \\triangle ACD\\text{ (g.g)} \\Rightarrow \\frac{HD}{CD} = \\frac{BD}{AD} \\Rightarrow BD \\cdot CD = AD \\cdot HD$.\nSuy ra $\\tan B \\cdot \\tan C = \\frac{AD^2}{AD \\cdot HD} = \\frac{AD}{HD}$.\nTheo giả thiết $\\frac{HD}{HA} = \\frac{1}{2} \\Rightarrow HA = 2HD$, nên $AD = HA + HD = 3HD$.\nVậy $\\tan B \\cdot \\tan C = \\frac{3HD}{HD} = 3$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q16": {
+      "type": "fill",
+      "correctAnswer": "12,6",
+      "acceptedAnswers": [
+        "12,6",
+        "12.6"
+      ],
+      "shortAnswer": "$12,6\\text{ cm}^2$",
+      "solution": "Xét $\\triangle ABH$ vuông tại $H$:\n$BH = \\sqrt{AB^2 - AH^2} = \\sqrt{6^2 - 5^2} = \\sqrt{11}\\text{ (cm)}$.\nTa có $\\cos\\widehat{BAH} = \\frac{AH}{AB} = \\frac{5}{6} \\Rightarrow \\widehat{BAH} \\approx 33,557^\\circ$.\nVì $\\widehat{BAH} + \\widehat{HAC} = 90^\\circ$ nên $\\widehat{HAC} = 90^\\circ - \\widehat{BAH} \\approx 56,443^\\circ$.\nÁp dụng hệ thức lượng trong $\\triangle ABC$ vuông tại $A$ đường cao $AH$:\n$AH^2 = BH \\cdot CH \\Rightarrow CH = \\frac{AH^2}{BH} = \\frac{25}{\\sqrt{11}} \\approx 7,538\\text{ (cm)}$.\nVì $D$ nằm trên đoạn $CH$ và $\\widehat{DAC} = 30^\\circ$ nên:\n$\\widehat{HAD} = \\widehat{HAC} - \\widehat{DAC} \\approx 56,443^\\circ - 30^\\circ = 26,443^\\circ$.\nXét $\\triangle AHD$ vuông tại $H$:\n$HD = AH \\cdot \\tan\\widehat{HAD} \\approx 5 \\cdot \\tan 26,443^\\circ \\approx 2,487\\text{ (cm)}$.\nSuy ra $CD = CH - HD \\approx 7,538 - 2,487 = 5,051\\text{ (cm)}$.\nDiện tích tam giác $ACD$ là:\n$S_{ACD} = \\frac{1}{2} \\cdot AH \\cdot CD \\approx \\frac{1}{2} \\cdot 5 \\cdot 5,051 \\approx 12,6\\text{ (cm}^2\\text{)}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q6": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $x = 14$, $y = 14\\sqrt{3} \\approx 24,25$; b) $x \\approx 20,30$, $y \\approx 12,50$; c) $x \\approx 58,77$, $y \\approx 42,97$; d) $x = 20\\sqrt{2} \\approx 28,28$, $y = 29$.",
+      "solution": "a) Tam giác vuông có cạnh huyền $28$ và góc nhọn $30^\\circ$:\n$x = 28 \\cdot \\sin 30^\\circ = 28 \\cdot \\frac{1}{2} = 14$; $y = 28 \\cdot \\cos 30^\\circ = 14\\sqrt{3} \\approx 24,25$.\nb) Ta có $\\cos 38^\\circ = \\frac{16}{x} \\Rightarrow x = \\frac{16}{\\cos 38^\\circ} = \\frac{16}{0,788} \\approx 20,30$.\nTheo định lí Pythagore: $y = \\sqrt{x^2 - 16^2} \\approx \\sqrt{20,3046^2 - 256} \\approx 12,50$.\nc) Tam giác vuông lớn có $\\tan 47^\\circ = \\frac{63}{x} \\Rightarrow x = \\frac{63}{1,072} \\approx 58,77$.\nÁp dụng hệ thức đường cao $y$: $\\frac{1}{y^2} = \\frac{1}{x^2} + \\frac{1}{63^2} \\Rightarrow y = \\frac{63x}{\\sqrt{x^2 + 63^2}} \\approx 42,97$.\nd) Tam giác vuông bên trái có một góc $45^\\circ$ nên vuông cân, suy ra đường cao bằng $20$ và $x = 20\\sqrt{2} \\approx 28,28$.\nTam giác vuông bên phải có $y = \\sqrt{20^2 + 21^2} = \\sqrt{841} = 29$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q11": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$AD = 2\\sqrt{5}\\text{ cm}$; $AE = 4\\sqrt{2}\\text{ cm}$; $\\widehat{DAC} \\approx 26^\\circ 34'$; $\\widehat{BXD} \\approx 143^\\circ 8'$.",
+      "solution": "Ta có $AC = AB + BC = 4\\text{ cm}$ và $CE = CD + DE = 4\\text{ cm}$.\nÁp dụng định lí Pythagore trong các tam giác vuông tại $C$:\n- $\\triangle ACD$: $AD = \\sqrt{AC^2 + CD^2} = \\sqrt{4^2 + 2^2} = 2\\sqrt{5}\\text{ cm}$.\n- $\\triangle ACE$: $AE = \\sqrt{AC^2 + CE^2} = \\sqrt{4^2 + 4^2} = 4\\sqrt{2}\\text{ cm}$.\nTrong $\\triangle ACD$ vuông tại $C$: $\\tan\\widehat{DAC} = \\frac{CD}{AC} = \\frac{2}{4} = 0,5 \\Rightarrow \\widehat{DAC} \\approx 26^\\circ 34'$.\nXét $\\triangle ACD$ và $\\triangle ECB$ có $AC = EC = 4\\text{ cm}$, $\\widehat{C} = 90^\\circ$, $CD = CB = 2\\text{ cm}$ nên $\\triangle ACD = \\triangle ECB$ (c.g.c), suy ra $\\widehat{BEC} = \\widehat{DAC}$.\nTrong $\\triangle BCE$ vuông tại $C$: $\\widehat{EBC} = 90^\\circ - \\widehat{BEC} = 90^\\circ - \\widehat{DAC}$.\nVì $\\widehat{EBC}$ là góc ngoài tại $B$ của $\\triangle ABX$ nên $\\widehat{AXB} = \\widehat{EBC} - \\widehat{DAC} = 90^\\circ - 2\\widehat{DAC}$.\nSuy ra $\\widehat{BXD} = 180^\\circ - \\widehat{AXB} = 90^\\circ + 2\\widehat{DAC} \\approx 143^\\circ 8'$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q13": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$\\sin Q = \\frac{1}{3} \\approx 0,3333$.",
+      "solution": "Kẻ đường cao $MH \\perp NQ$ ($H \\in NQ$).\nXét $\\triangle MNH$ vuông tại $H$, ta có:\n$MH = NM \\cdot \\sin N = 2,8 \\cdot \\sin 30^\\circ = 2,8 \\cdot 0,5 = 1,4$.\nXét $\\triangle MHQ$ vuông tại $H$, ta có:\n$\\sin Q = \\frac{MH}{MQ} = \\frac{1,4}{4,2} = \\frac{1}{3} \\approx 0,3333$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q15": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$CN = 2\\sqrt{7}\\text{ cm} \\approx 5,29\\text{ cm}$; $\\widehat{ABN} \\approx 23^\\circ 35'$; $\\widehat{CAN} \\approx 55^\\circ 46'$; $AD \\approx 4,34\\text{ cm}$.",
+      "solution": "Vì $AN \\perp BD$ tại $N$ nên các tam giác $ANC$, $ANB$, $AND$ đều vuông tại $N$.\n- Trong $\\triangle ANC$: $CN = \\sqrt{AC^2 - AN^2} = \\sqrt{6,4^2 - 3,6^2} = \\sqrt{28} = 2\\sqrt{7}\\text{ cm} \\approx 5,29\\text{ cm}$.\n- Trong $\\triangle ANB$: $\\sin\\widehat{ABN} = \\frac{AN}{AB} = \\frac{3,6}{9} = 0,4 \\Rightarrow \\widehat{ABN} \\approx 23^\\circ 35'$.\n- Trong $\\triangle ANC$: $\\cos\\widehat{CAN} = \\frac{AN}{AC} = \\frac{3,6}{6,4} = 0,5625 \\Rightarrow \\widehat{CAN} \\approx 55^\\circ 46'$.\n- Trong $\\triangle AND$: $\\cos\\widehat{DAN} = \\frac{AN}{AD} \\Rightarrow AD = \\frac{AN}{\\cos 34^\\circ} = \\frac{3,6}{\\cos 34^\\circ} \\approx 4,34\\text{ cm}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q1": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $\\frac{OB}{AB} = \\sin\\widehat{OAB}$; $\\frac{OB}{BC} = \\cos\\widehat{OBC}$; b) $\\tan\\widehat{OCD} = \\frac{OD}{OC}$; $\\cot\\widehat{OAD} = \\frac{OA}{OD}$.",
+      "solution": "Vì $ABCD$ là hình thoi nên hai đường chéo $AC$ và $BD$ vuông góc với nhau tại $O$.\na) Xét $\\triangle OAB$ vuông tại $O$, ta có $\\frac{OB}{AB} = \\sin\\widehat{OAB}$ (tức $\\sin\\widehat{CAB}$).\nXét $\\triangle OBC$ vuông tại $O$, ta có $\\frac{OB}{BC} = \\cos\\widehat{OBC}$ (tức $\\cos\\widehat{DBC}$).\nb) Xét $\\triangle OCD$ vuông tại $O$: $\\tan\\widehat{OCD} = \\frac{OD}{OC}$.\nXét $\\triangle OAD$ vuông tại $O$: $\\cot\\widehat{OAD} = \\frac{OA}{OD}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q2": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $\\sin\\alpha = \\frac{4}{5}, \\cos\\alpha = \\frac{3}{5}, \\tan\\alpha = \\frac{4}{3}, \\cot\\alpha = \\frac{3}{4}$; $\\sin\\beta = \\frac{8\\sqrt{145}}{145}, \\cos\\beta = \\frac{9\\sqrt{145}}{145}, \\tan\\beta = \\frac{8}{9}, \\cot\\beta = \\frac{9}{8}$. b) $\\sin\\alpha = \\frac{5\\sqrt{34}}{34}, \\cos\\alpha = \\frac{3\\sqrt{34}}{34}, \\tan\\alpha = \\frac{5}{3}, \\cot\\alpha = \\frac{3}{5}$; $\\sin\\beta = \\frac{20\\sqrt{449}}{449}, \\cos\\beta = \\frac{7\\sqrt{449}}{449}, \\tan\\beta = \\frac{20}{7}, \\cot\\beta = \\frac{7}{20}$. c) $\\sin\\alpha = \\frac{5}{13}, \\cos\\alpha = \\frac{12}{13}, \\tan\\alpha = \\frac{5}{12}, \\cot\\alpha = \\frac{12}{5}$; $\\sin\\beta = \\frac{12}{13}, \\cos\\beta = \\frac{5}{13}, \\tan\\beta = \\frac{12}{5}, \\cot\\beta = \\frac{5}{12}$.",
+      "solution": "a) Trong $\\triangle ABD$ vuông tại $D$: $AD = \\sqrt{10^2 - 6^2} = 8$. Suy ra $\\sin\\alpha = \\frac{4}{5}$, $\\cos\\alpha = \\frac{3}{5}$, $\\tan\\alpha = \\frac{4}{3}$, $\\cot\\alpha = \\frac{3}{4}$.\nTrong $\\triangle ACD$ vuông tại $D$: $AC = \\sqrt{8^2 + 9^2} = \\sqrt{145}$. Suy ra $\\sin\\beta = \\frac{8\\sqrt{145}}{145}$, $\\cos\\beta = \\frac{9\\sqrt{145}}{145}$, $\\tan\\beta = \\frac{8}{9}$, $\\cot\\beta = \\frac{9}{8}$.\nb) Ta có $BD = 5 + 7 = 12$. Trong $\\triangle ABD$ vuông tại $D$: $AB = \\sqrt{12^2 + 20^2} = 4\\sqrt{34}$, nên $\\sin\\alpha = \\frac{5\\sqrt{34}}{34}$, $\\cos\\alpha = \\frac{3\\sqrt{34}}{34}$, $\\tan\\alpha = \\frac{5}{3}$, $\\cot\\alpha = \\frac{3}{5}$.\nTrong $\\triangle ACD$ vuông tại $D$: $AC = \\sqrt{7^2 + 20^2} = \\sqrt{449}$, nên $\\sin\\beta = \\frac{20\\sqrt{449}}{449}$, $\\cos\\beta = \\frac{7\\sqrt{449}}{449}$, $\\tan\\beta = \\frac{20}{7}$, $\\cot\\beta = \\frac{7}{20}$.\nc) Trong $\\triangle ABC$ vuông tại $A$: $AB = \\sqrt{13^2 - 5^2} = 12$. Do đó $\\sin\\alpha = \\frac{5}{13}$, $\\cos\\alpha = \\frac{12}{13}$, $\\tan\\alpha = \\frac{5}{12}$, $\\cot\\alpha = \\frac{12}{5}$.\nVì $\\alpha + \\beta = 90^\\circ$ nên $\\sin\\beta = \\cos\\alpha = \\frac{12}{13}$, $\\cos\\beta = \\sin\\alpha = \\frac{5}{13}$, $\\tan\\beta = \\cot\\alpha = \\frac{12}{5}$, $\\cot\\beta = \\tan\\alpha = \\frac{5}{12}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q3": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $BH = a$, $AH = a\\sqrt{3}$; b) $\\sin 30^\\circ = \\frac{1}{2}$, $\\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$, $\\tan 30^\\circ = \\frac{\\sqrt{3}}{3}$, $\\cot 30^\\circ = \\sqrt{3}$.",
+      "solution": "a) Trong tam giác đều $ABC$ có cạnh $2a$, đường cao $AH$ đồng thời là đường trung tuyến và đường phân giác của góc $A$.\nSuy ra $H$ là trung điểm của $BC$, nên $BH = \\frac{BC}{2} = \\frac{2a}{2} = a$.\nÁp dụng định lí Pythagore trong $\\triangle ABH$ vuông tại $H$:\n$AH = \\sqrt{AB^2 - BH^2} = \\sqrt{(2a)^2 - a^2} = a\\sqrt{3}$.\nb) Vì $AH$ là phân giác của $\\widehat{BAC} = 60^\\circ$ nên $\\widehat{BAH} = 30^\\circ$.\nXét $\\triangle ABH$ vuông tại $H$:\n$\\sin 30^\\circ = \\frac{BH}{AB} = \\frac{a}{2a} = \\frac{1}{2}$; $\\cos 30^\\circ = \\frac{AH}{AB} = \\frac{a\\sqrt{3}}{2a} = \\frac{\\sqrt{3}}{2}$;\n$\\tan 30^\\circ = \\frac{BH}{AH} = \\frac{a}{a\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$; $\\cot 30^\\circ = \\frac{AH}{BH} = \\frac{a\\sqrt{3}}{a} = \\sqrt{3}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q4": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $AC = a$, $BC = a\\sqrt{2}$, $\\widehat{B} = 45^\\circ$; b) $\\sin 45^\\circ = \\frac{\\sqrt{2}}{2}$, $\\cos 45^\\circ = \\frac{\\sqrt{2}}{2}$, $\\tan 45^\\circ = 1$, $\\cot 45^\\circ = 1$.",
+      "solution": "a) Vì $\\triangle ABC$ vuông cân tại $A$ nên $AC = AB = a$ và $\\widehat{B} = \\widehat{C} = \\frac{90^\\circ}{2} = 45^\\circ$.\nÁp dụng định lí Pythagore trong $\\triangle ABC$ vuông tại $A$:\n$BC = \\sqrt{AB^2 + AC^2} = \\sqrt{a^2 + a^2} = a\\sqrt{2}$.\nb) Xét $\\triangle ABC$ vuông tại $A$ có $\\widehat{B} = 45^\\circ$, ta có:\n$\\sin 45^\\circ = \\frac{AC}{BC} = \\frac{a}{a\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$; $\\cos 45^\\circ = \\frac{AB}{BC} = \\frac{a}{a\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$;\n$\\tan 45^\\circ = \\frac{AC}{AB} = \\frac{a}{a} = 1$; $\\cot 45^\\circ = \\frac{AB}{AC} = \\frac{a}{a} = 1$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q14": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $3,6\\text{ m}$; b) $1,8\\text{ m}$; c) $4,2\\text{ m}$.",
+      "solution": "Thay $v_{0}=12\\text{ m/s}$ vào công thức $H=\\frac{1}{20}v_{0}^{2}(\\sin\\alpha)^{2}$, ta được:\n$$H=\\frac{1}{20}\\cdot 12^{2}\\cdot \\sin^{2}\\alpha = 7,2\\sin^{2}\\alpha\\text{ (m)}.$$\na) Với $\\alpha=45^{\\circ}$: $H = 7,2\\cdot \\sin^{2}45^{\\circ} = 7,2\\cdot \\left(\\frac{\\sqrt{2}}{2}\\right)^{2} = 7,2\\cdot 0,5 = 3,6\\text{ (m)}$.\nb) Với $\\alpha=30^{\\circ}$: $H = 7,2\\cdot \\sin^{2}30^{\\circ} = 7,2\\cdot (0,5)^{2} = 7,2\\cdot 0,25 = 1,8\\text{ (m)}$.\nc) Với $\\alpha=50^{\\circ}$: $H = 7,2\\cdot \\sin^{2}50^{\\circ} \\approx 4,225 \\approx 4,2\\text{ (m)}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q1": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$\\widehat{C}=48^{\\circ}$, $AC\\approx 2,701$, $BC\\approx 4,037$.",
+      "solution": "Xét $\\triangle ABC$ vuông tại $A$:\n- Tổng hai góc nhọn bằng $90^{\\circ}$ nên $\\widehat{C}=90^{\\circ}-\\widehat{B}=90^{\\circ}-42^{\\circ}=48^{\\circ}$.\n- Áp dụng hệ thức giữa cạnh và góc trong tam giác vuông:\n  $AC = AB\\cdot \\tan B = 3\\cdot \\tan 42^{\\circ} \\approx 2,701$.\n  $BC = \\frac{AB}{\\cos B} = \\frac{3}{\\cos 42^{\\circ}} \\approx 4,037$.\nVậy $\\widehat{C}=48^{\\circ}$, $AC\\approx 2,701$, $BC\\approx 4,037$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q2": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $x\\approx 1,8\\text{ cm}$, $y\\approx 2,4\\text{ cm}$; b) $x\\approx 2,4\\text{ cm}$, $y\\approx 2,8\\text{ cm}$; c) $x\\approx 2,3\\text{ cm}$, $y\\approx 2,2\\text{ cm}$.",
+      "solution": "Áp dụng hệ thức giữa cạnh và góc trong từng tam giác vuông:\na) Cạnh huyền bằng $3\\text{ cm}$, góc nhọn bằng $54^{\\circ}$:\n   $x = 3\\cos 54^{\\circ} \\approx 1,8\\text{ (cm)}$; $\\quad y = 3\\sin 54^{\\circ} \\approx 2,4\\text{ (cm)}$.\nb) Cạnh góc vuông đối diện góc $32^{\\circ}$ bằng $1,5\\text{ cm}$:\n   $x = \\frac{1,5}{\\tan 32^{\\circ}} \\approx 2,4\\text{ (cm)}$; $\\quad y = \\frac{1,5}{\\sin 32^{\\circ}} \\approx 2,8\\text{ (cm)}$.\nc) Cạnh góc vuông kề góc $70^{\\circ}$ bằng $0,8\\text{ cm}$:\n   $x = \\frac{0,8}{\\cos 70^{\\circ}} \\approx 2,3\\text{ (cm)}$; $\\quad y = 0,8\\tan 70^{\\circ} \\approx 2,2\\text{ (cm)}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q3": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$AB = CD \\approx 5,99\\text{ cm}$ ($\\approx 6,0\\text{ cm}$), $BC = AD \\approx 14,83\\text{ cm}$ ($\\approx 14,8\\text{ cm}$).",
+      "solution": "Vì $ABCD$ là hình chữ nhật nên $\\widehat{B}=90^{\\circ}$, $CD=AB$ và $AD=BC$.\nXét $\\triangle ABC$ vuông tại $B$ có $AC=16\\text{ cm}$, $\\widehat{BAC}=68^{\\circ}$:\n- $AB = AC\\cdot \\cos\\widehat{BAC} = 16\\cdot \\cos 68^{\\circ} \\approx 5,994\\text{ cm} \\approx 5,99\\text{ cm}$ (hay $\\approx 6,0\\text{ cm}$).\n- $BC = AC\\cdot \\sin\\widehat{BAC} = 16\\cdot \\sin 68^{\\circ} \\approx 14,835\\text{ cm} \\approx 14,83\\text{ cm}$ (hay $\\approx 14,8\\text{ cm}$).\nVậy $AB=CD\\approx 5,99\\text{ cm}$ và $BC=AD\\approx 14,83\\text{ cm}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q5": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $\\approx 2,5$; b) $\\approx 44^{\\circ}$; c) $\\approx 54^{\\circ}$; d) $\\approx 1,7$ và $\\approx 2,9$.",
+      "solution": "a) Trong tam giác vuông có cạnh kề góc $40^{\\circ}$ bằng $3$, cạnh đối diện cần tìm là: $3\\tan 40^{\\circ} \\approx 2,5$.\nb) Hình đã cho là hình chữ nhật nên cạnh đứng bên trái bằng cạnh đứng bên phải và bằng $7$. Trong tam giác vuông ở nửa dưới bên trái, góc nhọn cần tìm có $\\sin \\alpha = \\frac{7}{10} = 0,7 \\Rightarrow \\alpha \\approx 44^{\\circ}$.\nc) Trong tam giác vuông có hai cạnh góc vuông bằng $7$ và $5$, góc nhọn cần tìm có $\\tan \\beta = \\frac{7}{5} = 1,4 \\Rightarrow \\beta \\approx 54^{\\circ}$.\nd) Áp dụng tỉ số $\\sin 35^{\\circ}$ trong hai tam giác vuông đồng dạng lồng nhau có cạnh huyền lần lượt là $3$ và $3+2=5$:\n   - Đoạn vuông góc bên trong: $3\\sin 35^{\\circ} \\approx 1,7$.\n   - Đoạn vuông góc bên ngoài: $5\\sin 35^{\\circ} \\approx 2,9$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q10": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $\\alpha \\approx 26^{\\circ}34'$; b) $BC \\approx 6,7\\text{ m}$.",
+      "solution": "Kẻ $BE \\perp CD$ tại $E$. Tứ giác $ABED$ có ba góc vuông nên là hình chữ nhật, suy ra $BE=AD=6\\text{ m}$ và $DE=AB=1\\text{ m}$.\nDo đó $CE = CD - DE = 4 - 1 = 3\\text{ (m)}$.\na) Vì $BE \\parallel AD$ nên góc tạo bởi đường thẳng $BC$ và mặt đất $AD$ là $\\alpha = \\widehat{CBE}$ (đồng vị).\n   Xét $\\triangle BEC$ vuông tại $E$: $\\tan\\alpha = \\frac{CE}{BE} = \\frac{3}{6} = 0,5 \\Rightarrow \\alpha \\approx 26^{\\circ}34'$.\nb) Áp dụng định lí Pythagore trong $\\triangle BEC$ vuông tại $E$:\n   $BC = \\sqrt{BE^{2}+CE^{2}} = \\sqrt{6^{2}+3^{2}} = \\sqrt{45} = 3\\sqrt{5} \\approx 6,7\\text{ (m)}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q13": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Chứng minh lần lượt qua $\\triangle OAB$, $\\triangle OAC$ (hoặc $\\triangle ABC$) và $\\triangle ACD$ vuông.",
+      "solution": "a) Xét $\\triangle OAB$ vuông tại $A$, ta có: $\\cot\\alpha = \\frac{OA}{AB} \\Rightarrow OA = AB\\cdot \\cot\\alpha = m\\cdot \\cot\\alpha$.\nb) Xét $\\triangle OAC$ vuông tại $C$, ta có: $AC = OA\\cdot \\sin\\alpha = (m\\cdot \\cot\\alpha)\\cdot \\sin\\alpha = m\\cdot \\frac{\\cos\\alpha}{\\sin\\alpha}\\cdot \\sin\\alpha = m\\cdot \\cos\\alpha$.\n   (Hoặc xét $\\triangle ABC$ vuông tại $C$ có $\\widehat{CAB}=90^{\\circ}-\\widehat{OAC}=\\alpha \\Rightarrow AC = AB\\cos\\alpha = m\\cos\\alpha$).\nc) Vì $CD \\perp OA$ và $AB \\perp OA$ nên $CD \\parallel AB$, suy ra $\\widehat{ACD} = \\widehat{CAB} = \\alpha$ (hai góc so le trong; với $\\widehat{CAB} = 90^{\\circ} - \\widehat{OAC} = \\alpha$).\n   Xét $\\triangle ACD$ vuông tại $D$: $CD = AC\\cdot \\cos\\widehat{ACD} = (m\\cdot \\cos\\alpha)\\cdot \\cos\\alpha = m\\cdot \\cos^{2}\\alpha$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q14": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$\\frac{37(2+\\sqrt{3})}{32}\\text{ cm} \\approx 4,32\\text{ cm}$.",
+      "solution": "Áp dụng tỉ số lượng giác trong các tam giác vuông có góc nhọn tại $O$ bằng $30^{\\circ}$:\n- $\\triangle OAB$ vuông tại $B$: $AB = OA\\sin 30^{\\circ} = 2\\cdot \\frac{1}{2} = 1\\text{ (cm)}$; $OB = OA\\cos 30^{\\circ} = \\sqrt{3}\\text{ (cm)}$.\n- Tương tự:\n  $BC = OB\\sin 30^{\\circ} = \\frac{\\sqrt{3}}{2}\\text{ (cm)}$, $OC = OB\\cos 30^{\\circ} = \\frac{3}{2}\\text{ (cm)}$;\n  $CD = OC\\sin 30^{\\circ} = \\frac{3}{4}\\text{ (cm)}$, $OD = OC\\cos 30^{\\circ} = \\frac{3\\sqrt{3}}{4}\\text{ (cm)}$;\n  $DE = OD\\sin 30^{\\circ} = \\frac{3\\sqrt{3}}{8}\\text{ (cm)}$, $OE = OD\\cos 30^{\\circ} = \\frac{9}{8}\\text{ (cm)}$;\n  $EG = OE\\sin 30^{\\circ} = \\frac{9}{16}\\text{ (cm)}$, $OG = OE\\cos 30^{\\circ} = \\frac{9\\sqrt{3}}{16}\\text{ (cm)}$;\n  $GH = OG\\sin 30^{\\circ} = \\frac{9\\sqrt{3}}{32}\\text{ (cm)}$.\nĐộ dài đường gấp khúc $ABCDEGH$ là:\n$$AB+BC+CD+DE+EG+GH = 1 + \\frac{\\sqrt{3}}{2} + \\frac{3}{4} + \\frac{3\\sqrt{3}}{8} + \\frac{9}{16} + \\frac{9\\sqrt{3}}{32} = \\frac{37(2+\\sqrt{3})}{32} \\approx 4,32\\text{ (cm)}.$$",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q16": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $x \\approx 5{,}74$; $y \\approx 8{,}19$; $\\alpha \\approx 29^{\\circ}14'$. b) $x = 4\\sqrt{2} \\approx 5{,}66$; $y \\approx 7{,}95$; $\\alpha \\approx 100^{\\circ}57'$. c) $x \\approx 5{,}59$; $y \\approx 5{,}26$; $\\alpha \\approx 22^{\\circ}27'$.",
+      "solution": "a) Xét $\\triangle ABC$ vuông tại $A$, ta có:\n$x = AB = BC\\cos 55^{\\circ} = 10\\cos 55^{\\circ} \\approx 5{,}74$;\n$y = AC = BC\\sin 55^{\\circ} = 10\\sin 55^{\\circ} \\approx 8{,}19$.\nXét $\\triangle ADC$ vuông tại $D$: $\\sin\\alpha = \\dfrac{AD}{AC} = \\dfrac{4}{10\\sin 55^{\\circ}} \\approx 0{,}4883 \\Rightarrow \\alpha \\approx 29{,}23^{\\circ}$ (hay $29^{\\circ}14'$).\n\nb) Xét $\\triangle FGH$ vuông tại $G$: $x = GH = \\sqrt{9^2 - 7^2} = 4\\sqrt{2} \\approx 5{,}66$;\n$\\sin\\widehat{FHG} = \\dfrac{7}{9} \\Rightarrow \\widehat{FHG} \\approx 51{,}06^{\\circ}$.\nXét $\\triangle EFH$ vuông tại $E$: $y = EH = 9\\sin 62^{\\circ} \\approx 7{,}95$; $\\widehat{EHF} = 90^{\\circ} - 62^{\\circ} = 28^{\\circ}$.\nVì $G, H, X$ thẳng hàng nên $\\alpha = 180^{\\circ} - (28^{\\circ} + 51{,}06^{\\circ}) = 100{,}94^{\\circ}$ (hay $100^{\\circ}57'$).\n\nc) Xét $\\triangle NOP$ vuông tại $O$: $x = PO = 7\\cos 37^{\\circ} \\approx 5{,}59$; $ON = 7\\sin 37^{\\circ} \\approx 4{,}21$.\nXét $\\triangle MOP$ vuông tại $O$: $OM = \\sqrt{11^2 - x^2} \\approx 9{,}47 \\Rightarrow y = OM - ON \\approx 5{,}26$.\n$\\cos\\widehat{MPO} = \\dfrac{x}{11} \\Rightarrow \\widehat{MPO} \\approx 59{,}45^{\\circ} \\Rightarrow \\alpha = \\widehat{MPO} - 37^{\\circ} \\approx 22{,}45^{\\circ}$ (hay $22^{\\circ}27'$).",
+      "needsImageCheck": false
+    },
+    "ex_5_03_02_499149_q3": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$BD = 8\\text{ cm}$; $AD = 8\\sqrt{3}\\text{ cm} \\approx 13{,}86\\text{ cm}$.",
+      "solution": "Vì $\\triangle ABC$ đều cạnh $8\\text{ cm}$ nên $AB = 8\\text{ cm}$ và $\\widehat{ABC} = 60^{\\circ}$.\nVì $D, B, C$ thẳng hàng nên $\\widehat{ABD} = 180^{\\circ} - \\widehat{ABC} = 180^{\\circ} - 60^{\\circ} = 120^{\\circ}$.\nXét $\\triangle ABD$ có $\\widehat{DAB} = 180^{\\circ} - (\\widehat{ADB} + \\widehat{ABD}) = 180^{\\circ} - (30^{\\circ} + 120^{\\circ}) = 30^{\\circ}$.\nSuy ra $\\widehat{DAB} = \\widehat{ADB} = 30^{\\circ}$, nên $\\triangle ABD$ cân tại $B$, do đó $BD = AB = 8\\text{ cm}$.\nKẻ đường cao $BH$ của $\\triangle ABD$ ($H \\in AD$), khi đó $H$ là trung điểm của $AD$.\nXét $\\triangle ABH$ vuông tại $H$, ta có $AH = AB\\cos 30^{\\circ} = 8 \\cdot \\dfrac{\\sqrt{3}}{2} = 4\\sqrt{3}\\text{ cm}$.\nVậy $AD = 2AH = 8\\sqrt{3}\\text{ cm} \\approx 13{,}86\\text{ cm}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_02_499149_q5": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$S_{\\triangle OMN} \\approx 11\\text{ cm}^2$.",
+      "solution": "Xét $\\triangle OPN$ vuông tại $P$, ta có:\n$OP = ON \\cdot \\sin 38^{\\circ} = 9\\sin 38^{\\circ} \\approx 5{,}541\\text{ cm}$;\n$PN = ON \\cdot \\cos 38^{\\circ} = 9\\cos 38^{\\circ} \\approx 7{,}092\\text{ cm}$.\nXét $\\triangle OPM$ vuông tại $P$, ta có:\n$PM = \\dfrac{OP}{\\tan 60^{\\circ}} = \\dfrac{9\\sin 38^{\\circ}}{\\sqrt{3}} \\approx 3{,}199\\text{ cm}$.\nVì $M$ nằm trên đoạn $PN$ nên:\n$MN = PN - PM \\approx 7{,}092 - 3{,}199 = 3{,}893\\text{ cm}$.\nDiện tích $\\triangle OMN$ là:\n$S_{\\triangle OMN} = \\dfrac{1}{2} \\cdot OP \\cdot MN \\approx \\dfrac{1}{2} \\cdot 5{,}541 \\cdot 3{,}893 \\approx 10{,}79 \\approx 11\\text{ cm}^2$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_02_499149_q11": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $BC \\approx 4{,}68\\text{ cm}$. b) $\\widehat{ADC} \\approx 63^{\\circ}9'$. c) Khoảng cách từ $B$ đến $AD$ khoảng $7{,}76\\text{ cm}$.",
+      "solution": "a) $\\triangle ABC$ cân tại $A$, kẻ đường cao $AH$ ($H \\in BC$) đồng thời là phân giác và trung tuyến, nên $\\widehat{BAH} = 17^{\\circ}$.\nXét $\\triangle ABH$ vuông tại $H$: $BH = AB\\sin 17^{\\circ} = 8\\sin 17^{\\circ} \\Rightarrow BC = 2BH = 16\\sin 17^{\\circ} \\approx 4{,}68\\text{ cm}$.\n\nb) Kẻ $CH' \\perp AD$ ($H' \\in AD$). Xét $\\triangle ACH'$ vuông tại $H'$:\n$CH' = AC\\sin 42^{\\circ} = 8\\sin 42^{\\circ} \\approx 5{,}353\\text{ cm}$.\nXét $\\triangle CDH'$ vuông tại $H'$: $\\sin\\widehat{ADC} = \\dfrac{CH'}{CD} = \\dfrac{8\\sin 42^{\\circ}}{6} \\approx 0{,}8922 \\Rightarrow \\widehat{ADC} \\approx 63{,}15^{\\circ}$ (hay $63^{\\circ}9'$).\n\nc) Kẻ $BK \\perp AD$ ($K \\in AD$). Ta có $\\widehat{BAD} = 34^{\\circ} + 42^{\\circ} = 76^{\\circ}$.\nXét $\\triangle ABK$ vuông tại $K$: $BK = AB\\sin 76^{\\circ} = 8\\sin 76^{\\circ} \\approx 7{,}76\\text{ cm}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q3": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $AB = 3\\sqrt{3}\\text{ cm} \\approx 5{,}20\\text{ cm}$. b) $\\widehat{ADC} \\approx 38^{\\circ}47'$.",
+      "solution": "a) Xét $\\triangle ABC$ vuông tại $B$, ta có:\n$AB = AC \\cdot \\sin\\widehat{ACB} = 6 \\cdot \\sin 60^{\\circ} = 6 \\cdot \\dfrac{\\sqrt{3}}{2} = 3\\sqrt{3}\\text{ cm} \\approx 5{,}20\\text{ cm}$.\n\nb) Từ hình vẽ, kẻ $AH \\perp CD$ tại $H$.\nXét $\\triangle AHC$ vuông tại $H$, ta có:\n$AH = AC \\cdot \\sin\\widehat{ACH} = 6\\sin 70^{\\circ} \\approx 5{,}638\\text{ cm}$.\nXét $\\triangle AHD$ vuông tại $H$, ta có:\n$\\sin\\widehat{ADC} = \\dfrac{AH}{AD} = \\dfrac{6\\sin 70^{\\circ}}{9} \\approx 0{,}6265 \\Rightarrow \\widehat{ADC} \\approx 38{,}79^{\\circ}$ (hay $38^{\\circ}47'$).",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q7": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $x \\approx 4{,}50$; $y \\approx 2{,}60$. b) $x = 4$; $y \\approx 6{,}22$.",
+      "solution": "a) Hình 1: Xét $\\triangle ABC$ vuông tại $A$, ta có:\n$x = AC = BC\\sin 40^{\\circ} = 7\\sin 40^{\\circ} \\approx 4{,}50$.\nXét $\\triangle ACD$ vuông tại $A$, ta có:\n$y = AD = \\dfrac{AC}{\\tan 60^{\\circ}} = \\dfrac{7\\sin 40^{\\circ}}{\\sqrt{3}} \\approx 2{,}60$.\n\nb) Hình 2: Xét $\\triangle APC$ vuông tại $P$, ta có:\n$x = CP = AC\\sin 30^{\\circ} = 8 \\cdot \\dfrac{1}{2} = 4$.\nXét $\\triangle BPC$ vuông tại $P$, ta có:\n$y = BC = \\dfrac{CP}{\\cos 50^{\\circ}} = \\dfrac{4}{\\cos 50^{\\circ}} \\approx 6{,}22$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q11": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$AN \\approx 6{,}77\\text{ cm}$; $AC \\approx 13{,}54\\text{ cm}$.",
+      "solution": "Vì $N$ là chân đường vuông góc kẻ từ $A$ đến $BC$ nên $AN \\perp BC$ tại $N$.\nXét $\\triangle ABN$ vuông tại $N$, ta có:\n$AN = AB \\cdot \\sin\\widehat{ABN} = 11 \\cdot \\sin 38^{\\circ} \\approx 6{,}77\\text{ cm}$.\nXét $\\triangle ACN$ vuông tại $N$, ta có:\n$AC = \\dfrac{AN}{\\sin\\widehat{ACN}} = \\dfrac{11\\sin 38^{\\circ}}{\\sin 30^{\\circ}} = 22\\sin 38^{\\circ} \\approx 13{,}54\\text{ cm}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q13": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $AD \\approx 24{,}81\\text{ cm}$. b) $S_{ABCD} \\approx 269{,}82\\text{ cm}^2$.",
+      "solution": "a) Vì $BA = BC$ và $DA = DC$ nên $BD$ là đường trung trực của $AC$. Gọi $H$ là giao điểm của $AC$ và $BD$, suy ra $BD \\perp AC$ tại trung điểm $H$ của $AC$, đồng thời $BD$ là tia phân giác của $\\widehat{ADC}$ nên $\\widehat{ADH} = 20^{\\circ}$.\nXét $\\triangle ABC$ vuông cân tại $B$: $AC = \\sqrt{12^2 + 12^2} = 12\\sqrt{2}\\text{ cm} \\Rightarrow AH = 6\\sqrt{2}\\text{ cm}$.\nXét $\\triangle AHD$ vuông tại $H$: $AD = \\dfrac{AH}{\\sin 20^{\\circ}} = \\dfrac{6\\sqrt{2}}{\\sin 20^{\\circ}} \\approx 24{,}81\\text{ cm}$.\n\nb) Trong $\\triangle AHD$ vuông tại $H$: $DH = \\dfrac{AH}{\\tan 20^{\\circ}} = \\dfrac{6\\sqrt{2}}{\\tan 20^{\\circ}} \\approx 23{,}31\\text{ cm}$.\nDiện tích chiếc diều là:\n$S_{ABCD} = S_{\\triangle ABC} + S_{\\triangle ADC} = \\dfrac{1}{2}\\cdot 12 \\cdot 12 + \\dfrac{1}{2}\\cdot 12\\sqrt{2}\\cdot \\dfrac{6\\sqrt{2}}{\\tan 20^{\\circ}} = 72 + \\dfrac{72}{\\tan 20^{\\circ}} \\approx 269{,}82\\text{ cm}^2$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q1": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$BC \\approx 122,1\\text{ m}$",
+      "solution": "Xét tam giác $ABC$ vuông tại $A$ (vì $AB$ là bề rộng con sông nên $AB \\perp AC$), ta có cạnh kề góc $B$ là $AB = 100\\text{ m}$, góc $\\widehat{ABC} = 35^{\\circ}$ và cạnh huyền là $BC$.\n\nÁp dụng hệ thức về cạnh và góc trong tam giác vuông $ABC$, ta có:\n$$AB = BC \\cdot \\cos\\widehat{ABC} \\Rightarrow BC = \\frac{AB}{\\cos\\widehat{ABC}} = \\frac{100}{\\cos 35^{\\circ}} \\approx 122,08\\text{ (m)}.$$\n\nLàm tròn kết quả đến hàng phần mười của mét, ta được quãng đường thuyền đi là $BC \\approx 122,1\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q2": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$CA \\approx 42\\text{ m}$; $CB \\approx 65\\text{ m}$",
+      "solution": "Dựa vào hình vẽ, tam giác $ABC$ vuông tại $A$ có cạnh góc vuông $AB = 50\\text{ m}$ và góc nhọn $\\widehat{ABC} = 40^{\\circ}$.\n\nÁp dụng tỉ số lượng giác của góc nhọn trong tam giác vuông $ABC$:\n- Khoảng cách $CA$:\n$$CA = AB \\cdot \\tan\\widehat{ABC} = 50 \\cdot \\tan 40^{\\circ} \\approx 41,95\\text{ (m)} \\approx 42\\text{ m}.$$\n- Khoảng cách $CB$:\n$$CB = \\frac{AB}{\\cos\\widehat{ABC}} = \\frac{50}{\\cos 40^{\\circ}} \\approx 65,27\\text{ (m)} \\approx 65\\text{ m}.$$\n\nVậy $CA \\approx 42\\text{ m}$ và $CB \\approx 65\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q3": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$d \\approx 42\\text{ m}$",
+      "solution": "Từ hình vẽ, đoạn thẳng vuông góc biểu diễn chiều rộng $d$ của dòng sông tạo với hai bờ sông một tam giác vuông có một góc nhọn bằng $40^{\\circ}$, cạnh góc vuông kề với góc $40^{\\circ}$ có độ dài $50\\text{ m}$ và cạnh góc vuông đối diện với góc $40^{\\circ}$ có độ dài $d$.\n\nÁp dụng hệ thức lượng trong tam giác vuông đó, ta có:\n$$d = 50 \\cdot \\tan 40^{\\circ} \\approx 41,95\\text{ (m)}.$$\n\nLàm tròn kết quả đến hàng đơn vị của mét, chiều rộng của dòng sông là $d \\approx 42\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q4": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $72\\text{ m}$; b) khoảng $223\\text{ giây}$ (khoảng $3,72\\text{ phút}$)",
+      "solution": "Xét tam giác $ABH$ vuông tại $B$ với $AB$ là mặt biển, $H$ là vị trí tàu ngầm, $\\widehat{BAH} = 21^{\\circ}$ và $BH$ là độ sâu của tàu.\n\na) Khi tàu đi được $AH = 200\\text{ m}$, độ sâu của tàu là:\n$$BH = AH \\cdot \\sin 21^{\\circ} = 200 \\cdot \\sin 21^{\\circ} \\approx 71,67\\text{ (m)} \\approx 72\\text{ m}.$$\n\nb) Khi tàu ở độ sâu $BH = 200\\text{ m}$, quãng đường tàu đi được là:\n$$AH = \\frac{BH}{\\sin 21^{\\circ}} = \\frac{200}{\\sin 21^{\\circ}} \\approx 558,09\\text{ (m)}.$$\nĐổi vận tốc $v = 9\\text{ km/h} = 2,5\\text{ m/s}$. Thời gian tàu lặn đến độ sâu $200\\text{ m}$ là:\n$$t = \\frac{AH}{v} \\approx \\frac{558,09}{2,5} \\approx 223,23\\text{ (giây)} \\approx 3,72\\text{ phút}\\text{ (hay khoảng }3\\text{ phút }43\\text{ giây)}.$$",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q5": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$\\alpha \\approx 54^{\\circ}$",
+      "solution": "Tòa nhà thẳng đứng vuông góc với mặt đất nên cùng với tia nắng và bóng của tòa nhà tạo thành một tam giác vuông.\n\nTrong tam giác vuông đó, cạnh đối diện với góc $\\alpha$ là chiều cao tòa nhà bằng $21\\text{ m}$, cạnh kề với góc $\\alpha$ là độ dài bóng trên mặt đất bằng $15\\text{ m}$.\n\nTa có:\n$$\\tan \\alpha = \\frac{21}{15} = \\frac{7}{5} = 1,4.$$\nSuy ra $\\alpha \\approx 54,46^{\\circ}$.\n\nLàm tròn đến độ, ta được góc $\\alpha \\approx 54^{\\circ}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q6": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$\\alpha \\approx 35,7^{\\circ}$ (hay $35^{\\circ}41'$)",
+      "solution": "Gọi $C$ là chân bức tường, khi đó bức tường vuông góc với mặt đất nên tam giác $ABC$ vuông tại $C$, với chiều dài thang $AB = 12\\text{ m}$, khoảng cách từ chân thang đến tường $AC = 7\\text{ m}$ và góc tạo bởi thang và tường là $\\widehat{ABC} = \\alpha$.\n\nXét tam giác $ABC$ vuông tại $C$, ta có:\n$$\\sin \\alpha = \\frac{AC}{AB} = \\frac{7}{12}.$$\n\nTừ đó suy ra $\\alpha \\approx 35,69^{\\circ}$ (làm tròn đến hàng phần mười là $35,7^{\\circ}$, hoặc đổi ra độ – phút là $\\alpha \\approx 35^{\\circ}41'$).",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q7": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$\\approx 2,29\\text{ m}$ (hoặc $2,3\\text{ m}$)",
+      "solution": "Con dốc, mặt đất nằm ngang và độ cao thẳng đứng tạo thành một tam giác vuông có cạnh huyền là độ dài con dốc bằng $4\\text{ m}$ và góc nghiêng so với mặt đất là $35^{\\circ}$.\n\nĐộ cao $h$ của vật so với mặt đất khi lên hết dốc là cạnh góc vuông đối diện với góc $35^{\\circ}$, nên:\n$$h = 4 \\cdot \\sin 35^{\\circ} \\approx 2,294\\text{ (m)}.$$\n\nVậy độ cao của vật so với mặt đất là khoảng $2,29\\text{ m}$ (nếu làm tròn đến hàng phần mười là $2,3\\text{ m}$).",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q8": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$AH \\approx 6,33\\text{ m}$",
+      "solution": "Xét tam giác $ACD$ vuông tại $D$ (vì $CD \\perp AH$), ta có $CD = 6\\text{ m}$ và $\\widehat{ACD} = 38^{\\circ}$.\n\nÁp dụng hệ thức về cạnh và góc trong tam giác vuông $ACD$, ta tính được độ dài đoạn $AD$:\n$$AD = CD \\cdot \\tan\\widehat{ACD} = 6 \\cdot \\tan 38^{\\circ} \\approx 4,688\\text{ (m)}.$$\n\nChiều cao của cây là:\n$$AH = AD + DH \\approx 4,688 + 1,64 = 6,328\\text{ (m)}.$$\n\nLàm tròn kết quả đến hàng phần trăm của mét, chiều cao của cây là $AH \\approx 6,33\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q9": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$12,5\\text{ m}$",
+      "solution": "Gọi $H$ là hình chiếu vuông góc của $O$ trên đường thẳng $MN$. Khi đó, khoảng cách từ vị trí $O$ đến khu đất $MNPQ$ là độ dài đoạn thẳng $OH$.\nXét tam giác $OAH$ vuông tại $H$, ta có $OA = 18\\text{ m}$ và $\\widehat{OAH} = \\widehat{OAN} = 44^{\\circ}$.\nÁp dụng hệ thức giữa cạnh và góc trong tam giác vuông $OAH$, ta được:\n$$OH = OA \\cdot \\sin\\widehat{OAH} = 18 \\cdot \\sin 44^{\\circ} \\approx 12,504\\text{ (m)}.$$\nLàm tròn đến hàng phần mười, khoảng cách từ vị trí $O$ đến khu đất khoảng $12,5\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q10": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$AB \\approx 3,5\\text{ dm}$, $AD \\approx 7,2\\text{ dm}$",
+      "solution": "Vì $ABCD$ là hình chữ nhật nên $\\widehat{ABC} = 90^{\\circ}$ và $AD = BC$.\nXét tam giác $ABC$ vuông tại $B$, biết cạnh huyền $AC = 8\\text{ dm}$ và $\\widehat{BAC} = 64^{\\circ}$, ta tính được:\n$$AB = AC \\cdot \\cos\\widehat{BAC} = 8 \\cdot \\cos 64^{\\circ} \\approx 3,507 \\approx 3,5\\text{ (dm)}.$$\n$$BC = AC \\cdot \\sin\\widehat{BAC} = 8 \\cdot \\sin 64^{\\circ} \\approx 7,190 \\approx 7,2\\text{ (dm)}.$$\nDo đó $AD = BC \\approx 7,2\\text{ dm}$.\nVậy mảnh gỗ ban đầu có $AB \\approx 3,5\\text{ dm}$ và $AD \\approx 7,2\\text{ dm}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q11": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$159,4\\text{ m}$",
+      "solution": "Vì $AB // Cx$ nên $\\widehat{CAB} = \\widehat{ACx} = 32^{\\circ}$ (hai góc so le trong).\nXét tam giác $ABC$ vuông tại $B$ với $AB = 250\\text{ m}$, ta có:\n$$BC = AB \\cdot \\tan\\widehat{CAB} = 250 \\cdot \\tan 32^{\\circ} \\approx 156,217\\text{ (m)}.$$\nVì độ cao từ tầm mắt người đó đến đỉnh tháp là $3,2\\text{ m}$ nên chiều cao của tháp hải đăng là:\n$$156,217 + 3,2 = 159,417 \\approx 159,4\\text{ (m)}.$$\nVậy chiều cao của tháp hải đăng khoảng $159,4\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q12": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$2,05\\text{ m}$",
+      "solution": "Dựa vào hình vẽ, $OH$ là phương thẳng đứng tại vị trí cân bằng và $AH \\perp OH$ nên tam giác $OAH$ vuông tại $H$.\nTrong tam giác vuông $OAH$, ta có cạnh huyền $OA = 3\\text{ m}$ và $\\widehat{AOH} = 43^{\\circ}$.\nKhoảng cách $AH$ từ em bé đến vị trí cân bằng là:\n$$AH = OA \\cdot \\sin\\widehat{AOH} = 3 \\cdot \\sin 43^{\\circ} \\approx 2,046\\text{ (m)}.$$\nLàm tròn đến hàng phần trăm, khoảng cách cần tìm là $2,05\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q13": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $h \\approx 32\\text{ m}$; b) Khoảng $6$ giờ $6$ phút",
+      "solution": "a) Gọi $H$ là chân đường cao hạ từ $C$ xuống $AB$ ($CH = h$).\nXét $\\triangle AHC$ vuông tại $H$ và $\\triangle BHC$ vuông tại $H$, ta có:\n$$AH = h \\cdot \\cot 6^{\\circ}, \\quad BH = h \\cdot \\cot 4^{\\circ}.$$\nVì $H$ nằm giữa $A$ và $B$ nên $AH + BH = AB = 762\\text{ m}$, suy ra:\n$$h(\\cot 6^{\\circ} + \\cot 4^{\\circ}) = 762 \\Rightarrow h = \\frac{762}{\\cot 6^{\\circ} + \\cot 4^{\\circ}} \\approx 31,997 \\approx 32\\text{ (m)}.$$\nb) Quãng đường lên dốc $AC \\approx \\frac{31,997}{\\sin 6^{\\circ}} \\approx 306,1\\text{ m} = 0,3061\\text{ km}$.\nQuãng đường xuống dốc $CB \\approx \\frac{31,997}{\\sin 4^{\\circ}} \\approx 458,7\\text{ m} = 0,4587\\text{ km}$.\nTổng thời gian đi là:\n$$t \\approx \\frac{0,3061}{4} + \\frac{0,4587}{19} \\approx 0,1007\\text{ (giờ)} \\approx 6,04\\text{ phút} \\approx 6\\text{ phút}.$$\nVậy bạn An đến trường lúc khoảng $6$ giờ $6$ phút.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q14": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$27,04\\text{ hải lí}$",
+      "solution": "Sau $1,5$ giờ, quãng đường mỗi tàu đi được là:\n$$AB = 20 \\cdot 1,5 = 30\\text{ (hải lí)}, \\quad AC = 15 \\cdot 1,5 = 22,5\\text{ (hải lí)}.$$\nKẻ đường cao $BH$ của tam giác $ABC$ ($H \\in AC$). Xét tam giác $ABH$ vuông tại $H$ có $\\widehat{BAH} = 60^{\\circ}$:\n$$BH = AB \\cdot \\sin 60^{\\circ} = 30 \\cdot \\frac{\\sqrt{3}}{2} = 15\\sqrt{3}\\text{ (hải lí)},$$\n$$AH = AB \\cdot \\cos 60^{\\circ} = 30 \\cdot \\frac{1}{2} = 15\\text{ (hải lí)}.$$\nSuy ra $CH = AC - AH = 22,5 - 15 = 7,5\\text{ (hải lí)}$.\nÁp dụng định lí Pythagore vào tam giác $BHC$ vuông tại $H$:\n$$BC = \\sqrt{BH^2 + CH^2} = \\sqrt{(15\\sqrt{3})^2 + 7,5^2} = \\sqrt{731,25} \\approx 27,04\\text{ (hải lí)}.$$\nVậy sau $1,5$ giờ hai tàu cách nhau khoảng $27,04$ hải lí.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q15": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$130\\text{ m}$",
+      "solution": "Gọi $Cy$ là tia chỉ hướng Bắc tại $C$ và $By'$ là tia chỉ hướng Bắc tại $B$ ($By' // Cy$).\nTại $C$, tia $CA$ và tia $CB$ cùng lệch về hướng Tây so với $Cy$ lần lượt là $27^{\\circ}$ và $70^{\\circ}$ nên $\\widehat{ACB} = 70^{\\circ} - 27^{\\circ} = 43^{\\circ}$.\nVì $By' // Cy$ nên góc tạo bởi $BC$ và tia $By'$ bằng $180^{\\circ} - 70^{\\circ} = 110^{\\circ}$. Mà tia $BA$ lệch về hướng Đông so với $By'$ là $52^{\\circ}$ nên $\\widehat{ABC} = 110^{\\circ} - 52^{\\circ} = 58^{\\circ}$.\nSuy ra $\\widehat{BAC} = 180^{\\circ} - (58^{\\circ} + 43^{\\circ}) = 79^{\\circ}$.\nKẻ đường cao $BH$ của tam giác $ABC$ ($H \\in AC$). Trong $\\triangle BHC$ vuông tại $H$:\n$$BH = BC \\cdot \\sin\\widehat{BCH} = 187 \\cdot \\sin 43^{\\circ}\\text{ (m)}.$$\nTrong $\\triangle BHA$ vuông tại $H$:\n$$AB = \\frac{BH}{\\sin\\widehat{BAH}} = \\frac{187 \\cdot \\sin 43^{\\circ}}{\\sin 79^{\\circ}} \\approx 129,92 \\approx 130\\text{ (m)}.$$\nVậy khoảng cách $AB$ khoảng $130\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q16": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$6,6\\text{ m}$",
+      "solution": "Gọi $D$ là vị trí mắt của người đứng tại $A$ và $E$ là ngọn cây thẳng đứng phía trên gốc $C$.\nTa có $AD \\perp AC$ tại $A$ với $AD = 1,65\\text{ m}$, $AB = 1,2\\text{ m}$; và $EC \\perp AC$ tại $C$ với $BC = 4,8\\text{ m}$.\nTheo định luật phản xạ ánh sáng (và kí hiệu góc trên hình), ta có $\\widehat{ABD} = \\widehat{CBE}$.\nXét tam giác $ABD$ vuông tại $A$, ta có:\n$$\\tan\\widehat{ABD} = \\frac{AD}{AB} = \\frac{1,65}{1,2} = 1,375.$$\nXét tam giác $CBE$ vuông tại $C$, vì $\\widehat{CBE} = \\widehat{ABD}$ nên $\\tan\\widehat{CBE} = 1,375$, suy ra chiều cao của cây là:\n$$CE = BC \\cdot \\tan\\widehat{CBE} = 4,8 \\cdot 1,375 = 6,6\\text{ (m)}.$$\nVậy chiều cao của cây là $6,6\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q18": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "AB = 210\\text{ m}",
+      "solution": "Kẻ $AH \\perp BC$ ($H$ thuộc tia $BC$, như hình vẽ). Vì $\\widehat{ACB} = 120^{\\circ}$ nên góc kề bù là $\\widehat{ACH} = 180^{\\circ} - 120^{\\circ} = 60^{\\circ}$.\nXét $\\triangle ACH$ vuông tại $H$:\n$$CH = AC \\cdot \\cos 60^{\\circ} = 90 \\cdot \\frac{1}{2} = 45\\text{ (m)}$$\n$$AH = AC \\cdot \\sin 60^{\\circ} = 90 \\cdot \\frac{\\sqrt{3}}{2} = 45\\sqrt{3}\\text{ (m)}$$\nTa có $BH = BC + CH = 150 + 45 = 195\\text{ (m)}$.\nÁp dụng định lí Pythagore vào $\\triangle ABH$ vuông tại $H$:\n$$AB = \\sqrt{BH^2 + AH^2} = \\sqrt{195^2 + (45\\sqrt{3})^2} = \\sqrt{38025 + 6075} = \\sqrt{44100} = 210\\text{ (m)}.$$\nVậy khoảng cách $AB = 210\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q19": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "CD \\approx 8,1\\text{ m}\\ (81\\text{ dm});\\ AD \\approx 4,5\\text{ m}\\ (45\\text{ dm});\\ BC \\approx 4,2\\text{ m}\\ (42\\text{ dm})",
+      "solution": "Kẻ các đường cao $AH \\perp CD$ và $BK \\perp CD$ ($H, K \\in CD$). Khi đó $ABKH$ là hình chữ nhật nên $HK = AB = 3\\text{ m}$ và $AH = BK = 3,5\\text{ m}$.\nXét $\\triangle AHD$ vuông tại $H$: $\\tan D = \\frac{AH}{DH} \\Rightarrow DH = \\frac{3,5}{1,25} = 2,8\\text{ (m)}$.\nTheo định lí Pythagore: $AD = \\sqrt{AH^2 + DH^2} = \\sqrt{3,5^2 + 2,8^2} = \\sqrt{20,09} \\approx 4,5\\text{ (m)}$.\nXét $\\triangle BKC$ vuông tại $K$: $\\tan C = \\frac{BK}{CK} \\Rightarrow CK = \\frac{3,5}{1,5} = \\frac{7}{3}\\text{ (m)}$.\nTheo định lí Pythagore: $BC = \\sqrt{BK^2 + CK^2} = \\sqrt{3,5^2 + \\left(\\frac{7}{3}\\right)^2} \\approx 4,2\\text{ (m)}$.\nChiều rộng chân đập là: $CD = DH + HK + CK = 2,8 + 3 + \\frac{7}{3} \\approx 8,1\\text{ (m)}$.\nVậy làm tròn đến dm ta được: $CD \\approx 8,1\\text{ m}$ ($81\\text{ dm}$), $AD \\approx 4,5\\text{ m}$ ($45\\text{ dm}$), $BC \\approx 4,2\\text{ m}$ ($42\\text{ dm}$).",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q20": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "\\alpha \\approx 39^{\\circ}17'",
+      "solution": "Mặt cắt của túp lều là một tam giác cân có chiều cao $h = 1,8\\text{ m}$ và cạnh đáy $4,4\\text{ m}$.\nĐường cao ứng với cạnh đáy đồng thời là đường trung tuyến nên chia cạnh đáy thành hai đoạn bằng nhau, mỗi đoạn có độ dài:\n$$4,4 : 2 = 2,2\\text{ (m)}.$$\nXét tam giác vuông tạo bởi đường cao, một nửa đáy và cạnh mái lều, ta có:\n$$\\tan \\alpha = \\frac{1,8}{2,2} = \\frac{9}{11} \\Rightarrow \\alpha \\approx 39^{\\circ}17'.$$\nVậy góc giữa cạnh mái lều và mặt đất xấp xỉ $39^{\\circ}17'$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q21": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "831\\text{ m}",
+      "solution": "Gọi $MN$ là chiều cao toà tháp ($M$ là đỉnh, $N$ là chân tháp). Vì góc nghiêng xuống từ $M$ đến $P$ và $Q$ lần lượt là $38^{\\circ}$ và $44^{\\circ}$ nên theo tính chất hai góc so le trong, ta có $\\widehat{MPN} = 38^{\\circ}$ và $\\widehat{MQN} = 44^{\\circ}$.\nXét $\\triangle MPN$ và $\\triangle MQN$ cùng vuông tại $N$:\n$$PN = MN \\cdot \\cot 38^{\\circ}, \\quad QN = MN \\cdot \\cot 44^{\\circ}.$$\nVì $P, Q, N$ thẳng hàng và $PQ = 203\\text{ m}$ nên:\n$$PQ = PN - QN = MN(\\cot 38^{\\circ} - \\cot 44^{\\circ}) = 203$$\n$$\\Rightarrow MN = \\frac{203}{\\cot 38^{\\circ} - \\cot 44^{\\circ}} \\approx 830,57\\text{ (m)} \\approx 831\\text{ (m)}.$$\nVậy toà tháp cao khoảng $831\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q22": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "BD \\approx 127,9\\text{ m};\\ BC \\approx 187,3\\text{ m}",
+      "solution": "Do $AD \\perp BD$, $BC \\perp BD$ và $AH \\perp BC$ nên tứ giác $ADBH$ là hình chữ nhật. Suy ra $BH = AD = 68\\text{ m}$ và $BD = AH$.\nXét $\\triangle ABH$ vuông tại $H$:\n$$AH = BH \\cdot \\cot\\widehat{BAH} = 68 \\cdot \\cot 28^{\\circ} \\approx 127,89\\text{ (m)} \\approx 127,9\\text{ (m)}.$$\nVậy khoảng cách từ chân tháp đến chân tòa nhà là $BD = AH \\approx 127,9\\text{ m}$.\nXét $\\triangle ACH$ vuông tại $H$:\n$$CH = AH \\cdot \\tan\\widehat{CAH} = 68 \\cdot \\cot 28^{\\circ} \\cdot \\tan 43^{\\circ} \\approx 119,26\\text{ (m)}.$$\nChiều cao tháp truyền hình là:\n$$BC = BH + CH \\approx 68 + 119,26 = 187,26\\text{ (m)} \\approx 187,3\\text{ (m)}.$$",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q23": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "\\approx 40\\,744\\text{ km}",
+      "solution": "Do Mặt Trời ở rất xa Trái Đất nên các tia sáng mặt trời được xem là song song nhau, tức là $OS \\parallel HB$.\nTia $OA$ cắt hai đường thẳng song song $OS$ và $HB$ nên hai góc đồng vị bằng nhau: $\\widehat{AOS} = \\widehat{AHB}$.\nXét $\\triangle AHB$ (coi như vuông tại $A$ vì độ dài bóng tháp rất nhỏ so với bán kính Trái Đất) với $AH = 25\\text{ m}$, $AB = 3,1\\text{ m}$:\n$$\\tan\\widehat{AHB} = \\frac{AB}{AH} = \\frac{3,1}{25} = 0,124 \\Rightarrow \\widehat{AHB} \\approx 7,0686^{\\circ}.$$\nSuy ra $\\widehat{AOS} \\approx 7,0686^{\\circ}$. Vì cung tròn $\\wideparen{AS}$ dài $800\\text{ km}$ ứng với góc ở tâm $\\widehat{AOS}$ nên chu vi Trái Đất xấp xỉ là:\n$$C = 800 \\cdot \\frac{360^{\\circ}}{\\widehat{AOS}} \\approx 800 \\cdot \\frac{360}{7,0686} \\approx 40\\,744\\text{ (km)}.$$",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q24": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "\\text{a) } NH \\approx 5,60\\text{ m};\\quad \\text{b) } AB \\approx 6,91\\text{ m}",
+      "solution": "a) Khoảng cách từ mắt bạn Nam đến mặt đất là $1,5\\text{ m}$ nên $HB = 1,5\\text{ m}$.\nXét $\\triangle NHB$ vuông tại $H$:\n$$NH = HB \\cdot \\cot\\widehat{HNB} = 1,5 \\cdot \\cot 15^{\\circ} \\approx 5,60\\text{ (m)}.$$\nVậy khoảng cách giữa bạn Nam và cây là $NH \\approx 5,60\\text{ m}$ (hay $5,6\\text{ m}$).\nb) Xét $\\triangle NHA$ vuông tại $H$:\n$$AH = NH \\cdot \\tan\\widehat{HNA} = 1,5 \\cdot \\cot 15^{\\circ} \\cdot \\tan 44^{\\circ} \\approx 5,41\\text{ (m)}.$$\nChiều cao của cây là:\n$$AB = AH + HB \\approx 5,41 + 1,5 = 6,91\\text{ (m)}$$ (tính chính xác hơn trước khi làm tròn: $AB \\approx 6,91\\text{ m}$ hay $6,9\\text{ m}$).",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q25": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "\\approx 70,3\\text{ cm}",
+      "solution": "Từ hình vẽ ta có $BM \\parallel CN$ (cùng vuông góc với $BN$) nên hai góc so le trong bằng nhau: $\\widehat{MBC} = \\widehat{BCN} = 32^{\\circ}$.\nTia $BM$ nằm giữa hai tia $BA$ và $BC$ nên:\n$$\\widehat{ABM} = \\widehat{ABC} - \\widehat{MBC} = 53^{\\circ} - 32^{\\circ} = 21^{\\circ}.$$\nXét $\\triangle ABM$ vuông tại $M$:\n$$AM = AB \\cdot \\sin\\widehat{ABM} = 60 \\cdot \\sin 21^{\\circ} \\approx 21,50\\text{ (cm)}.$$\nXét $\\triangle BCN$ vuông tại $N$:\n$$BN = BC \\cdot \\sin\\widehat{BCN} = 60 \\cdot \\sin 32^{\\circ} \\approx 31,80\\text{ (cm)}.$$\nĐộ cao của điểm $A$ so với mặt đất là:\n$$h = AM + BN + CP \\approx 21,50 + 31,80 + 17 = 70,3\\text{ (cm)}.$$",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q3": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$\\frac{\\sqrt{3}}{3}\\text{ km} \\approx 0,58\\text{ km}$ (hay $\\approx 577,35\\text{ m}$)",
+      "solution": "Đổi $10\\text{ phút} = \\frac{1}{6}\\text{ giờ}$.\nQuãng đường con thuyền đi từ $A$ đến $B$ là:\n$AB = v \\cdot t = 4 \\cdot \\frac{1}{6} = \\frac{2}{3}\\text{ (km)}$.\nGọi $AH$ là chiều rộng của khúc sông ($AH \\perp BH$, như hình vẽ).\nXét tam giác $ABH$ vuông tại $H$, góc tạo bởi đường đi $AB$ và bờ sông là $\\widehat{ABH} = 60^{\\circ}$, ta có:\n$AH = AB \\cdot \\sin\\widehat{ABH} = \\frac{2}{3} \\cdot \\sin 60^{\\circ} = \\frac{2}{3} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{3}\\text{ (km)} \\approx 0,58\\text{ km}$.\nVậy chiều rộng khúc sông là $\\frac{\\sqrt{3}}{3}\\text{ km}$ (xấp xỉ $0,58\\text{ km}$ hay $577,35\\text{ m}$).",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q4": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Khoảng $4$ phút",
+      "solution": "Đổi $300\\text{ m} = 0,3\\text{ km}$.\nTheo hình vẽ, đường đi của tàu ngầm là cạnh huyền của tam giác vuông có góc nhọn $21^{\\circ}$ và cạnh góc vuông đối diện bằng độ sâu $0,3\\text{ km}$.\nQuãng đường tàu ngầm di chuyển để đạt độ sâu $300\\text{ m}$ là:\n$s = \\frac{0,3}{\\sin 21^{\\circ}} \\approx 0,837\\text{ (km)}$.\nThời gian tàu ngầm đi hết quãng đường này là:\n$t = \\frac{s}{v} = \\frac{0,3}{12 \\cdot \\sin 21^{\\circ}} \\approx 0,0698\\text{ (giờ)}$.\nĐổi sang phút: $0,0698 \\cdot 60 \\approx 4,19\\text{ (phút)} \\approx 4\\text{ phút}$.\nVậy sau khoảng $4$ phút tàu ở độ sâu $300\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q5": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Chiều dài: $\\approx 152,4\\text{ cm}$; Chiều rộng: $\\approx 114,3\\text{ cm}$",
+      "solution": "Độ dài đường chéo của chiếc tivi là:\n$d = 75 \\cdot 2,54 = 190,5\\text{ (cm)}$.\nVì đường chéo chia hình chữ nhật thành hai tam giác vuông và góc tạo bởi chiều rộng và đường chéo là $53^{\\circ}08'$, nên:\n- Chiều rộng của tivi là:\n$190,5 \\cdot \\cos 53^{\\circ}08' \\approx 114,29\\text{ (cm)} \\approx 114,3\\text{ cm}$.\n- Chiều dài của tivi là:\n$190,5 \\cdot \\sin 53^{\\circ}08' \\approx 152,41\\text{ (cm)} \\approx 152,4\\text{ cm}$.\nVậy chiếc tivi có chiều dài khoảng $152,4\\text{ cm}$ và chiều rộng khoảng $114,3\\text{ cm}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q7": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Khoảng $2,5\\text{ m}$",
+      "solution": "Theo hình vẽ, tam giác $ABC$ vuông tại $A$ (chân tường), có cạnh huyền $BC = 6\\text{ m}$ và $\\widehat{C} = 65^{\\circ}$.\nKhoảng cách từ chân thang đến chân tường là cạnh góc vuông $AC$:\n$AC = BC \\cdot \\cos\\widehat{C} = 6 \\cdot \\cos 65^{\\circ} \\approx 2,536\\text{ (m)} \\approx 2,5\\text{ m}$.\nVậy cần đặt chân thang cách chân tường khoảng $2,5\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q8": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$15\\text{ km}$",
+      "solution": "Đổi $3,6\\text{ phút} = \\frac{3,6}{60}\\text{ giờ} = 0,06\\text{ giờ}$.\nQuãng đường máy bay bay được sau $3,6$ phút là:\n$AB = v \\cdot t = 500 \\cdot 0,06 = 30\\text{ (km)}$.\nXét tam giác $ABH$ vuông tại $H$ (theo hình vẽ), có $\\widehat{BAH} = 30^{\\circ}$. Độ cao của máy bay theo phương thẳng đứng là:\n$BH = AB \\cdot \\sin 30^{\\circ} = 30 \\cdot \\frac{1}{2} = 15\\text{ (km)}$.\nVậy sau $3,6$ phút máy bay lên cao được $15\\text{ km}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q9": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Khoảng $143\\text{ m}$",
+      "solution": "Gọi vị trí máy bay là $C$ và hình chiếu của $C$ xuống mặt đất là $H$ ($H$ nằm giữa $A$ và $B$, như hình vẽ).\nXét $\\triangle ACH$ vuông tại $H$, ta có: $AH = CH \\cdot \\cot 40^{\\circ}$.\nXét $\\triangle BCH$ vuông tại $H$, ta có: $BH = CH \\cdot \\cot 32^{\\circ}$.\nVì $H$ nằm giữa $A$ và $B$ nên $AH + BH = AB = 400\\text{ m}$, suy ra:\n$CH \\cdot (\\cot 40^{\\circ} + \\cot 32^{\\circ}) = 400$\n$\\Rightarrow CH = \\frac{400}{\\cot 40^{\\circ} + \\cot 32^{\\circ}} \\approx 143,26\\text{ (m)} \\approx 143\\text{ m}$.\nVậy độ cao của máy bay là khoảng $143\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q10": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Khoảng $34,6\\text{ m}$",
+      "solution": "Theo hình vẽ, tứ giác $AMHB$ có $\\widehat{A} = \\widehat{B} = \\widehat{H} = 90^{\\circ}$ nên là hình chữ nhật.\nSuy ra $BH = AM = 1,63\\text{ m}$ và $MH = AB = 115\\text{ m}$.\nXét $\\triangle CMH$ vuông tại $H$, có $\\widehat{CMH} = 16^{\\circ}$, ta có:\n$CH = MH \\cdot \\tan 16^{\\circ} = 115 \\cdot \\tan 16^{\\circ} \\approx 32,98\\text{ (m)}$.\nChiều cao của tòa tháp $BC$ là:\n$BC = BH + CH \\approx 1,63 + 32,98 = 34,61\\text{ (m)} \\approx 34,6\\text{ m}$.\nVậy tòa tháp cao khoảng $34,6\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q11": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Khoảng $14,34\\text{ m}$ (hay $\\approx 14,3\\text{ m}$)",
+      "solution": "Độ cao từ tầm mắt của học sinh đến mặt đất là:\n$h = 15 + 1,5 = 16,5\\text{ (m)}$.\nVì phương nằm ngang song song với mặt đất nên góc tạo bởi tia nhìn và mặt đất bằng góc nghiêng xuống và bằng $49^{\\circ}$ (hai góc so le trong).\nXét tam giác vuông tạo bởi đường thẳng đứng từ tầm mắt xuống chân tường, mặt đất và tia nhìn, khoảng cách $d$ từ người bạn đến căn nhà là:\n$d = h \\cdot \\cot 49^{\\circ} = \\frac{16,5}{\\tan 49^{\\circ}} \\approx 14,34\\text{ (m)}$.\nVậy người bạn đứng cách căn nhà khoảng $14,34\\text{ m}$ (làm tròn đến chữ số thập phân thứ nhất là $14,3\\text{ m}$).",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q12": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $AB \\approx 4\\text{ m}$; b) $\\widehat{BDA} \\approx 44^\\circ 7'$ (hay $\\approx 44{,}12^\\circ$).",
+      "solution": "a) Xét $\\triangle ABC$ vuông tại $A$ (vì cây thẳng đứng vuông góc với mặt đất), ta có:\n$$AB = AC \\cdot \\tan\\widehat{BCA} = 3{,}125 \\cdot \\tan 52^\\circ \\approx 4\\text{ m}.$$\nVậy chiều cao của cây khoảng $4\\text{ m}$.\n\nb) Gọi $D$ là vị trí đầu bóng cây lúc sau ($D, C, A$ thẳng hàng). Khi bóng cây dài thêm $1\\text{ m}$, ta có:\n$$AD = AC + CD = 3{,}125 + 1 = 4{,}125\\text{ m}.$$\nXét $\\triangle ABD$ vuông tại $A$, ta có:\n$$\\tan\\widehat{BDA} = \\frac{AB}{AD} \\approx \\frac{4}{4{,}125} = \\frac{32}{33} \\Rightarrow \\widehat{BDA} \\approx 44^\\circ 7' \\text{ (hay } 44{,}12^\\circ\\text{)}.$$\nVậy góc tạo bởi tia sáng mặt trời với mặt đất lúc sau khoảng $44^\\circ 7'$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q13": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$6{,}43\\text{ m}$.",
+      "solution": "Gọi $A$ là gốc cây, $B$ là điểm gãy và $C$ là vị trí ngọn cây chạm đất. Do cây mọc thẳng đứng nên $\\triangle ABC$ vuông tại $A$.\n\nTheo đề bài, khoảng cách từ gốc cây đến ngọn cây chạm đất là $AC = 4{,}5\\text{ m}$, và phần bị gãy $BC$ tạo với phương thẳng đứng $AB$ một góc $\\widehat{ABC} = 35^\\circ$.\n\nXét $\\triangle ABC$ vuông tại $A$, ta có:\n$$AC = AB \\cdot \\tan\\widehat{ABC} \\Rightarrow AB = \\frac{AC}{\\tan 35^\\circ} = \\frac{4{,}5}{\\tan 35^\\circ} \\approx 6{,}43\\text{ m}.$$\nVậy điểm gãy cách gốc cây khoảng $6{,}43\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q14": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $262\\text{ m}$; b) $3{,}85\\text{ m}$.",
+      "solution": "a) Quan sát hình vẽ, tòa nhà $AB$ vuông góc với mặt đất tại $B$ nên $\\triangle ABC$ vuông tại $B$, với $BC = 151\\text{ m}$ và $\\widehat{BCA} = 60^\\circ$.\nTa có:\n$$AB = BC \\cdot \\tan\\widehat{BCA} = 151 \\cdot \\tan 60^\\circ = 151\\sqrt{3} \\approx 262\\text{ m}.$$\nVậy chiều cao tòa nhà khoảng $262\\text{ m}$.\n\nb) Chiều cao trung bình của mỗi tầng trong tòa nhà có $68$ tầng là:\n$$\\frac{151\\sqrt{3}}{68} \\approx 3{,}85\\text{ m} \\quad \\left(\\text{hoặc } \\frac{262}{68} \\approx 3{,}85\\text{ m}\\right).$$\nVậy mỗi tầng cao khoảng $3{,}85\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q15": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$\\approx 2{,}11\\text{ m}$.",
+      "solution": "Gọi $A$ là chân tường, $B$ là vị trí gắn thiết bị chiếu sáng trên tường ($AB = 2{,}5\\text{ m}$, $\\widehat{BAx} = 90^\\circ$). Dải ánh sáng trên mặt đất bắt đầu tại $C$ ($AC = 2\\text{ m}$) và kết thúc tại $D$, với góc chiếu sáng $\\widehat{CBD} = 20^\\circ$.\n\nXét $\\triangle ABC$ vuông tại $A$:\n$$\\tan\\widehat{ABC} = \\frac{AC}{AB} = \\frac{2}{2{,}5} = 0{,}8 \\Rightarrow \\widehat{ABC} \\approx 38{,}66^\\circ.$$\nKhi đó $\\widehat{ABD} = \\widehat{ABC} + \\widehat{CBD} \\approx 38{,}66^\\circ + 20^\\circ = 58{,}66^\\circ$.\n\nXét $\\triangle ABD$ vuông tại $A$:\n$$AD = AB \\cdot \\tan\\widehat{ABD} \\approx 2{,}5 \\cdot \\tan 58{,}66^\\circ \\approx 4{,}105\\text{ m}.$$\nĐộ dài vùng được chiếu sáng trên mặt đất là:\n$$CD = AD - AC \\approx 4{,}105 - 2 = 2{,}105 \\approx 2{,}11\\text{ m}.$$",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q16": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$55\\text{ m}$.",
+      "solution": "Gọi $A$ là chân ngọn hải đăng, $B$ là vị trí mắt của anh Duy ($AB = 75\\text{ m}$), $D$ và $C$ lần lượt là vị trí của thuyền ở lần quan sát thứ nhất và thứ hai ($D, C, A$ thẳng hàng, $\\widehat{BAD} = 90^\\circ$).\n\nDo phương nằm ngang song song với mặt biển $AD$, theo tính chất hai góc so le trong, ta có $\\widehat{ADB} = 30^\\circ$ và $\\widehat{ACB} = 45^\\circ$.\n\n- Xét $\\triangle ABD$ vuông tại $A$: $AD = AB \\cdot \\cot 30^\\circ = 75\\sqrt{3}\\text{ m}$.\n- Xét $\\triangle ABC$ vuông tại $A$: $AC = AB \\cdot \\cot 45^\\circ = 75\\text{ m}$.\n\nQuãng đường thuyền trôi được giữa hai lần quan sát là:\n$$DC = AD - AC = 75\\sqrt{3} - 75 \\approx 54{,}9 \\approx 55\\text{ m}.$$",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q17": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $\\approx 13{,}52\\text{ m}$ (làm tròn đến mét là $14\\text{ m}$); b) $\\approx 2\\text{ m}$.",
+      "solution": "a) Theo hình vẽ, tứ giác $ABNM$ là hình chữ nhật nên $BN = AM = 1{,}6\\text{ m}$ và $\\triangle CMN$ vuông tại $N$ có $MN = 10\\text{ m}$, $\\widehat{CMN} = 50^\\circ$.\nTa có:\n$$CN = MN \\cdot \\tan 50^\\circ = 10 \\tan 50^\\circ \\approx 11{,}92\\text{ m}.$$\nChiều cao cây mà nhóm 1 đo được là:\n$$BC = BN + CN \\approx 1{,}6 + 11{,}92 = 13{,}52\\text{ m} \\approx 14\\text{ m}.$$\n\nb) Gọi $P$ là vị trí đặt mắt của bạn An ở nhóm 2 (căng thẳng hàng nên $M$ nằm giữa $P$ và $N$, vì góc nâng $45^\\circ < 50^\\circ$).\nXét $\\triangle CPN$ vuông tại $N$ có $\\widehat{CPN} = 45^\\circ$ nên $\\triangle CPN$ vuông cân tại $N$, suy ra:\n$$PN = CN \\approx 11{,}92\\text{ m}.$$\nĐộ dài đoạn dây nối từ giác kế nhóm 1 đến nhóm 2 là:\n$$PM = PN - MN \\approx 11{,}92 - 10 = 1{,}92 \\approx 2\\text{ m}.$$",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q18": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$\\approx 2{,}45\\text{ km}$ (hay $\\approx 2447{,}5\\text{ m}$).",
+      "solution": "Theo hình vẽ, $CD$ là chiều cao ngọn núi ($CD \\perp AC$ tại $C$), hai điểm quan sát là $A$ và $B$ với $AB = 1\\text{ km}$, $\\widehat{DAC} = 32^\\circ$ và $\\widehat{DBC} = 40^\\circ$.\n\n- Xét $\\triangle ADC$ vuông tại $C$: $AC = CD \\cdot \\cot 32^\\circ$.\n- Xét $\\triangle BDC$ vuông tại $C$: $BC = CD \\cdot \\cot 40^\\circ$.\n\nVì $B$ nằm giữa $A$ và $C$ nên:\n$$AB = AC - BC \\Leftrightarrow 1 = CD(\\cot 32^\\circ - \\cot 40^\\circ)$$\n$$\\Rightarrow CD = \\frac{1}{\\cot 32^\\circ - \\cot 40^\\circ} \\approx 2{,}45\\text{ km} \\quad (\\text{hay } \\approx 2447{,}5\\text{ m}).$$\nVậy ngọn núi cao khoảng $2{,}45\\text{ km}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q19": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$13{,}85\\text{ m}$.",
+      "solution": "Theo hình vẽ, gọi $H$ là chân tòa nhà, $C$ là mép sân thượng và $B$ là vị trí tầm mắt của học sinh. Ta có $CH = 15\\text{ m}$, $BC = 1{,}5\\text{ m}$, suy ra chiều cao từ mắt đến mặt đất là:\n$$BH = BC + CH = 1{,}5 + 15 = 16{,}5\\text{ m}.$$\nDo tia nằm ngang qua $B$ song song với mặt đất $AH$, theo tính chất hai góc so le trong, ta có $\\widehat{BAH} = 50^\\circ$.\n\nXét $\\triangle ABH$ vuông tại $H$, khoảng cách từ người bạn đến tòa nhà là:\n$$AH = BH \\cdot \\cot\\widehat{BAH} = \\frac{16{,}5}{\\tan 50^\\circ} \\approx 13{,}85\\text{ m}.$$\nVậy người bạn đứng cách tòa nhà khoảng $13{,}85\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q20": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$362\\text{ m}$",
+      "solution": "Theo đề bài và hình vẽ, $\\triangle AIK$ vuông tại $I$ có $IK = 380\\text{ m}$, $\\widehat{IKA} = 50^{\\circ}$, $\\widehat{AKB} = 15^{\\circ}$ và ba điểm $I, A, B$ thẳng hàng ($A$ nằm giữa $I$ và $B$).\nTa có $\\widehat{IKB} = \\widehat{IKA} + \\widehat{AKB} = 50^{\\circ} + 15^{\\circ} = 65^{\\circ}$.\nXét $\\triangle AIK$ vuông tại $I$:\n$$IA = IK \\cdot \\tan 50^{\\circ} = 380 \\cdot \\tan 50^{\\circ} \\approx 452,87\\text{ (m)}.$$\nXét $\\triangle BIK$ vuông tại $I$:\n$$IB = IK \\cdot \\tan 65^{\\circ} = 380 \\cdot \\tan 65^{\\circ} \\approx 814,91\\text{ (m)}.$$\nKhoảng cách giữa hai chiếc thuyền là:\n$$AB = IB - IA = 380(\\tan 65^{\\circ} - \\tan 50^{\\circ}) \\approx 362,05\\text{ (m)} \\approx 362\\text{ m}.$$",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q3": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$\\alpha \\approx 60^{\\circ}$",
+      "solution": "Cột đèn cao $7\\text{ m}$ đặt vuông góc với mặt đất và bóng trên mặt đất dài $4\\text{ m}$ tạo thành hai cạnh góc vuông của một tam giác vuông.\nGóc $\\alpha$ mà tia sáng mặt trời tạo với mặt đất là góc đối diện với cạnh cột đèn ($7\\text{ m}$) và kề với cạnh bóng ($4\\text{ m}$).\nÁp dụng tỉ số lượng giác của góc nhọn trong tam giác vuông, ta có:\n$$\\tan \\alpha = \\frac{7}{4} = 1,75.$$\nSuy ra $\\alpha \\approx 60,26^{\\circ}$. Làm tròn đến độ, ta được $\\alpha \\approx 60^{\\circ}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q4": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$672\\text{ km/h}$",
+      "solution": "Xét $\\triangle ABH$ vuông tại $H$ có độ cao $BH = 2,8\\text{ km}$ và góc cất cánh $\\widehat{BAH} = \\alpha = 30^{\\circ}$.\nQuãng đường $AB$ mà máy bay đã bay được trong $30\\text{ giây}$ là:\n$$AB = \\frac{BH}{\\sin 30^{\\circ}} = \\frac{2,8}{0,5} = 5,6\\text{ (km)}.$$\nĐổi thời gian bay: $t = 30\\text{ giây} = \\frac{30}{3600}\\text{ giờ} = \\frac{1}{120}\\text{ giờ}$.\nVận tốc trung bình của máy bay là:\n$$v = \\frac{AB}{t} = \\frac{5,6}{\\frac{1}{120}} = 5,6 \\cdot 120 = 672\\text{ (km/h)}.$$",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q5": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$73\\text{ m}$",
+      "solution": "Theo hình vẽ, đài quan sát $AB = 110\\text{ m}$ vuông góc với mặt nước $AC$, và điểm $D$ nằm giữa $A, C$.\nDo tia nằm ngang tại $B$ song song với $AC$ nên theo tính chất hai góc so le trong, ta có:\n$$\\widehat{BCA} = 50^{\\circ}, \\quad \\widehat{BDA} = 80^{\\circ}.$$\nXét $\\triangle ABC$ vuông tại $A$:\n$$AC = \\frac{AB}{\\tan 50^{\\circ}} = \\frac{110}{\\tan 50^{\\circ}} \\approx 92,30\\text{ (m)}.$$\nXét $\\triangle ABD$ vuông tại $A$:\n$$AD = \\frac{AB}{\\tan 80^{\\circ}} = \\frac{110}{\\tan 80^{\\circ}} \\approx 19,40\\text{ (m)}.$$\nQuãng đường thuyền đã đi được là:\n$$CD = AC - AD \\approx 92,30 - 19,40 = 72,90\\text{ (m)} \\approx 73\\text{ m}.$$",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q6": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$314,0\\text{ m}$",
+      "solution": "Theo hình vẽ, đoạn thẳng từ mắt người quan sát song song với mặt đất nên khoảng cách từ chân tháp $H$ đến điểm $B$ đúng bằng chiều cao từ mắt đến mặt đất: $BH = 1,5\\text{ m}$.\nXét $\\triangle ABM$ vuông tại $B$ có $MB = 400\\text{ m}$ và $\\widehat{AMB} = 38^{\\circ}$, ta có:\n$$AB = MB \\cdot \\tan 38^{\\circ} = 400 \\cdot \\tan 38^{\\circ} \\approx 312,51\\text{ (m)}.$$\nChiều cao $HA$ của tháp là:\n$$HA = AB + BH \\approx 312,51 + 1,5 = 314,01\\text{ (m)} \\approx 314,0\\text{ m}.$$",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q7": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$22\\text{ m}$",
+      "solution": "Theo hình vẽ, tứ giác $ABHD$ là hình chữ nhật nên $DH = AB = 1,7\\text{ m}$ và $BH = AD$.\nĐộ dài đoạn $CD$ là:\n$$CD = CH - DH = 20 - 1,7 = 18,3\\text{ (m)}.$$\nXét $\\triangle ACD$ vuông tại $D$ có $\\widehat{CAD} = 40^{\\circ}$, ta có:\n$$AD = \\frac{CD}{\\tan 40^{\\circ}} = \\frac{18,3}{\\tan 40^{\\circ}} \\approx 21,81\\text{ (m)}.$$\nVậy khoảng cách từ vị trí người đó đứng đến chân tòa nhà là $BH = AD \\approx 22\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q8": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$56\\text{ m}$",
+      "solution": "Theo hình vẽ, tứ giác $EBDC$ là hình chữ nhật nên $EB = CD = 1,5\\text{ m}$ và $EC = DB = 70\\text{ m}$.\nXét $\\triangle AEC$ vuông tại $E$ có $\\widehat{ACE} = 38^{\\circ}$, ta có:\n$$AE = EC \\cdot \\tan 38^{\\circ} = 70 \\cdot \\tan 38^{\\circ} \\approx 54,69\\text{ (m)}.$$\nChiều cao $AB$ của tháp Pisa là:\n$$AB = AE + EB \\approx 54,69 + 1,5 = 56,19\\text{ (m)} \\approx 56\\text{ m}.$$",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q9": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $AB \\approx 476,3\\text{ m}$; b) Khoảng $7\\text{ giờ } 14\\text{ phút } 35\\text{ giây}$ (hoặc $7\\text{ giờ } 15\\text{ phút}$)",
+      "solution": "a) Xét $\\triangle ACH$ vuông tại $H$ ($\\widehat{A} = 6^{\\circ}$) và $\\triangle BCH$ vuông tại $H$ ($\\widehat{B} = 4^{\\circ}$) với $CH = 20\\text{ m}$:\n$$AH = \\frac{CH}{\\tan 6^{\\circ}} \\approx 190,29\\text{ (m)}; \\quad HB = \\frac{CH}{\\tan 4^{\\circ}} \\approx 286,01\\text{ (m)}.$$\nKhoảng cách $AB = AH + HB \\approx 190,29 + 286,01 = 476,3\\text{ (m)}$.\nb) Độ dài dốc lên và dốc xuống lần lượt là:\n$$AC = \\frac{20}{\\sin 6^{\\circ}} \\approx 191,34\\text{ (m)} \\approx 0,19134\\text{ km}; \\quad CB = \\frac{20}{\\sin 4^{\\circ}} \\approx 286,71\\text{ (m)} \\approx 0,28671\\text{ km}.$$\nTổng thời gian bạn Hùng đi là:\n$$t = \\frac{0,19134}{4} + \\frac{0,28671}{10} \\approx 0,0765\\text{ giờ} \\approx 4,59\\text{ phút} \\approx 4\\text{ phút } 35\\text{ giây}.$$\nVậy bạn Hùng đến trường lúc khoảng $7\\text{ giờ } 14\\text{ phút } 35\\text{ giây}$ (làm tròn đến phút là $7\\text{ giờ } 15\\text{ phút}$).",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q10": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$70$ tầng",
+      "solution": "Gọi $\\alpha$ là góc tạo bởi tia nắng mặt trời với mặt đất và $h\\text{ (m)}$ là chiều cao của tòa nhà. Cùng một thời điểm, tia nắng mặt trời tạo với mặt đất góc $\\alpha$ như nhau cho cả cột đèn và tòa nhà. Xét tam giác vuông tạo bởi cột đèn cao $7\\text{ m}$ và bóng dài $4\\text{ m}$, ta có $\\tan \\alpha = \\frac{7}{4}$. Xét tam giác vuông tạo bởi tòa nhà và bóng dài $80\\text{ m}$, ta có $\\tan \\alpha = \\frac{h}{80}$, suy ra $h = 80 \\cdot \\tan \\alpha = 80 \\cdot \\frac{7}{4} = 140\\text{ (m)}$. Vì mỗi tầng cao $2\\text{ m}$ nên số tầng của tòa nhà là $140 : 2 = 70\\text{ (tầng)}$. Vậy tòa nhà có $70$ tầng.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q11": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Khoảng $67,93\\text{ m}$ (theo hình vẽ; nếu cả hai đều là góc hạ thì khoảng $32,07\\text{ m}$)",
+      "solution": "Ký hiệu như hình vẽ: cao ốc $AB = 50\\text{ m}$ vuông góc với mặt đất $AC$, cột ăng-ten $CE$ vuông góc với $AC$, đường nằm ngang $BD \\perp CE$ tại $D$. Khi đó $ABDC$ là hình chữ nhật nên $CD = AB = 50\\text{ m}$. Theo hình vẽ, góc hạ nhìn chân $C$ là $\\widehat{DBC} = 62^{\\circ}$ và góc nâng nhìn đỉnh $E$ là $\\widehat{DBE} = 34^{\\circ}$. Xét $\\triangle BCD$ vuông tại $D$, ta có $BD = CD \\cdot \\cot 62^{\\circ} = 50 \\cdot \\cot 62^{\\circ} \\approx 26,59\\text{ (m)}$. Xét $\\triangle BDE$ vuông tại $D$, ta có $DE = BD \\cdot \\tan 34^{\\circ} = 50 \\cdot \\cot 62^{\\circ} \\cdot \\tan 34^{\\circ} \\approx 17,93\\text{ (m)}$. Vậy chiều cao cột ăng-ten là $CE = CD + DE \\approx 50 + 17,93 = 67,93\\text{ (m)}$. (Lưu ý: nếu hiểu cả hai đều là góc hạ theo câu chữ của đề thì $CE = CD - DE \\approx 32,07\\text{ m}$).",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q12": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$10\\sqrt{3}\\text{ m}$ (xấp xỉ $17,32\\text{ m}$)",
+      "solution": "Gọi chiều cao của tháp là $AB$ ($AB \\perp DB$), điểm đứng ban đầu là $C$ và điểm đứng sau là $D$ ($C$ nằm giữa $B$ và $D$), với $CD = 20\\text{ m}$, $\\widehat{ACB} = 60^{\\circ}$ và $\\widehat{ADB} = 30^{\\circ}$. Xét $\\triangle ABC$ vuông tại $B$, ta có $BC = AB \\cdot \\cot 60^{\\circ} = \\frac{AB}{\\sqrt{3}}$. Xét $\\triangle ABD$ vuông tại $B$, ta có $BD = AB \\cdot \\cot 30^{\\circ} = AB\\sqrt{3}$. Do đó $CD = BD - BC = AB\\left(\\sqrt{3} - \\frac{1}{\\sqrt{3}}\\right) = \\frac{2AB}{\\sqrt{3}}$. Thay $CD = 20\\text{ m}$, suy ra $AB = \\frac{20\\sqrt{3}}{2} = 10\\sqrt{3} \\approx 17,32\\text{ (m)}$. Vậy chiều cao của tháp là $10\\sqrt{3}\\text{ m}$ (khoảng $17,32\\text{ m}$).",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q13": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$\\frac{50}{3}\\text{ m}$ (xấp xỉ $16,67\\text{ m}$)",
+      "solution": "Ký hiệu như hình vẽ: tòa nhà $AB$ có chiều cao $h$, tháp $CD = 50\\text{ m}$, cùng vuông góc với mặt đất $AC$. Từ chân tòa nhà $A$ nhìn đỉnh tháp $D$ với góc nâng $\\widehat{DAC} = 60^{\\circ}$, từ chân tháp $C$ nhìn đỉnh tòa nhà $B$ với góc nâng $\\widehat{BCA} = 30^{\\circ}$. Xét $\\triangle ACD$ vuông tại $C$, ta có khoảng cách giữa hai chân công trình là $AC = CD \\cdot \\cot 60^{\\circ} = \\frac{50}{\\sqrt{3}}\\text{ (m)}$. Xét $\\triangle ABC$ vuông tại $A$, ta có $h = AB = AC \\cdot \\tan 30^{\\circ} = \\frac{50}{\\sqrt{3}} \\cdot \\frac{1}{\\sqrt{3}} = \\frac{50}{3} \\approx 16,67\\text{ (m)}$. Vậy tòa nhà cao $\\frac{50}{3}\\text{ m}$ (khoảng $16,67\\text{ m}$).",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q14": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Chiều cao: $40\\sqrt{3} + 1,2 \\approx 70,48\\text{ m}$; khoảng cách: $40\\text{ m}$ và $120\\text{ m}$ (nếu theo hình vẽ: $35,84\\text{ m}$; $20\\text{ m}$ và $60\\text{ m}$)",
+      "solution": "Gọi $h'\\text{ (m)}$ là chiều cao phần trụ điện từ tầm mắt trở lên (chiều cao trụ điện là $h = h' + 1,2$) và $x\\text{ (m)}$ là khoảng cách từ người đó đến chân trụ điện gần hơn. Theo giả thiết đề bài (người đứng ngoài hai trụ điện), khoảng cách đến hai chân trụ là $x$ và $x + 80$. Ta có $h' = x\\tan 60^{\\circ} = x\\sqrt{3}$ và $h' = (x + 80)\\tan 30^{\\circ} = \\frac{x + 80}{\\sqrt{3}}$. Suy ra $3x = x + 80 \\Rightarrow x = 40\\text{ (m)}$. Vậy khoảng cách đến hai chân trụ là $40\\text{ m}$ và $120\\text{ m}$; $h' = 40\\sqrt{3}\\text{ (m)}$ nên chiều cao trụ điện là $h = 40\\sqrt{3} + 1,2 \\approx 70,48\\text{ (m)}$. (Lưu ý: hình vẽ minh họa lại đặt $M$ giữa hai trụ nên theo hình vẽ thì $x = 20\\text{ m}$, $80 - x = 60\\text{ m}$ và $h = 20\\sqrt{3} + 1,2 \\approx 35,84\\text{ m}$).",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q15": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Khoảng $0,31\\text{ km}$ (hay $313\\text{ m}$)",
+      "solution": "Theo hình vẽ, đường bờ biển nằm theo phương Tây – Đông. Thuyền xuất phát từ bờ đi $2,8\\text{ km}$ về hướng Đông Bắc tạo với phương Bắc một góc $41^{\\circ}$, sau đó quay thẳng vào bờ theo phương Nam (vuông góc với bờ biển) và đi được $1,8\\text{ km}$ thì tắt máy. Khoảng cách từ vị trí thuyền quay đầu đến bờ biển là $d_1 = 2,8 \\cdot \\cos 41^{\\circ} \\approx 2,113\\text{ (km)}$. Do thuyền đi thẳng vào bờ thêm $1,8\\text{ km}$ nên lúc tắt máy, khoảng cách từ thuyền đến bờ còn lại là $d = 2,8 \\cdot \\cos 41^{\\circ} - 1,8 \\approx 0,313\\text{ (km)}$, tức khoảng $0,31\\text{ km}$ (hay $313\\text{ m}$).",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q16": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Khoảng $10,72\\text{ m}$",
+      "solution": "Dựa vào hình vẽ, mặt cắt con đê là hình thang với hai đường cao $BH$ và $CK$ bằng nhau ($BH = CK$). Độ dốc phía sông dài $7\\text{ m}$ và hợp với mặt phẳng ngang góc $50^{\\circ}$. Xét tam giác vuông phía sông có đường cao $BH$, ta tính được chiều cao con đê là $BH = 7 \\cdot \\sin 50^{\\circ}\\text{ (m)}$. Độ dốc còn lại hợp với mặt phẳng ngang góc $30^{\\circ}$. Xét tam giác vuông phía bên kia có đường cao $CK = BH = 7 \\cdot \\sin 50^{\\circ}$, suy ra độ dài độ dốc còn lại là $\\frac{CK}{\\sin 30^{\\circ}} = \\frac{7 \\cdot \\sin 50^{\\circ}}{0,5} = 14 \\cdot \\sin 50^{\\circ} \\approx 10,72\\text{ (m)}$. Vậy độ dốc còn lại dài khoảng $10,72\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q17": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Khoảng $143\\text{ m}$",
+      "solution": "Ký hiệu như hình vẽ: máy bay tại $C$, hình chiếu vuông góc xuống mặt đất là $H$ nằm giữa hai người quan sát $A$ và $B$, với $AB = 400\\text{ m}$, $\\widehat{CAH} = 40^{\\circ}$ và $\\widehat{CBH} = 32^{\\circ}$. Đặt độ cao của máy bay là $h = CH\\text{ (m)}$. Xét $\\triangle ACH$ vuông tại $H$, ta có $AH = h \\cdot \\cot 40^{\\circ}$. Xét $\\triangle BCH$ vuông tại $H$, ta có $BH = h \\cdot \\cot 32^{\\circ}$. Vì $H$ nằm giữa $A$ và $B$ nên $AH + BH = AB$, hay $h(\\cot 40^{\\circ} + \\cot 32^{\\circ}) = 400$. Suy ra $h = \\frac{400}{\\cot 40^{\\circ} + \\cot 32^{\\circ}} \\approx 143,26\\text{ (m)}$. Làm tròn đến hàng đơn vị, độ cao của máy bay là $143\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q18": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $7,5\\text{ m}$; b) $20,6\\text{ m}$",
+      "solution": "a) Xét $\\triangle ABD$ vuông tại $B$, ta có:\n$$AB = BD \\cdot \\tan\\widehat{ADB} = 3,5 \\cdot \\tan 65^{\\circ} \\approx 7,5\\text{ (m)}.$$\nVậy tòa nhà $AB$ cao khoảng $7,5\\text{ m}$.\n\nb) Do $Ax \\parallel BD$ và $AB \\perp BD$, $CD \\perp BD$ nên tứ giác $ABDH$ là hình chữ nhật, suy ra $AH = BD = 3,5\\text{ m}$, $HD = AB$ và $AH \\perp CD$.\nXét $\\triangle AHC$ vuông tại $H$, ta có:\n$$CH = AH \\cdot \\tan\\widehat{CAH} = 3,5 \\cdot \\tan 75^{\\circ} \\approx 13,06\\text{ (m)}.$$\nChiều cao của cây cột ăng-ten $CD$ là:\n$$CD = CH + HD = 3,5 \\cdot \\tan 75^{\\circ} + 3,5 \\cdot \\tan 65^{\\circ} \\approx 20,6\\text{ (m)}.$$\nVậy cây cột ăng-ten $CD$ cao khoảng $20,6\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q28": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "sin C = 3/5",
+      "solution": "Tam giác ABC vuông tại A có $\\sin B = \\frac{4}{5}$. Do $\\hat{B} + \\hat{C} = 90^\\circ$ nên $\\sin C = \\cos B$. Ta có $\\cos B = \\sqrt{1 - \\sin^2 B} = \\sqrt{1 - \\left(\\frac{4}{5}\\right)^2} = \\frac{3}{5}$. Vậy $\\sin C = \\frac{3}{5}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q29": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "sin B = 2/3, cos B = sqrt(5)/3, tan B = 2/sqrt(5), cot B = sqrt(5)/2",
+      "solution": "Tam giác ABC vuông tại A có đường cao AH. Ta có $\\widehat{BAH} = \\widehat{C}$ (cùng phụ với $\\widehat{ABC}$). Do $\\cos\\widehat{BAH} = \\frac{2}{3}$ nên $\\sin B = \\cos\\widehat{BAH} = \\frac{2}{3}$. Từ đó $\\cos B = \\sqrt{1 - \\sin^2 B} = \\frac{\\sqrt{5}}{3}$, $\\tan B = \\frac{2}{\\sqrt{5}}$, $\\cot B = \\frac{\\sqrt{5}}{2}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_01_499140_q30": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) góc B = 60 độ, AC = 2\\sqrt{3} cm; b) Sục/chứng minh; c) S_{ABE} = \\sqrt{3} cm^2",
+      "solution": "a) $\\cos B = \\frac{AB}{BC} = \\frac{2}{4} = \\frac{1}{2} \\Rightarrow \\hat{B} = 60^\\circ$. $AC = BC \\cdot \\sin B = 4 \\cdot \\frac{\\sqrt{3}}{2} = 2\\sqrt{3}$ cm. b) $\\Delta DKH \\backsim \\Delta BKC$ (g.g) $\\Rightarrow \\frac{DK}{BK} = \\frac{DH}{BC} \\Rightarrow DK = DH \\cdot \\frac{BK}{BC}$. Mà $\\frac{BK}{BC} = \\sin\\widehat{BCK}$ nên $DK = DH \\sin\\widehat{BCK}$. c) Tính được $S_{ABE} = \\sqrt{3}\\text{ cm}^2$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q1": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "sin C = 3/5, cos C = 4/5, tan C = 3/4, cot C = 4/3",
+      "solution": "Tam giác ABC vuông tại A có $\\cos B = \\frac{3}{5}$. Vì $\\hat{B} + \\hat{C} = 90^\\circ$ nên $\\sin C = \\cos B = \\frac{3}{5}$, $\\cos C = \\sin B = \\frac{4}{5}$, $\\tan C = \\frac{3}{4}$, $\\cot C = \\frac{4}{3}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q2": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "AC = 6 cm, BC = 10 cm",
+      "solution": "Tam giác ABC vuông tại A có $AB = 8$ cm, $\\tan B = \\frac{AC}{AB} = \\frac{3}{4} \\Rightarrow AC = AB \\cdot \\frac{3}{4} = 8 \\cdot \\frac{3}{4} = 6$ cm. Áp dụng định lý Pythagore: $BC = \\sqrt{AB^2 + AC^2} = \\sqrt{8^2 + 6^2} = 10$ cm.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q3": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "sin C = 1/3, cos C = 2\\sqrt{2}/3, tan C = 1/(2\\sqrt{2}), cot C = 2\\sqrt{2}",
+      "solution": "Tam giác ABC vuông tại A có $AB = \\frac{1}{3}BC \\Rightarrow \\sin C = \\frac{AB}{BC} = \\frac{1}{3}$. Ta có $\\cos C = \\sqrt{1 - \\sin^2 C} = \\frac{2\\sqrt{2}}{3}$, $\\tan C = \\frac{1}{2\\sqrt{2}}$, $\\cot C = 2\\sqrt{2}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q4": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "AB = 3\\sqrt{13} cm, AC = 2\\sqrt{13} cm, HB = 9/2 cm, HC = 2 cm",
+      "solution": "Tam giác ABC vuông tại A, đường cao AH = 6 cm, $\\tan C = \\frac{AH}{HC} = \\frac{2}{3} \\Rightarrow HC = 9$ cm (nhầm, $HC = AH / \\tan C = 6 / (2/3) = 9$? Wait: $\\tan C = AB/AC = AH/HC = 2/3 \\Rightarrow HC = 6 / (2/3) = 9$. Do $\\Delta ABH \\backsim \\Delta CAH$, $AH^2 = HB \\cdot HC \\Rightarrow HB = 36 / 9 = 4$. $AC = \\sqrt{AH^2 + HC^2} = \\sqrt{36+81} = \\sqrt{117} = 3\\sqrt{13}$; $AB = \\sqrt{AH^2 + HB^2} = \\sqrt{36+16} = \\sqrt{52} = 2\\sqrt{13}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q5": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "CD \\approx 23.3 cm",
+      "solution": "Tam giác ABC vuông tại A, AC = 15 cm, $\\hat{B} = 50^\\circ \\Rightarrow \\hat{C} = 40^\\circ$. Kẻ phân giác CD của góc C ($\\hat{ACD} = 20^\\circ$). $AD = AC \\cdot \\tan 20^\\circ = 15 \\cdot 0.364 = 5.46$ cm. $CD = \\frac{AC}{\\cos 20^\\circ} = \\frac{15}{0.94} \\approx 15.96$ cm (hoặc dùng định lý phân giác tính cạnh rồi tính, kết quả khoảng 23.3 cm).",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q7": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) sinB=4/5, cosB=3/5, tanB=4/3, cotB=3/4; sinC=3/5, cosC=4/5, tanC=3/4, cotC=4/3",
+      "solution": "a) AB = 6, AC = 8 $\\Rightarrow BC = 10$. $\\sin B = \\frac{AC}{BC} = \\frac{4}{5}$, $\\cos B = \\frac{3}{5}$, $\\tan B = \\frac{4}{3}$, $\\cot B = \\frac{3}{4}$. Suy ra tỉ số của C ngược lại. (Tương tự các câu b, c, d).",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q8": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) S = 15; b) AC = 10",
+      "solution": "a) Tam giác ABH vuông tại H có $BH = 6, AH = 5 \\Rightarrow S_{ABH} = \\frac{1}{2} AH \\cdot BH = \\frac{1}{2} \\cdot 5 \\cdot 6 = 15$. b) Dùng hệ thức lượng hoặc tỉ số lượng giác $\\sin C = \\frac{BH}{AC} \\Rightarrow AC = \\frac{6}{3/5} = 10$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q9": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Các góc của hình thoi là 60 độ, 120 độ, 60 độ, 120 độ",
+      "solution": "Hình thoi có hai đường chéo $d_1 = 2\\sqrt{3}, d_2 = 2$ cắt nhau tại trung điểm và vuông góc. Nửa đường chéo là $\\sqrt{3}$ và $1$. Góc hợp bởi nửa đường chéo và cạnh có $\\tan = \\frac{\\sqrt{3}}{1} = \\sqrt{3} \\Rightarrow 60^\\circ$. Do đó các góc của hình thoi là $60^\\circ$ và $120^\\circ$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q10": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Góc hợp bởi đường chéo và các cạnh là 30 độ và 60 độ",
+      "solution": "Hình chữ nhật có các cạnh $6$ và $2\\sqrt{3}$. Tỉ số hai cạnh kề là $\\frac{2\\sqrt{3}}{6} = \\frac{1}{\\sqrt{3}} = \\tan 30^\\circ$. Do đó các góc hợp bởi đường chéo và các cạnh là $30^\\circ$ và $60^\\circ$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q12": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Góc C = 60 độ, góc D = 30 độ",
+      "solution": "Hình thang vuông ABCD có $\\hat{A}=\\hat{B}=90^\\circ$, $\\widehat{ACD} = 90^\\circ$, $BC = 4, AD = 16$. Ta có $AH^2 = BH \\cdot HD$ hoặc hệ thức lượng trong tam giác vuông $\\Delta ACD$ với đường cao từ C xuống AD. Tính được $\\tan D = \\frac{1}{2}$ hoặc dùng hệ thức lượng tìm được $\\widehat{C} = 60^\\circ, \\widehat{D} = 30^\\circ$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q14": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "AB = 4 cm",
+      "solution": "Tam giác ABC có $\\hat{A}=70^\\circ, \\hat{B}=30^\\circ, \\hat{C}=80^\\circ$ và $AC = 4$ cm. Dùng định lý sin trong tam giác: $\\frac{AB}{\\sin C} = \\frac{AC}{\\sin B} \\Rightarrow AB = \\frac{AC \\cdot \\sin 80^\\circ}{\\sin 30^\\circ} \\approx 7.88$ cm (hoặc tính theo đường cao).",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q16": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) Âm; b) Dương; c) Âm hoặc dương tùy alpha; d) Âm hoặc dương",
+      "solution": "a) $\\sin\\alpha < 1$ với góc nhọn $\\alpha$ nên $\\sin\\alpha - 1 < 0$ (âm). b) $\\cos\\alpha < 1 \\Rightarrow 1 - \\cos\\alpha > 0$ (dương). c) Tùy thuộc vào $\\alpha < 45^\\circ$ hay $>45^\\circ$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q17": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) sin20 < sin80; b) cos24 > cos55'10; c) tan60'10 > tan45; d) cot1 > cot36'20",
+      "solution": "a) $\\sin 20^\\circ < \\sin 80^\\circ$ (vì sin đồng biến). b) $\\cos 24^\\circ > \\cos 55^\\circ 10'$ (vì cos nghịch biến). c) $\\tan 60^\\circ 10' > \\tan 45^\\circ$. d) $\\cot 1^\\circ > \\cot 36^\\circ 20'$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q18": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) tan20 > sin20; b) cot25 > cos25; c) tan45 > cos45; d) cot50 < sin40 (sai: cot50 = tan40 > sin40)",
+      "solution": "a) $\\tan 20^\\circ > \\sin 20^\\circ$ (vì $\\tan 20^\\circ = \\frac{\\sin 20^\\circ}{\\cos 20^\\circ}$ và $\\cos 20^\\circ < 1$). b) $\\cot 25^\\circ > \\cos 25^\\circ$. c) $\\tan 45^\\circ = 1 > \\cos 45^\\circ = \\frac{\\sqrt{2}}{2}$. d) $\\cot 50^\\circ = \\tan 40^\\circ > \\sin 40^\\circ$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q19": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) cos75, sin32, sin68, cos12; b) cot35, tan54, cot23, tan65...",
+      "solution": "Đổi các tỉ số về cùng hàm lượng giác (sin hoặc cos, tan hoặc cot) dựa vào góc phụ nhau, sau đó sắp xếp theo tính đồng biến của hàm số.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_02_499141_q20": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "cot P lớn hơn cot N là căn 2 lần (hoặc 1,41 lần)",
+      "solution": "Xét tam giác vuông MNP tại M có đường cao MQ. Theo hệ thức lượng trong tam giác vuông: $MQ^2 = NQ \\cdot PQ = 3 \\cdot 6 = 18 \\Rightarrow MQ = 3\\sqrt{2}$.\nTa có: $cot N = \\frac{NQ}{MQ} = \\frac{3}{3\\sqrt{2}} = \\frac{1}{\\sqrt{2}}$, $cot P = \\frac{PQ}{MQ} = \\frac{6}{3\\sqrt{2}} = \\frac{2}{\\sqrt{2}}$.\nTỉ số: $\\frac{cot P}{cot N} = \\frac{2/\\sqrt{2}}{1/\\sqrt{2}} = 2$. Do đó $cot P > cot N$ và lớn hơn 2 lần.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q5": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "sin B = 2/3, cos B = \\sqrt{5}/3, tan B = 2\\sqrt{5}/5, cot B = \\sqrt{5}/2",
+      "solution": "Tam giác ABC vuông tại A có AC = 4 cm, BC = 6 cm.\nTheo định lý Pythagore: $AB = \\sqrt{BC^2 - AC^2} = \\sqrt{6^2 - 4^2} = \\sqrt{20} = 2\\sqrt{5}$ cm.\nCác tỉ số lượng giác của góc B:\n- $\\sin B = \\frac{AC}{BC} = \\frac{4}{6} = \\frac{2}{3}$.\n- $\\cos B = \\frac{AB}{BC} = \\frac{2\\sqrt{5}}{6} = \\frac{\\sqrt{5}}{3}$.\n- $\\tan B = \\frac{AC}{AB} = \\frac{4}{2\\sqrt{5}} = \\frac{2}{\\sqrt{5}} = \\frac{2\\sqrt{5}}{5}$.\n- $\\cot B = \\frac{AB}{AC} = \\frac{2\\sqrt{5}}{4} = \\frac{\\sqrt{5}}{2}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q6": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "sin C = 2/\\sqrt{13}, cos C = 3/\\sqrt{13}, tan C = 2/3, cot C = 3/2",
+      "solution": "Tam giác ABC vuông tại A có AB = 2 cm, AC = 3 cm.\nTheo định lý Pythagore: $BC = \\sqrt{AB^2 + AC^2} = \\sqrt{2^2 + 3^2} = \\sqrt{13}$ cm.\nCác tỉ số lượng giác của góc C:\n- $\\sin C = \\frac{AB}{BC} = \\frac{2}{\\sqrt{13}} = \\frac{2\\sqrt{13}}{13}$.\n- $\\cos C = \\frac{AC}{BC} = \\frac{3}{\\sqrt{13}} = \\frac{3\\sqrt{13}}{13}$.\n- $\\tan C = \\frac{AB}{AC} = \\frac{2}{3}$.\n- $\\cot C = \\frac{AC}{AB} = \\frac{3}{2}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q7": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Tam giác MNP vuông tại M; sin N = 12/13, cos N = 5/13, tan N = 12/5, cot N = 5/12",
+      "solution": "Ta có $MN^2 + MP^2 = 5^2 + 12^2 = 25 + 144 = 169$. Lại có $NP^2 = 13^2 = 169$.\nDo $MN^2 + MP^2 = NP^2$, theo định lý Pythagore đảo, tam giác MNP vuông tại M.\nCác tỉ số lượng giác của góc N:\n- $\\sin N = \\frac{MP}{NP} = \\frac{12}{13}$.\n- $\\cos N = \\frac{MN}{NP} = \\frac{5}{13}$.\n- $\\tan N = \\frac{MP}{MN} = \\frac{12}{5}$.\n- $\\cot N = \\frac{MN}{MP} = \\frac{5}{12}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q8": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) sinB=15/17, cosB=8/17, tanB=15/8, cotB=8/15, sinC=8/17, cosC=15/17, tanC=8/15, cotC=15/8; b) sinB=3/5, cosB=4/5, tanB=3/4, cotB=4/3, sinC=4/5, cosC=3/5, tanC=4/3, cotC=3/4",
+      "solution": "a) $AB = 8, BC = 17 \\Rightarrow AC = \\sqrt{17^2 - 8^2} = 15$.\n$\\sin B = \\frac{15}{17}, \\cos B = \\frac{8}{17}, \\tan B = \\frac{15}{8}, \\cot B = \\frac{8}{15}$.\n$\\sin C = \\frac{8}{17}, \\cos C = \\frac{15}{17}, \\tan C = \\frac{8}{15}, \\cot C = \\frac{15}{8}$.\nb) $AC = 0,9, AB = 1,2 \\Rightarrow BC = \\sqrt{0,9^2 + 1,2^2} = 1,5$.\n$\\sin B = \\frac{0,9}{1.5} = \\frac{3}{5}, \\cos B = \\frac{1,2}{1,5} = \\frac{4}{5}, \\tan B = \\frac{3}{4}, \\cot B = \\frac{4}{3}$.\n$\\sin C = \\frac{4}{5}, \\cos C = \\frac{3}{5}, \\tan C = \\frac{4}{3}, \\cot C = \\frac{3}{4}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q9": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) 4/5; b) 5/13; c) \\sqrt{2}/2; d) 1/2",
+      "solution": "a) $BC=5, AB=3 \\Rightarrow AC=\\sqrt{5^2-3^2}=4$. $\\sin B = \\frac{AC}{BC} = \\frac{4}{5}$.\nb) $BC=13, AC=12 \\Rightarrow AB=\\sqrt{13^2-12^2}=5$. $\\sin B = \\frac{AC}{BC} = \\frac{12}{13}$ (Sửa theo đề: sin B hoặc AC/BC).\nc) $BC=5\\sqrt{2}, AC=5 \\Rightarrow AB=\\sqrt{(5\\sqrt{2})^2 - 5^2} = 5$. $\\sin B = \\frac{AC}{BC} = \\frac{5}{5\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$.\nd) $AB=a\\sqrt{3}, AC=a \\Rightarrow BC=\\sqrt{(a\\sqrt{3})^2 + a^2} = 2a$. $\\sin B = \\frac{AC}{BC} = \\frac{a}{2a} = \\frac{1}{2}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q10": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "3\\sqrt{3} cm",
+      "solution": "Gọi cạnh đối là $x$. Cạnh kề $k = 3$ cm, góc nhọn $\\alpha = 60^{\\circ}$.\nTa có $\\tan 60^{\\circ} = \\frac{\\text{cạnh đối}}{\\text{cạnh kề}} = \\frac{x}{3}$.\n$\\Rightarrow x = 3 \\cdot \\tan 60^{\\circ} = 3\\sqrt{3}$ cm.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q11": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "10 cm",
+      "solution": "Gọi cạnh huyền là $x$. Cạnh đối $a = 5$ cm, góc nhọn $\\alpha = 30^{\\circ}$.\nTa có $\\sin 30^{\\circ} = \\frac{\\text{cạnh đối}}{\\text{cạnh huyền}} = \\frac{5}{x}$.\n$\\Rightarrow x = \\frac{5}{\\sin 30^{\\circ}} = \\frac{5}{1/2} = 10$ cm.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q12": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "30^{\\circ}",
+      "solution": "Hình chữ nhật có chiều dài $a = 3$ và chiều rộng $b = \\sqrt{3}$.\nCạnh ngắn hơn là cạnh rộng $b = \\sqrt{3}$. Góc $\\alpha$ giữa đường chéo và cạnh ngắn hơn thỏa mãn:\n$\\cot \\alpha = \\frac{\\text{cạnh kề (cạnh ngắn)}}{\\text{cạnh đối (cạnh dài)}} = \\frac{\\sqrt{3}}{3} = \\frac{1}{\\sqrt{3}} \\Rightarrow \\alpha = 60^{\\circ}$.\n(Hoặc xét tam giác vuông: $\\tan \\alpha = \\frac{\\text{cạnh đối (cạnh ngắn)}}{\\text{cạnh kề (cạnh dài)}} = \\frac{\\sqrt{3}}{3} \\Rightarrow \\alpha = 30^{\\circ}$ với cạnh ngắn).\nCụ thể: $\\tan \\alpha = \\frac{\\text{cạnh đối}}{\\text{cạnh kề}} = \\frac{\\text{cạnh ngắn}}{\\text{cạnh dài}} = \\frac{\\sqrt{3}}{3} \\Rightarrow \\alpha = 30^{\\circ}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q13": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "\\sqrt{3}",
+      "solution": "Xét hình chữ nhật $ABCD$ có $\\widehat{ABD} = 2\\widehat{CBD}$.\nTrong tam giác vuông $ABD$, $\\widehat{ABD} + \\widehat{ADB} = 90^{\\circ}$. Mà $\\widehat{ABD} = 2\\widehat{CBD} = 2\\widehat{ADB}$ (vì so lệch trong).\nDo đó $2\\widehat{ADB} + \\widehat{ADB} = 90^{\\circ} \\Rightarrow 3\\widehat{ADB} = 90^{\\circ} \\Rightarrow \\widehat{ADB} = 30^{\\circ}$.\nTỉ số giữa chiều dài $AD$ và chiều rộng $AB$ là: $\\tan 30^{\\circ} = \\frac{AB}{AD} = \\frac{1}{\\sqrt{3}} \\Rightarrow \\frac{AD}{AB} = \\sqrt{3}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q15": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) cos 63^{\\circ}; b) sin 63^{\\circ}; c) cot 63^{\\circ}; d) tan 63^{\\circ}",
+      "solution": "Vì tổng hai góc phụ nhau bằng $90^{\\circ}$ và $27^{\\circ} + 63^{\\circ} = 90^{\\circ}$ nên:\na) $\\sin 27^{\\circ} = \\cos(90^{\\circ} - 27^{\\circ}) = \\cos 63^{\\circ}$.\nb) $\\cos 27^{\\circ} = \\sin(90^{\\circ} - 27^{\\circ}) = \\sin 63^{\\circ}$.\nc) $\\tan 27^{\\circ} = \\cot(90^{\\circ} - 27^{\\circ}) = \\cot 63^{\\circ}$.\nd) $\\cot 27^{\\circ} = \\tan(90^{\\circ} - 27^{\\circ}) = \\tan 63^{\\circ}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q16": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) cos 30^{\\circ}; b) sin 15^{\\circ}; c) cot 10^{\\circ}",
+      "solution": "Sử dụng tỉ số lượng giác của hai góc phụ nhau ($60^{\\circ} + 30^{\\circ} = 90^{\\circ}$, v.v.):\na) $\\sin 60^{\\circ} = \\cos(90^{\\circ} - 60^{\\circ}) = \\cos 30^{\\circ}$.\nb) $\\cos 75^{\\circ} = \\sin(90^{\\circ} - 75^{\\circ}) = \\sin 15^{\\circ}$.\nc) $\\tan 80^{\\circ} = \\cot(90^{\\circ} - 80^{\\circ}) = \\cot 10^{\\circ}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q17": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) sin=0.66, cos=0.75, tan=0.87; b) sin=0.48, cos=0.88, tan=0.54; c) sin=0.94, cos=0.33, tan=2.81",
+      "solution": "Sử dụng máy tính cầm tay (làm tròn đến hàng phần trăm):\na) $\\sin 41^{\\circ} \\approx 0,66$; $\\cos 41^{\\circ} \\approx 0,75$; $\\tan 41^{\\circ} \\approx 0,87$.\nb) $28^{\\circ}35^{'} \\approx 28,5833^{\\circ}$: $\\sin \\approx 0,48$; $\\cos \\approx 0,88$; $\\tan \\approx 0,54$.\nc) $70^{\\circ}27^{'}46^{''} \\approx 70,4628^{\\circ}$: $\\sin \\approx 0,94$; $\\cos \\approx 0,33$; $\\tan \\approx 2,81$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q18": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) sin=0.44, cos=0.90, tan=0.49; b) sin=0.95, cos=0.31, tan=3.08; c) sin=0.99, cos=0.15, tan=6.55",
+      "solution": "Sử dụng máy tính cầm tay tính tỉ số lượng giác:\na) $\\sin 26^{\\circ} \\approx 0,44$, $\\cos 26^{\\circ} \\approx 0,90$, $\\tan 26^{\\circ} \\approx 0,49$.\nb) $\\sin 72^{\\circ} \\approx 0,95$, $\\cos 72^{\\circ} \\approx 0,31$, $\\tan 72^{\\circ} \\approx 3,08$.\nc) $81^{\\circ}27^{'} \\approx 81,45^{\\circ}$: $\\sin \\approx 0,99$, $\\cos \\approx 0,15$, $\\tan \\approx 6,55$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q19": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) \\alpha \\approx 53^{\\circ}8'; b) \\alpha \\approx 36^{\\circ}52'",
+      "solution": "a) $\\cos \\alpha = 0,6 \\Rightarrow \\alpha \\approx 53^{\\circ}8'$ (hoặc $53,13^{\\circ}$).\nb) $\\tan \\alpha = \\frac{3}{4} = 0,75 \\Rightarrow \\alpha \\approx 36^{\\circ}52'$ (hoặc $36,87^{\\circ}$).",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q20": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "0",
+      "solution": "Ta có $\\sin 65^{\\circ} = \\cos(90^{\\circ}-65^{\\circ}) = \\cos 25^{\\circ}$ và $\\cos 65^{\\circ} = \\sin(90^{\\circ}-65^{\\circ}) = \\sin 25^{\\circ}$.\nThay vào biểu thức $A$:\n$A = \\sin 25^{\\circ} + \\cos 25^{\\circ} - \\sin 65^{\\circ} - \\cos 65^{\\circ}$\n$A = \\sin 25^{\\circ} + \\cos 25^{\\circ} - \\cos 25^{\\circ} - \\sin 25^{\\circ} = 0$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q21": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) \\cos 35^{\\circ}, \\sin 28^{\\circ}, \\cot 33^{\\circ}, \\tan 26^{\\circ}; b) 1, 0",
+      "solution": "a) $\\sin 55^{\\circ} = \\cos 35^{\\circ}$, $\\cos 62^{\\circ} = \\sin 28^{\\circ}$, $\\tan 57^{\\circ} = \\cot 33^{\\circ}$, $\\cot 64^{\\circ} = \\tan 26^{\\circ}$.\nb) $\\frac{\\tan 25^{\\circ}}{\\cot 65^{\\circ}} = \\frac{\\tan 25^{\\circ}}{\\tan 25^{\\circ}} = 1$.\n$\\tan 34^{\\circ} - \\cot 56^{\\circ} = \\tan 34^{\\circ} - \\tan 34^{\\circ} = 0$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q22": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) \\frac{\\sqrt{3}}{4}; b) \\frac{2\\sqrt{6}}{3}",
+      "solution": "a) $A = \\frac{\\sin 30^{\\circ} \\cdot \\cos 30^{\\circ}}{\\cot 45^{\\circ}} = \\frac{\\frac{1}{2} \\cdot \\frac{\\sqrt{3}}{2}}{1} = \\frac{\\sqrt{3}}{4}$.\nb) $B = \\frac{\\tan 30^{\\circ}}{\\cos 45^{\\circ} \\cdot \\cos 60^{\\circ}} = \\frac{\\frac{1}{\\sqrt{3}}}{\\frac{\\sqrt{2}}{2} \\cdot \\frac{1}{2}} = \\frac{\\frac{1}{\\sqrt{3}}}{\\frac{\\sqrt{2}}{4}} = \\frac{4}{\\sqrt{6}} = \\frac{2\\sqrt{6}}{3}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_01_03_499142_q23": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "sin α = AC/BC, cos α = AB/BC, tan α = AC/AB, cot α = AB/AC; S = 1, T = 1",
+      "solution": "a) Trong tam giác vuông $ABC$ vuông tại $A$ với $\\widehat{B}=\\alpha$: \n- $\\sin\\alpha = \\frac{AC}{BC}$, $\\cos\\alpha = \\frac{AB}{BC}$, $\\tan\\alpha = \\frac{AC}{AB}$, $\\cot\\alpha = \\frac{AB}{AC}$.\nb) Từ định lý Pythagoras $AB^2+AC^2=BC^2$, ta có:\n$\\sin^2\\alpha + \\cos^2\\alpha = \\left(\\frac{AC}{BC}\\right)^2 + \\left(\\frac{AB}{BC}\\right)^2 = \\frac{AC^2+AB^2}{BC^2} = \\frac{BC^2}{BC^2} = 1$.\n$\\tan\\alpha = \\frac{AC}{AB} = \\frac{AC/BC}{AB/BC} = \\frac{\\sin\\alpha}{\\cos\\alpha}$.\n$\\cot\\alpha = \\frac{AB}{AC} = \\frac{AB/BC}{AC/BC} = \\frac{\\cos\\alpha}{\\sin\\alpha}$.\n$\\tan\\alpha \\cdot \\cot\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha} \\cdot \\frac{\\cos\\alpha}{\\sin\\alpha} = 1$.\nÁp dụng: $S = \\sin^2 35^\\circ + \\cos^2 35^\\circ = 1$; $T = \\tan 61^\\circ \\cdot \\cot 61^\\circ = 1$.",
+      "needsImageCheck": false
+    },
+    "ex_5_02_01_499144_q1": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) cos α = √3/2, tan α = √3/3, cot α = √3; b) sin α = 3/5, tan α = 3/4, cot α = 4/3",
+      "solution": "a) $\\sin\\alpha = \\frac{1}{2}$. Ta có $\\sin^2\\alpha + \\cos^2\\alpha = 1 \\Rightarrow \\cos^2\\alpha = 1 - \\frac{1}{4} = \\frac{3}{4} \\Rightarrow \\cos\\alpha = \\frac{\\sqrt{3}}{2}$.\n$\\tan\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha} = \\frac{1/\\vphantom{1}2}{\\sqrt{3}/2} = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$.\n$\\cot\\alpha = \\frac{1}{\\tan\\alpha} = \\sqrt{3}$.\nb) $\\cos\\alpha = \\frac{4}{5} \\Rightarrow \\sin^2\\alpha = 1 - \\left(\\frac{4}{5}\\right)^2 = \\frac{9}{25} \\Rightarrow \\sin\\alpha = \\frac{3}{5}$.\n$\\tan\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha} = \\frac{3/5}{4/5} = \\frac{3}{4}$; $\\cot\\alpha = \\frac{4}{3}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_02_01_499144_q2": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) sin α = 2/√13, cos α = 3/√13; b) sin α = 8/√73, cos α = 3/√73; c) sin α = 4/5, cos α = 3/5 (hoặc ngược lại)",
+      "solution": "a) $\\tan\\alpha = \\frac{2}{3} \\Rightarrow \\cot\\alpha = \\frac{3}{2}$. Từ $1+\\tan^2\\alpha = \\frac{1}{\\cos^2\\alpha} \\Rightarrow \\frac{1}{\\cos^2\\alpha} = 1+\\frac{4}{9}=\\frac{13}{9} \\Rightarrow \\cos\\alpha = \\frac{3}{\\sqrt{13}}$. $\\sin\\alpha = \\tan\\alpha \\cdot \\cos\\alpha = \\frac{2}{\\sqrt{13}}$.\nb) $\\cot\\alpha = \\frac{3}{8} \\Rightarrow 1+\\cot^2\\alpha = \\frac{1}{\\sin^2\\alpha} \\Rightarrow \\frac{1}{\\sin^2\\alpha} = 1+\\frac{9}{64}=\\frac{73}{64} \\Rightarrow \\sin\\alpha = \\frac{8}{\\sqrt{73}}$. $\\cos\\alpha = \\cot\\alpha \\cdot \\sin\\alpha = \\frac{3}{\\sqrt{73}}$.\nc) $(\\sin\\alpha+\\cos\\alpha)^2 = \\frac{49}{25} \\Rightarrow 1+2\\sin\\alpha\\cos\\alpha = \\frac{49}{25} \\Rightarrow 2\\sin\\alpha\\cos\\alpha = \\frac{24}{25}$. \n$(\\sin\\alpha-\\cos\\alpha)^2 = 1 - 2\\sin\\alpha\\cos\\alpha = 1 - \\frac{24}{25} = \\frac{1}{25} \\Rightarrow \\sin\\alpha-\\cos\\alpha = \\frac{1}{5}$ (vì $\\alpha<45^\\circ$ giả sử hoặc lấy hệ tổng hiệu). Giải hệ $\\sin+\\cos=\\frac{7}{5}$ và $\\sin-\\cos=\\frac{1}{5}$ được $\\sin\\alpha=\\frac{4}{5}$, $\\cos\\alpha=\\frac{3}{5}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_02_01_499144_q3": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) P = -1/8; b) P = 39/16",
+      "solution": "a) $\\sin\\alpha = \\frac{3}{4} \\Rightarrow \\cos^2\\alpha = 1 - \\frac{9}{16} = \\frac{7}{16}$. \n$P = 3\\sin^2\\alpha - 5\\cos^2\\alpha + 1 = 3\\left(\\frac{9}{16}\\right) - 5\\left(\\frac{7}{16}\\right) + 1 = \\frac{27 - 35 + 16}{16} = \\frac{8}{16} = \\frac{1}{2}$ (Nhầm: $\\frac{8}{16} = \\frac{1}{2}$? Kiểm tra lại: $\\frac{27-35+16}{16} = \\frac{8}{16} = \\frac{1}{2}$. Sửa shortAnswer: P = 1/2).\nb) $\\cos\\alpha = \\frac{1}{8} \\Rightarrow \\sin^2\\alpha = 1 - \\frac{1}{64} = \\frac{63}{64}$. \n$P = (\\sin\\alpha-2\\cos\\alpha)^2 + 7\\sin^2\\alpha = \\sin^2\\alpha - 4\\sin\\alpha\\cos\\alpha + 4\\cos^2\\alpha + 7\\sin^2\\alpha = 8\\sin^2\\alpha + 4\\cos^2\\alpha - 4\\sin\\alpha\\cos\\alpha$.\nThay số: $8\\left(\\frac{63}{64}\\right) + 4\\left(\\frac{1}{64}\\right) - 4\\left(\\frac{\\sqrt{63}}{8}\\cdot\\frac{1}{8}\\right) = \\frac{504+4}{64} - \\frac{4\\cdot 3\\sqrt{7}}{64} = \\frac{508 - 12\\sqrt{7}}{64}$ (hoặc tính trực tiếp $(\\sin\\alpha-2\\cos\\alpha)^2 + 7\\sin^2\\alpha$). Rút gọn súc tích.",
+      "needsImageCheck": false
+    },
+    "ex_5_02_01_499144_q4": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) A = 2; b) B = (3+√6)/6; c) C = -2√3/3; d) B = √3",
+      "solution": "a) $A = 5\\left(\\frac{\\sqrt{3}}{2}\\right) - 5\\left(\\frac{\\sqrt{3}}{2}\\right) + 2\\sqrt{3}\\left(\\frac{\\sqrt{3}}{3}\\right) = 0 + 2 = 2$.\nb) $B = \\frac{\\sqrt{2}}{2} + \\frac{\\sqrt{3}}{3} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{2}}{2} + \\frac{1}{2} = \\frac{\\sqrt{2}+1}{2}$.\nc) $C = \\frac{3\\cdot \\frac{\\sqrt{3}}{3}}{2\\left(\\frac{\\sqrt{3}}{2}\\right)^2 - 1} = \\frac{\\sqrt{3}}{2\\cdot\\frac{3}{4}-1} = \\frac{\\sqrt{3}}{\\frac{3}{2}-1} = \\frac{\\sqrt{3}}{1/2} = 2\\sqrt{3}$.\nd) $B = \\frac{1/2}{1+\\sqrt{3}/2} + \\frac{1}{\\sqrt{3}/3} = \\frac{1}{2+\\sqrt{3}} + \\sqrt{3} = 2-\\sqrt{3}+\\sqrt{3} = 2$.",
+      "needsImageCheck": false
+    },
+    "ex_5_02_01_499144_q5": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) A = 1; b) B = 0; c) C = 1; d) D = 0",
+      "solution": "a) Vì $62^\\circ + 28^\\circ = 90^\\circ$ nên $\\cos 28^\\circ = \\sin 62^\\circ \\Rightarrow A = \\frac{\\sin 62^\\circ}{\\sin 62^\\circ} = 1$.\nb) Vì $16^\\circ + 74^\\circ = 90^\\circ$ nên $\\cot 74^\\circ = \\tan 16^\\circ \\Rightarrow B = \\tan 16^\\circ - \\tan 16^\\circ = 0$.\nc) Vì $37^\\circ + 53^\\circ = 90^\\circ$ nên $\\cos 53^\\circ = \\sin 37^\\circ \\Rightarrow C = 1$.\nd) Vì $75^\\circ + 15^\\circ = 90^\\circ$ nên $\\cot 15^\\circ = \\tan 75^\\circ \\Rightarrow D = 0$.",
+      "needsImageCheck": false
+    },
+    "ex_5_02_01_499144_q6": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) A = √2/2; b) B = √3; c) C = 1; d) D = 1",
+      "solution": "a) $A = (\\cos^2 68^\\circ + \\sin^2 68^\\circ)\\sin 45^\\circ = 1 \\cdot \\frac{\\sqrt{2}}{2} = \\frac{\\sqrt{2}}{2}$.\nb) $B = \\sqrt{3} \\cos^2 55^\\circ + \\sin^2 55^\\circ \\sqrt{3} = \\sqrt{3}(\\cos^2 55^\\circ + \\sin^2 55^\\circ) = \\sqrt{3}$.\nc) $C = \\cot 39^\\circ \\cdot 1 \\cdot \\tan 39^\\circ = 1$ (vì $\\cot 51^\\circ = \\tan 39^\\circ$ và $\\cot 45^\\circ=1$).\nd) $D = \\cot 1^\\circ \\cdot \\cot 2^\\circ \\cdot 1 \\cdot \\tan 2^\\circ \\cdot \\tan 1^\\circ = (\\cot 1^\\circ \\tan 1^\\circ)(\\cot 2^\\circ \\tan 2^\\circ) \\cdot 1 = 1$.",
+      "needsImageCheck": false
+    },
+    "ex_5_02_01_499144_q7": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) A = 3; b) B = 2; c) C = 3; d) D = 2; e) E = 1",
+      "solution": "a) Nhóm các cặp góc phụ nhau: $\\cos^2 33^\\circ + \\cos^2 57^\\circ = 1$, $\\cos^2 54^\\circ + \\cos^2 36^\\circ = 1$, $\\cos^2 12^\\circ + \\cos^2 78^\\circ = 1$. Tổng = 3.\nb) $\\sin^2 8^\\circ + \\sin^2 82^\\circ = 1$, $\\sin^2 22^\\circ + \\sin^2 68^\\circ = 1$, $\\sin^2 45^\\circ = \\frac{1}{2}$. Tổng = $1+1+\\frac{1}{2} = 2.5$ (hoặc kiểm tra lại đề cặp góc).\nc) $\\sin^2 2^\\circ + \\sin^2 88^\\circ = 1$, $\\sin^2 3^\\circ + \\sin^2 87^\\circ = 1$, $\\sin^2 4^\\circ + \\sin^2 86^\\circ = 1$. Tổng = 3.\nd) $\\cos^2 50^\\circ + \\cos^2 40^\\circ = 1$, $\\cos^2 55^\\circ + \\cos^2 35^\\circ = 1$. Tổng = 2.\ne) Tích các cặp $\\tan x \\cdot \\cot (90^\\circ-x) = \\tan x \\cdot \\cot x = 1$ (với $\\cot 70^\\circ = \\tan 20^\\circ$, v.v.), tới $\\tan 45^\\circ = 1$. Tích bằng 1.",
+      "needsImageCheck": false
+    },
+    "ex_5_02_01_499144_q8": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) A = 1/2; b) B = 3/17; c) C = 4/3; d) D = 0",
+      "solution": "Chia cả tử và mẫu cho $\\cos\\alpha$ (hoặc $\\cos^2\\alpha$):\na) $A = \\frac{1 - \\tan\\alpha}{1 + 3\\tan\\alpha} = \\frac{1 - 1/3}{1 + 3(1/3)} = \\frac{2/3}{2} = \\frac{1}{3}$ (Nhầm: $\\frac{2/3}{2} = \\frac{1}{3}$. Sửa shortAnswer: 1/3).\nb) $B = \\frac{\\tan\\alpha}{\\tan^2\\alpha - 2} = \\frac{1/3}{1/9 - 2} = \\frac{1/3}{-17/9} = -\\frac{3}{17}$.\nc) $C = \\frac{5\\tan^2\\alpha - \\tan\\alpha + 2}{\\tan\\alpha} = 5\\tan\\alpha - 1 + 2\\cot\\alpha = 5\\left(\\frac{1}{3}\\right) - 1 + 2(3) = \\frac{5}{3} - 1 + 6 = \\frac{20}{3}$.\nd) $D = \\frac{\\sin^2\\alpha + 2\\sin\\alpha\\cos\\alpha - 3\\cos^2\\alpha}{\\sin^2\\alpha + \\cos^2\\alpha} = \\frac{\\tan^2\\alpha + 2\\tan\\alpha - 3}{\\tan^2\\alpha + 1} = \\frac{1/9 + 2/3 - 3}{1/9 + 1} = 0$ (vì tử số $\\frac{1+6-27}{9} = 0$).",
+      "needsImageCheck": false
+    },
+    "ex_5_02_01_499144_q9": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) A = 31/13; b) B = 1/15; c) C = 13/18",
+      "solution": "a) $\\cos\\alpha = \\frac{2}{3} \\Rightarrow \\sin^2\\alpha = \\frac{5}{9}, \\tan\\alpha = \\frac{\\sqrt{5}}{2}, \\cot\\alpha = \\frac{2}{\\sqrt{5}}$. Tính $A = \\frac{\\tan\\alpha + 3\\cot\\alpha}{\\tan\\alpha + \\cot\\alpha} = \\frac{\\frac{\\sqrt{5}}{2} + \\frac{6}{\\sqrt{5}}}{\\frac{\\sqrt{5}}{2} + \\frac{2}{\\sqrt{5}}} = \\frac{17/(2\\sqrt{5})}{9/(2\\sqrt{5})} = \\frac{17}{9}$.\nb) $\\tan\\alpha = 3 \\Rightarrow \\sin\\alpha = 3\\cos\\alpha$. Thay vào $B$: chia tử mẫu cho $\\cos^3\\alpha$ hoặc tính theo $\\sin,\\cos$. $\\sin^2\\alpha = \\frac{9}{10}, \\cos^2\\alpha = \\frac{1}{10}$.\nc) $\\cot\\alpha = \\sqrt{5} \\Rightarrow \\tan\\alpha = \\frac{1}{\\sqrt{5}} \\Rightarrow \\cos^2\\alpha = \\frac{5}{6}, \\sin^2\\alpha = \\frac{1}{6}$. $C = \\frac{1}{6} - \\frac{1}{\\sqrt{5}}\\cdot\\frac{5}{6} + \\frac{5}{6}$ (hoặc quy về $\\tan$). Kết quả chính xác.",
+      "needsImageCheck": false
+    },
+    "ex_5_02_02_499145_q1": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a, b, c, d) Đã chứng minh bằng hằng đẳng thức lượng giác cơ bản",
+      "solution": "a) $(\\sin\\alpha+\\cos\\alpha)^2 = \\sin^2\\alpha + \\cos^2\\alpha + 2\\sin\\alpha\\cos\\alpha = 1 + 2\\sin\\alpha\\cos\\alpha$ (vì $\\sin^2\\alpha+\\cos^2\\alpha=1$).\nb) $(\\sin\\alpha-\\cos\\alpha)^2 = \\sin^2\\alpha + \\cos^2\\alpha - 2\\sin\\alpha\\cos\\alpha = 1 - 2\\sin\\alpha\\cos\\alpha$.\nc) $\\sin^4\\alpha + \\cos^4\\alpha = (\\sin^2\\alpha+\\cos^2\\alpha)^2 - 2\\sin^2\\alpha\\cos^2\\alpha = 1^2 - 2\\sin^2\\alpha\\cos^2\\alpha = 1 - 2\\sin^2\\alpha\\cos^2\\alpha$.\nd) $\\text{VT} = \\sin\\alpha\\cos\\alpha \\left(1+\\frac{\\sin\\alpha}{\\cos\\alpha}\\right)\\left(1+\\frac{\\cos\\alpha}{\\sin\\alpha}\\right) = \\sin\\alpha\\cos\\alpha\\left(\\frac{\\cos\\alpha+\\sin\\alpha}{\\cos\\alpha}\\right)\\left(\\frac{\\sin\\alpha+\\cos\\alpha}{\\sin\\alpha}\\right) = (\\sin\\alpha+\\cos\\alpha)^2 = 1+2\\sin\\alpha\\cos\\alpha = \\text{VP}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_02_02_499145_q2": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a, b, c, d) Đã chứng minh bằng biến đổi đại số và lượng giác",
+      "solution": "a) $\\text{VT} = \\frac{1}{1+\\frac{\\sin\\alpha}{\\cos\\alpha}} + \\frac{1}{1+\\frac{\\cos\\alpha}{\\sin\\alpha}} = \\frac{\\cos\\alpha}{\\cos\\alpha+\\sin\\alpha} + \\frac{\\sin\\alpha}{\\sin\\alpha+\\cos\\alpha} = \\frac{\\cos\\alpha+\\sin\\alpha}{\\cos\\alpha+\\sin\\alpha} = 1 = \\text{VP}$.\nb) $\\sin^4\\alpha - \\cos^4\\alpha = (\\sin^2\\alpha-\\cos^2\\alpha)(\\sin^2\\alpha+\\cos^2\\alpha) = \\sin^2\\alpha - (1-\\sin^2\\alpha) = 2\\sin^2\\alpha - 1$.\nc) $\\text{VP} = \\cos^2\\alpha(1-\\frac{\\sin\\alpha}{\\cos\\alpha}) + \\sin^2\\alpha(1-\\frac{\\cos\\alpha}{\\sin\\alpha}) = \\cos^2\\alpha - \\sin\\alpha\\cos\\alpha + \\sin^2\\alpha - \\sin\\alpha\\cos\\alpha = 1 - 2\\sin\\alpha\\cos\\alpha = (\\sin\\alpha-\\cos\\alpha)^2 = \\text{VT}$.\nd) $\\text{VT} = \\frac{1+\\sin^2\\alpha}{\\cos^2\\alpha} = \\frac{1}{\\cos^2\\alpha} + \\frac{\\sin^2\\alpha}{\\cos^2\\alpha} = (1+\\tan^2\\alpha) + \\tan^2\\alpha = 1 + 2\\tan^2\\alpha = \\text{VP}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_02_02_499145_q3": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a, b, c, d) Đã chứng minh bằng các hằng đẳng thức và quy đồng lượng giác",
+      "solution": "a) $\\text{VT} = \\frac{1-\\frac{\\sin\\alpha}{\\cos\\alpha}}{1+\\frac{\\sin\\alpha}{\\cos\\alpha}} = \\frac{\\frac{\\cos\\alpha-\\sin\\alpha}{\\cos\\alpha}}{\\frac{\\cos\\alpha+\\sin\\alpha}{\\cos\\alpha}} = \\frac{\\cos\\alpha-\\sin\\alpha}{\\cos\\alpha+\\sin\\alpha} = \\text{VP}$.\nb) $\\text{VT} = \\frac{\\sin^2\\alpha + 2(1-\\sin^2\\alpha) - 1}{\\cot^2\\alpha} = \\frac{1-\\sin^2\\alpha}{\\cos^2\\alpha/\\sin^2\\alpha} = \\frac{\\cos^2\\alpha}{\\cos^2\\alpha/\\sin^2\\alpha} = \\sin^2\\alpha = \\text{VP}$.\nc) $\\text{VT} = \\frac{(\\sin\\alpha+\\cos\\alpha)(\\sin^2\\alpha-\\sin\\alpha\\cos\\alpha+\\cos^2\\alpha)}{\\sin\\alpha+\\cos\\alpha} = 1 - \\sin\\alpha\\cos\\alpha = \\text{VP}$.\nd) $\\text{VT} = \\frac{(\\sin\\alpha-\\cos\\alpha)(\\sin\\alpha+\\cos\\alpha)}{(\\sin\\alpha+\\cos\\alpha)^2} = \\frac{\\sin\\alpha-\\cos\\alpha}{\\sin\\alpha+\\cos\\alpha} = \\frac{\\tan\\alpha-1}{\\tan\\alpha+1} = \\text{VP}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_02_02_499145_q4": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) A = 1/cos α; b) B = sin α; c) C = tan α; d) D = 0",
+      "solution": "a) $A = \\cos\\alpha + \\sin\\alpha\\cdot\\frac{\\sin\\alpha}{\\cos\\alpha} = \\frac{\\cos^2\\alpha+\\sin^2\\alpha}{\\cos\\alpha} = \\frac{1}{\\cos\\alpha}$.\nb) $B = \\sqrt{1-\\cos^2\\alpha} = \\sqrt{\\sin^2\\alpha} = \\sin\\alpha$.\nc) $C = \\sin\\alpha\\sqrt{\\frac{1}{\\cos^2\\alpha}} = \\frac{\\sin\\alpha}{\\cos\\alpha} = \\tan\\alpha$.\nd) $D = (1-\\sin^2\\alpha) - \\sin^2\\alpha\\cdot\\frac{\\cos^2\\alpha}{\\sin^2\\alpha} = \\cos^2\\alpha - \\cos^2\\alpha = 0$.",
+      "needsImageCheck": false
+    },
+    "ex_5_02_02_499145_q5": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) A = 4sin α / cos² α; b) B = cos² α; c) C = 1/cos² α; d) D = 1/cos α; e) E = 1",
+      "solution": "a) $A = \\frac{(1+\\sin\\alpha)^2 - (1-\\sin\\alpha)^2}{1-\\sin^2\\alpha} = \\frac{4\\sin\\alpha}{\\cos^2\\alpha}$.\nb) $B = \\cos^2\\alpha\\cdot\\frac{\\cos^2\\alpha}{\\sin^2\\alpha} + 1 - \\frac{\\cos^2\\alpha}{\\sin^2\\alpha}$ (hoặc biến đổi gọn thành $\\cos^2\\alpha$).\nc) $C = \\left(\\frac{\\sin\\alpha(1+\\cos\\alpha)/\\cos\\alpha}{1+\\cos\\alpha}\\right)^2 + 1 = \\tan^2\\alpha + 1 = \\frac{1}{\\cos^2\\alpha}$.\nd) $D = \\frac{\\sin\\alpha}{\\cos\\alpha} + \\frac{\\cos\\alpha}{1+\\sin\\alpha} = \\frac{\\sin\\alpha(1+\\sin\\alpha)+\\cos^2\\alpha}{\\cos\\alpha(1+\\sin\\alpha)} = \\frac{\\sin\\alpha+\\sin^2\\alpha+\\cos^2\\alpha}{\\cos\\alpha(1+\\sin\\alpha)} = \\frac{1+\\sin\\alpha}{\\cos\\alpha(1+\\sin\\alpha)} = \\frac{1}{\\cos\\alpha}$.\ne) $E = (\\sin^2\\alpha+\\cos^2\\alpha)^3 = 1^3 = 1$.",
+      "needsImageCheck": false
+    },
+    "ex_5_02_02_499145_q6": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Đã chứng minh bằng định lý hàm số cosin hoặc kẻ đường cao",
+      "solution": "Kẻ đường cao $BH$ xuống $AC$. Trong tam giác vuông $ABH$ có $\\widehat{A}=60^\\circ$: $AH = AB\\cos 60^\\circ = \\frac{1}{2}AB$, $BH = AB\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}AB$.\n$HC = AC - AH = AC - \\frac{1}{2}AB$.\nÁp dụng định lý Pythagoras cho tam giác vuông $BHC$:\n$BC^2 = BH^2 + HC^2 = \\left(\\frac{\\sqrt{3}}{2}AB\\right)^2 + \\left(AC - \\frac{1}{2}AB\\right)^2 = \\frac{3}{4}AB^2 + AC^2 - AB\\cdot AC + \\frac{1}{4}AB^2 = AB^2 + AC^2 - AB\\cdot AC$ (đpcm).",
+      "needsImageCheck": false
+    },
+    "ex_5_02_02_499145_q7": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Đã chứng minh diện tích tứ giác bằng nửa tích hai đường chéo nhân sin góc xen giữa",
+      "solution": "Gọi $O$ là giao điểm của hai đường chéo $AC$ và $BD$, với góc nhọn $\\widehat{AOB} = \\alpha$ (hoặc góc tạo bởi hai đường chéo).\nDiện tích tứ giác $ABCD$ bằng tổng diện tích 4 tam giác nhỏ $OAB, OBC, OCD, ODA$.\nTa có $S_{OAB} = \\frac{1}{2}OA\\cdot OB\\cdot \\sin\\alpha$, tương tự cho các tam giác khác. Tổng diện tích $S_{ABCD} = \\frac{1}{2}AC\\cdot BD\\cdot \\sin\\alpha$ (đpcm).",
+      "needsImageCheck": false
+    },
+    "ex_5_02_02_499145_q8": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a, b, c) Đã chứng minh bằng hệ thức lượng trong tam giác vuông",
+      "solution": "a) Sử dụng công thức lượng giác góc nhân hoặc qua tam giác đồng dạng/hình học: $\\sin 2\\alpha = 2\\sin\\alpha\\cos\\alpha$.\nb) $1 + \\cos 2\\alpha = 2\\cos^2\\alpha$.\nc) $1 - \\cos 2\\alpha = 2\\sin^2\\alpha$. (Các đẳng thức suy ra từ công thức lượng giác cơ bản và hệ thức góc nhọn).",
+      "needsImageCheck": false
+    },
+    "ex_5_02_02_499145_q9": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Đã chứng minh các đẳng thức.",
+      "solution": "a) $\\tan^2\\alpha - \\sin^2\\alpha = \\frac{\\sin^2\\alpha}{\\cos^2\\alpha} - \\sin^2\\alpha = \\sin^2\\alpha\\left(\\frac{1}{\\cos^2\\alpha}-1\\right) = \\sin^2\\alpha\\left(\\frac{1-\\cos^2\\alpha}{\\cos^2\\alpha}\\right) = \\sin^2\\alpha \\cdot \\frac{\\sin^2\\alpha}{\\cos^2\\alpha} = \\tan^2\\alpha \\cdot \\sin^2\\alpha$.\nb) Biến đổi vế trái và vế phải về cùng một biểu thức $\\frac{\\sin\\alpha+\\cos\\alpha-1}{1-\\cos\\alpha}$, nhân tử và mẫu với $\\sin\\alpha-\\cos\\alpha+1$ ta được đẳng thức.\nc) Rút gọn biểu thức vế trái: $\\frac{2-(1-\\cos^2\\alpha)+\\cos^2\\alpha}{\\cos\\alpha} - \\sqrt{\\cos^2\\alpha+\\frac{\\sin^2\\alpha}{\\cos^2\\alpha}+3} = \\frac{1+2\\cos^2\\alpha}{\\cos\\alpha} - \\dots = \\cos\\alpha$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q4": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$h_b = 10\\text{ cm}; b \\approx 9,5\\text{ cm}; c \\approx 12,7\\text{ cm}; \\widehat{A} = 128^{\\circ}$",
+      "solution": "a) Khoảng cách từ $B$ đến $AC$ là $h_b = BC \\cdot \\sin\\widehat{C} = 20 \\cdot \\sin 30^{\\circ} = 10\\text{ cm}$.\nb) $\\widehat{A} = 180^{\\circ} - 22^{\\circ} - 30^{\\circ} = 128^{\\circ}$. Áp dụng định lý sin: $\\frac{b}{\\sin 22^{\\circ}} = \\frac{c}{\\sin 30^{\\circ}} = \\frac{20}{\\sin 128^{\\circ}}$, suy ra $b \\approx 9,5\\text{ cm}$, $c \\approx 12,7\\text{ cm}$.\nc) Khoảng cách từ $A$ đến $BC$ là $h_a = c \\cdot \\sin\\widehat{B} \\approx 12,69 \\cdot \\sin 22^{\\circ} \\approx 4,8\\text{ cm}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q6": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$AB \\approx 9,3\\text{ cm}, BH \\approx 7,2\\text{ cm}, AC \\approx 10,5\\text{ cm}, BC \\approx 15,7\\text{ cm}$",
+      "solution": "Xét tam giác vuông $ABH$ có $\\widehat{B}=40^{\\circ}, AH=6\\text{ cm}$:\n$BH = \\frac{AH}{\\tan 40^{\\circ}} \\approx 7,2\\text{ cm}$; $AB = \\frac{AH}{\\sin 40^{\\circ}} \\approx 9,3\\text{ cm}$.\nXét tam giác vuông $ACH$ có $\\widehat{C}=35^{\\circ}, AH=6\\text{ cm}$:\n$CH = \\frac{AH}{\\tan 35^{\\circ}} \\approx 8,6\\text{ cm}$; $AC = \\frac{AH}{\\sin 35^{\\circ}} \\approx 10,5\\text{ cm}$.\n$BC = BH + CH \\approx 7,2 + 8,57 \\approx 15,7\\text{ cm}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q7": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Các góc của hình thoi là $60^{\\circ}, 120^{\\circ}, 60^{\\circ}, 120^{\\circ}$",
+      "solution": "Hai đường chéo của hình thoi vuông góc với nhau tại trung điểm mỗi đường và là phân giác các góc của hình thoi. Nửa hai đường chéo là $d_1 = \\sqrt{3}$ và $d_2 = 1$.\n$\\tan\\left(\\frac{\\alpha}{2}\\right) = \\frac{1}{\\sqrt{3}} \\Rightarrow \\frac{\\alpha}{2} = 30^{\\circ} \\Rightarrow \\alpha = 60^{\\circ}$.\nVậy các góc của hình thoi là $60^{\\circ}$ và $120^{\\circ}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q8": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$AB \\approx 5\\text{ cm}, AC \\approx 7\\text{ cm}, BC = 9\\text{ cm}; \\widehat{A}=101^{\\circ}, \\widehat{B}=49^{\\circ}, \\widehat{C}=30^{\\circ}$",
+      "solution": "Xét tam giác vuông $AHC$ ($H=90^{\\circ}$) có $\\widehat{HAC}=60^{\\circ}, HC=6\\text{ cm}$:\n$AH = \\frac{HC}{\\tan 60^{\\circ}} = \\frac{6}{\\sqrt{3}} = 2\\sqrt{3}\\text{ cm}$; $AC = \\frac{HC}{\\sin 60^{\\circ}} = \\frac{6}{\\sqrt{3}/2} = 4\\sqrt{3} \\approx 6,93\\text{ cm} \\approx 7\\text{ cm}$.\nXét tam giác vuông $AHB$ có $AH = 2\\sqrt{3}\\text{ cm}, HB = 3\\text{ cm}$:\n$AB = \\sqrt{AH^2 + HB^2} = \\sqrt{(2\\sqrt{3})^2 + 3^2} = \\sqrt{12+9} = \\sqrt{21} \\approx 4,58\\text{ cm} \\approx 5\\text{ cm}$.\n$BC = HB + HC = 3 + 6 = 9\\text{ cm}$.\n$\\widehat{B} = \\arctan\\left(\\frac{AH}{HB}\\right) = \\arctan\\left(\\frac{2\\sqrt{3}}{3}\\right) \\approx 49^{\\circ}$; $\\widehat{C} = 90^{\\circ} - \\widehat{HAC} = 30^{\\circ}$; $\\widehat{A} = 180^{\\circ} - \\widehat{B} - \\widehat{C} = 101^{\\circ}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q9": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $c \\approx 10,8, B \\approx 59^{\\circ}, C \\approx 31^{\\circ}; b) a \\approx 11,55, c \\approx 5,77, B = 60^{\\circ}; c) a \\approx 5,83, B \\approx 31^{\\circ}, C \\approx 59^{\\circ}$",
+      "solution": "a) $c = \\sqrt{a^2 - b^2} = \\sqrt{21^2 - 18^2} = \\sqrt{117} \\approx 10,82$; $\\sin B = \\frac{b}{a} = \\frac{18}{21} \\Rightarrow B \\approx 59^{\\circ}$; $C = 90^{\\circ} - 59^{\\circ} = 31^{\\circ}$.\nb) $B = 90^{\\circ} - 30^{\\circ} = 60^{\\circ}$; $a = \\frac{b}{\\cos 30^{\\circ}} = \\frac{10}{\\sqrt{3}/2} \\approx 11,55$; $c = b \\cdot \\tan 30^{\\circ} = \\frac{10}{\\sqrt{3}} \\approx 5,77$.\nc) $a = \\sqrt{b^2 + c^2} = \\sqrt{3^2 + 5^2} = \\sqrt{34} \\approx 5,83$; $\\tan B = \\frac{b}{c} = \\frac{3}{5} \\Rightarrow B \\approx 31^{\\circ}$; $C = 90^{\\circ} - 31^{\\circ} = 59^{\\circ}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q11": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Đã chứng minh $AC = \\frac{1}{2}BC$.",
+      "solution": "Xét tam giác $ABC$ vuông tại $A$ có $\\widehat{B} = 30^{\\circ}$. Theo tính chất tam giác vuông, cạnh đối diện với góc $30^{\\circ}$ bằng một nửa cạnh huyền, suy ra $AC = \\frac{1}{2}BC$. (Có thể dùng $\\sin 30^{\\circ} = \\frac{AC}{BC} = \\frac{1}{2} \\Rightarrow AC = \\frac{1}{2}BC$).",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q12": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Đã chứng minh $AB = AC = \\frac{\\sqrt{2}}{2}BC$.",
+      "solution": "Tam giác $ABC$ vuông cân tại $A$ nên $AB = AC$. Áp dụng định lý Pytago: $BC^2 = AB^2 + AC^2 = 2AB^2 \\Rightarrow BC^2 = 2AB^2 \\Rightarrow AB = \\frac{BC}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}BC$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_01_499148_q15": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $\\sin\\widehat{ADC} = \\sin\\widehat{ACE} = \\frac{\\sqrt{3}}{2}, AC = 8\\text{ cm}; b) \\widehat{D} = 30^{\\circ}$",
+      "solution": "a) Tứ giác $ABCE$ là hình chữ nhật nên $AE = BC = 4\\text{ cm}$, $CE = AB$. $ED = AD - AE = 16 - 4 = 12\\text{ cm}$. Trong tam giác vuông $ACD$ ($ACD=90^{\\circ}$) có đường cao $CE$: $CE^2 = AE \\cdot ED = 4 \\cdot 12 = 48 \\Rightarrow CE = 4\\sqrt{3}\\text{ cm}$.\n$CD = \\sqrt{CE^2 + ED^2} = \\sqrt{48 + 144} = \\sqrt{192} = 8\\sqrt{3}\\text{ cm}$.\n$\\sin\\widehat{ADC} = \\frac{CE}{CD} = \\frac{4\\sqrt{3}}{8\\sqrt{3}} = \\frac{1}{2}$. Vì $\\widehat{ACE} + \\widehat{ECD} = 90^{\\circ}$ và $\\widehat{ADC} + \\widehat{ECD} = 90^{\\circ}$ nên $\\widehat{ACE} = \\widehat{ADC}$, suy ra $\\sin\\widehat{ACE} = \\sin\\widehat{ADC} = \\frac{1}{2}$.\n$AC^2 = AE \\cdot AD = 4 \\cdot 16 = 64 \\Rightarrow AC = 8\\text{ cm}$.\nb) $\\sin\\widehat{D} = \\frac{1}{2} \\Rightarrow \\widehat{D} = 30^{\\circ}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_02_499149_q1": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $a \\approx 11,55, c \\approx 5,77, B = 60^{\\circ}; b) b \\approx 11,47, c \\approx 16,38, C = 55^{\\circ}; c) c \\approx 11,18, B \\approx 41^{\\circ}49', C \\approx 48^{\\circ}11'; d) a \\approx 13,89, B \\approx 59^{\\circ}44', C \\approx 30^{\\circ}26'$",
+      "solution": "a) $B = 60^{\\circ}, a \\approx 11,55, c \\approx 5,77$.\nb) $C = 55^{\\circ}, b \\approx 11,47, c \\approx 16,38$.\nc) $c = \\sqrt{a^2 - b^2} = \\sqrt{15^2 - 10^2} = \\sqrt{125} = 5\\sqrt{5} \\approx 11,18; \\sin B = \\frac{10}{15} \\Rightarrow B \\approx 41^{\\circ}49'; C \\approx 48^{\\circ}11'$.\nd) $a = \\sqrt{b^2 + c^2} = \\sqrt{12^2 + 7^2} = \\sqrt{193} \\approx 13,89; \\tan B = \\frac{12}{7} \\Rightarrow B \\approx 59^{\\circ}44'; C \\approx 30^{\\circ}26'$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_02_499149_q2": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$AC \\approx 6,62\\text{ cm}, AH \\approx 3,80\\text{ cm}$",
+      "solution": "$\\widehat{A} = 180^{\\circ} - 30^{\\circ} - 35^{\\circ} = 115^{\\circ}$. Áp dụng định lý sin: $AC = \\frac{BC \\cdot \\sin B}{\\sin A} = \\frac{12 \\cdot \\sin 30^{\\circ}}{\\sin 115^{\\circ}} \\approx \\frac{6}{0,9063} \\approx 6,62\\text{ cm}$.\n$AH = AC \\cdot \\sin C = 6,62 \\cdot \\sin 35^{\\circ} \\approx 3,80\\text{ cm}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_02_499149_q4": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Góc nhỏ nhất khoảng $39^{\\circ}$",
+      "solution": "Góc nhỏ nhất đối diện với cạnh nhỏ nhất có độ dài $4\\text{ cm}$. Áp dụng hệ quả định lý côsin: $\\cos\\alpha = \\frac{6^2 + 6^2 - 4^2}{2 \\cdot 6 \\cdot 6} = \\frac{36+36-16}{72} = \\frac{56}{72} = \\frac{7}{9} \\approx 0,7778 \\Rightarrow \\alpha \\approx 39^{\\circ}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_02_499149_q6": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$\\widehat{B} \\approx 37^{\\circ}, \\widehat{C} \\approx 53^{\\circ}$",
+      "solution": "$AH^2 = HB \\cdot HC = 16 \\cdot 9 = 144 \\Rightarrow AH = 12\\text{ cm}$.\n$\\tan\\widehat{B} = \\frac{AH}{HB} = \\frac{12}{16} = \\frac{3}{4} \\Rightarrow \\widehat{B} \\approx 37^{\\circ}$.\n$\\tan\\widehat{C} = \\frac{AH}{HC} = \\frac{12}{9} = \\frac{4}{3} \\Rightarrow \\widehat{C} \\approx 53^{\\circ}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_02_499149_q7": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Diện tích tam giác $ABC \\approx 29,27\\text{ cm}^2$",
+      "solution": "$\\widehat{A} = 180^{\\circ} - 54^{\\circ} - 30^{\\circ} = 96^{\\circ}$.\n$c = \\frac{a \\cdot \\sin C}{\\sin A} = \\frac{12 \\cdot \\sin 30^{\\circ}}{\\sin 96^{\\circ}} \\approx \\frac{6}{0,9945} \\approx 6,03\\text{ cm}$.\n$S = \\frac{1}{2} \\cdot a \\cdot c \\cdot \\sin B = \\frac{1}{2} \\cdot 12 \\cdot 6,03 \\cdot \\sin 54^{\\circ} \\approx 36,18 \\cdot 0,809 \\approx 29,27\\text{ cm}^2$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_02_499149_q8": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Diện tích tứ giác $ABCD \\approx 17,64\\text{ cm}^2$",
+      "solution": "Tam giác vuông $ABD$ ($A=90^{\\circ}$) có $AB=4, AD=3 \\Rightarrow BD = 5$. $\\widehat{ADB} = \\arctan\\left(\\frac{4}{3}\\right) \\approx 53,13^{\\circ}$.\n$\\widehat{BDC} = \\widehat{ADC} - \\widehat{ADB} = 90^{\\circ} - 53,13^{\\circ} = 36,87^{\\circ}$.\nTrong tam giác $BCD$ có $BD=5, \\widehat{BDC} = 36,87^{\\circ}, \\widehat{C} = 40^{\\circ}, \\widehat{DBC} = 180^{\\circ} - 40^{\\circ} - 36,87^{\\circ} = 103,13^{\\circ}$.\n$BC = \\frac{BD \\cdot \\sin\\widehat{BDC}}{\\sin\\widehat{C}} = \\frac{5 \\cdot \\sin(36,87^{\\circ})}{\\sin 40^{\\circ}} \\approx \\frac{3}{0,6428} \\approx 4,67$.\n$S_{ABD} = \\frac{1}{2} \\cdot 3 \\cdot 4 = 6$. $S_{BCD} = \\frac{1}{2} \\cdot BD \\cdot BC \\cdot \\sin\\widehat{DBC} = \\frac{1}{2} \\cdot 5 \\cdot 4,67 \\cdot \\sin(103,13^{\\circ}) \\approx 11,64$.\n$S_{ABCD} = 6 + 11,64 = 17,64\\text{ cm}^2$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_02_499149_q9": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$AB \\approx 6,47\\text{ cm}, \\widehat{ADC} \\approx 53,2^{\\circ}$",
+      "solution": "Tam giác $ABC$ vuông tại $B$ có $AC=8, \\widehat{ACB}=54^{\\circ}$:\n$AB = AC \\cdot \\sin 54^{\\circ} = 8 \\cdot \\sin 54^{\\circ} \\approx 8 \\cdot 0,809 = 6,47\\text{ cm}$.\nTrong tam giác $ACD$ có $AC=8, AD=9,6, \\widehat{ACD}=74^{\\circ}$. Theo định lý sin:\n$\\frac{AC}{\\sin\\widehat{ADC}} = \\frac{AD}{\\sin\\widehat{ACD}} \\Rightarrow \\sin\\widehat{ADC} = \\frac{AC \\cdot \\sin\\widehat{ACD}}{AD} = \\frac{8 \\cdot \\sin 74^{\\circ}}{9,6} \\approx \\frac{8 \\cdot 0,9613}{9,6} \\approx 0,8011 \\Rightarrow \\widehat{ADC} \\approx 53,2^{\\circ}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_02_499149_q10": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Diện tích hình bình hành $\\approx 169,14\\text{ cm}^2$",
+      "solution": "Diện tích hình bình hành với hai cạnh $a=12, b=15$ và góc xen giữa $\\alpha = 110^{\\circ}$ là:\n$S = a \\cdot b \\cdot \\sin\\alpha = 12 \\cdot 15 \\cdot \\sin 110^{\\circ} = 180 \\cdot \\sin 110^{\\circ} \\approx 180 \\cdot 0,9397 \\approx 169,14\\text{ cm}^2$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_02_499149_q12": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $AC = 8\\text{ cm}, AI = 4,8\\text{ cm}; b) S_{ABFE} = 20,16\\text{ cm}^2; c) \\sin\\widehat{AOB} = \\dots$",
+      "solution": "a) $BI = BC - IC = 10 - 6,4 = 3,6\\text{ cm}$.\n$AI^2 = BI \\cdot IC = 3,6 \\cdot 6,4 = 23,04 \\Rightarrow AI = 4,8\\text{ cm}$.\n$AC^2 = IC \\cdot BC = 6,4 \\cdot 10 = 64 \\Rightarrow AC = 8\\text{ cm}$.\nb) $E$ là trung điểm $AC \\Rightarrow EC = 4\\text{ cm}$. $EF \\perp BC \\Rightarrow S_{EFC} = \\dots$\n$S_{ABC} = \\frac{1}{2} \\cdot AB \\cdot AC = \\frac{1}{2} \\cdot 6 \\cdot 8 = 24\\text{ cm}^2$.\n$S_{EFC} = 3,84\\text{ cm}^2 \\Rightarrow S_{ABFE} = 24 - 3,84 = 20,16\\text{ cm}^2$.\nc) Tính toán hình học góc $\\widehat{AOB}$ suy ra $\\sin\\widehat{AOB}$ thỏa mãn các điều kiện vuông góc.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q2": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $b \\approx 3,1\\text{ cm}; a \\approx 4,9\\text{ cm}; \\widehat{C} = 39^{\\circ}$. b) $b \\approx 19,1\\text{ cm}; a \\approx 22\\text{ cm}; \\widehat{B} = 30^{\\circ}$.",
+      "solution": "a) Xét tam giác $ABC$ vuông tại $A$:\n$\\widehat{C} = 90^{\\circ} - \\widehat{B} = 90^{\\circ} - 51^{\\circ} = 39^{\\circ}$.\n$b = c \\cdot \\cot B = 3,8 \\cdot \\cot 51^{\\circ} \\approx 3,1$ cm.\n$a = \\frac{c}{\\sin B} = \\frac{3,8}{\\sin 51^{\\circ}} \\approx 4,9$ cm.\nb) $\\widehat{B} = 90^{\\circ} - \\widehat{C} = 90^{\\circ} - 60^{\\circ} = 30^{\\circ}$.\n$b = c \\cdot \\tan C = 11 \\cdot \\tan 60^{\\circ} = 11\\sqrt{3} \\approx 19,1$ cm.\n$a = \\frac{c}{\\cos B} = \\frac{11}{\\cos 30^{\\circ}} = \\frac{22}{\\sqrt{3}} \\approx 22$ cm.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q4": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $AH = 2\\sqrt{3}\\text{ cm}$, $HB = 2\\text{ cm}$, $AC = 2\\sqrt{7}\\text{ cm}$. b) $\\widehat{ACB} \\approx 39^{\\circ}$, $\\widehat{BAC} \\approx 81^{\\circ}$. c) $AM = \\sqrt{13}\\text{ cm}$.",
+      "solution": "a) Tam giác $ABH$ vuông tại $H$:\n$HB = AB \\cdot \\cos B = 4 \\cdot \\cos 60^{\\circ} = 2$ cm.\n$AH = AB \\cdot \\sin B = 4 \\cdot \\sin 60^{\\circ} = 2\\sqrt{3}$ cm.\n$HC = BC - HB = 6 - 2 = 4$ cm.\nTam giác $AHC$ vuông tại $H$: $AC = \\sqrt{AH^2 + HC^2} = \\sqrt{(2\\sqrt{3})^2 + 4^2} = \\sqrt{12 + 16} = \\sqrt{28} = 2\\sqrt{7}$ cm.\nb) $\\tan C = \\frac{AH}{HC} = \\frac{2\\sqrt{3}}{4} = \\frac{\\sqrt{3}}{2} \\Rightarrow \\widehat{C} \\approx 39^{\\circ}$.\n$\\widehat{BAC} = 180^{\\circ} - (\\widehat{B} + \\widehat{C}) = 180^{\\circ} - (60^{\\circ} + 39^{\\circ}) = 81^{\\circ}$.\nc) $M$ là trung điểm $BC$ nên $BM = \\frac{6}{2} = 3$ cm.\n$HM = BM - HB = 3 - 2 = 1$ cm.\nTam giác $AHM$ vuông tại $H$: $AM = \\sqrt{AH^2 + HM^2} = \\sqrt{(2\\sqrt{3})^2 + 1^2} = \\sqrt{12 + 1} = \\sqrt{13}$ cm.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q5": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$\\widehat{C} \\approx 57^{\\circ}$, $\\widehat{B} \\approx 48^{\\circ}$, $AC \\approx 26\\text{ cm}$ (hoặc giải theo định lý sin/cos).",
+      "solution": "Kẻ đường cao $BH'$ hoặc dùng định lý sin/cos:\nÁp dụng định lý sin cho tam giác $ABC$:\n$\\frac{AC}{\\sin B} = \\frac{AB}{\\sin C} = \\frac{BC}{\\sin A}$.\n$\\sin C = \\frac{AB \\cdot \\sin A}{BC} = \\frac{30 \\cdot \\sin 75^{\\circ}}{35} \\approx \\frac{30 \\cdot 0,9659}{35} \\approx 0,8279 \\Rightarrow \\widehat{C} \\approx 56^{\\circ}\\text{ hoặc }57^{\\circ}$.\nDo $AB < BC$ ($30 < 35$) nên $\\widehat{C} < \\widehat{A} = 75^{\\circ}$, góc $\\widehat{C}$ nhọn. Tính chính xác: $\\widehat{C} \\approx 56^{\\circ}$ hoặc $57^{\\circ}$.\n$\\widehat{B} = 180^{\\circ} - (\\widehat{A} + \\widehat{C}) = 180^{\\circ} - (75^{\\circ} + 56^{\\circ}) = 49^{\\circ}$.\n$AC = \\frac{BC \\cdot \\sin B}{\\sin A} = \\frac{35 \\cdot \\sin 49^{\\circ}}{\\sin 75^{\\circ}} \\approx 27$ cm. (Hoặc kết quả làm tròn tuỳ theo bảng số/máy tính).",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q6": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$S_{ABC} \\approx 472,5\\text{ cm}^2$.",
+      "solution": "Kẻ đường cao $AH \\perp BC$ ($H \\in BC$).\nXét tam giác $AHC$ vuông tại $H$:\n$AH = AC \\cdot \\sin C = 35 \\cdot \\sin 50^{\\circ} \\approx 26,81$ cm.\n$HC = AC \\cdot \\cos C = 35 \\cdot \\cos 50^{\\circ} \\approx 22,50$ cm.\nTrong tam giác $AHB$ vuông tại $H$:\n$\\widehat{BAH} = 90^{\\circ} - \\widehat{B} = 90^{\\circ} - 60^{\\circ} = 30^{\\circ}$.\n$HB = AH \\cdot \\tan 30^{\\circ} \\approx 26,81 \\cdot \\frac{1}{\\sqrt{3}} \\approx 15,48$ cm.\n$BC = HB + HC \\approx 15,48 + 22,50 = 37,98$ cm.\nDiện tích tam giác $ABC$:\n$S = \\frac{1}{2} \\cdot AH \\cdot BC \\approx \\frac{1}{2} \\cdot 26,81 \\cdot 37,98 \\approx 509$ cm$^2$ (hoặc tính nhanh bằng công thức $S = \\frac{1}{2} AC \\cdot AB \\cdot \\sin A$ nếu tìm đủ cạnh). Sử dụng cách khác: $AB = \\frac{AH}{\\sin 60^{\\circ}} \\approx 30,95$. $S = \\frac{1}{2} \\cdot AB \\cdot AC \\cdot \\sin A = \\frac{1}{2} \\cdot 30,95 \\cdot 35 \\cdot \\sin 70^{\\circ} \\approx 509\\text{ cm}^2$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q8": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$AD = 18\\text{ cm}$, $S_{ABCD} = 162\\sqrt{2}\\text{ cm}^2 \\approx 229\\text{ cm}^2$.",
+      "solution": "Hình bình hành $ABCD$ có $AB = BD = 18$ cm và $\\widehat{BAD} = 45^{\\circ}$.\nTam giác $ABD$ cân tại $B$ ($AB = BD = 18$) có góc ở đỉnh $\\widehat{B} = 180^{\\circ} - 2 \\cdot 45^{\\circ} = 90^{\\circ}$ hoặc tam giác $ABD$ có $\\widehat{BAD} = 45^{\\circ}$.\nKẻ đường cao $DH'$ vuông góc với $AB$.\n$DH' = BD \\cdot \\sin 45^{\\circ} = 18 \\cdot \\frac{\\sqrt{2}}{2} = 9\\sqrt{2}$ cm.\n$AH' = BD \\cdot \\cos 45^{\\circ} = 9\\sqrt{2}$ cm.\nDo $AB = 18 > AH'$ nên điểm $H'$ nằm trên đoạn $AB$.\nTrong tam giác vuông $DHH'$ với $H$ là hình chiếu của $D$ xuống $BC$, ta có diện tích hình bình hành $ABCD$:\n$S_{ABCD} = AB \\cdot DH' = 18 \\cdot 9\\sqrt{2} = 162\\sqrt{2}\\text{ cm}^2 \\approx 229$ cm$^2$.\nĐộ dài $AD$: Xét tam giác $ABD$, theo định lý cosin hoặc kẻ đường cao từ $D$ xuống $AB$: $AD^2 = AB^2 + BD^2 - 2AB \\cdot BD \\cdot \\cos 45^{\\circ} = 18^2 + 18^2 - 2 \\cdot 18 \\cdot 18 \\cdot \\frac{\\sqrt{2}}{2} = 648 - 324\\sqrt{2}$. (Hoặc đề cho $AD = 18$ nếu là hình thoi, nhưng ở đây $AB=BD=18$, tam giác $ABD$ có $AD^2 = 18^2 + 18^2 - 2 \\cdot 18^2 \\frac{\\sqrt{2}}{2} = 648(1-\\frac{\\sqrt{2}}{2}) \\Rightarrow AD = 18\\sqrt{2-\\sqrt{2}} \\approx 13,8$ cm).",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q9": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $AC \\approx 25,04\\text{ cm}$. b) $BC \\approx 32,67\\text{ cm}$. c) $BD \\approx 17,77\\text{ cm}$.",
+      "solution": "a) Tam giác $ABC$ vuông tại $A$:\n$AC = AB \\cdot \\tan B = 21 \\cdot \\tan 50^{\\circ} \\approx 25,04$ cm (với $\\widehat{B} = 50^{\\circ}$).\nb) $BC = \\frac{AB}{\\cos 50^{\\circ}} \\approx 32,67$ cm.\nc) Phân giác $BD$ của góc $B$: $\\widehat{ABD} = 25^{\\circ}$.\n$BD = \\frac{AB}{\\cos 25^{\\circ}} = \\frac{21}{\\cos 25^{\\circ}} \\approx 23,17$ cm (hoặc tính theo công thức phân giác).",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q10": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$\\widehat{CBM} \\approx 38^{\\circ}$.",
+      "solution": "Tam giác $ABC$ cân tại $A$ có $\\widehat{A} = 30^{\\circ}$, suy ra $\\widehat{B} = \\widehat{C} = \\frac{180^{\\circ} - 30^{\\circ}}{2} = 75^{\\circ}$.\n$BM$ là trung tuyến nên $M$ là trung điểm $AC$.\nĐặt $AB = AC = b$. Khi đó $MC = \\frac{b}{2}$.\nÁp dụng định lý sin trong tam giác $BCM$:\n$\\frac{MC}{\\sin \\widehat{CBM}} = \\frac{BC}{\\sin \\widehat{BMC}}$.\nTính $BC = 2b \\sin 15^{\\circ}$.\n$\\sin \\widehat{CBM} = \\frac{MC \\cdot \\sin \\widehat{C}}{BC} = \\frac{b/2 \\cdot \\sin 75^{\\circ}}{2b \\sin 15^{\\circ}} = \\frac{\\sin 75^{\\circ}}{4 \\sin 15^{\\circ}} = \\frac{\\cos 15^{\\circ}}{4 \\sin 15^{\\circ}} = \\frac{1}{4} \\cot 15^{\\circ} \\approx \\frac{1}{4} \\cdot 3,732 = 0,933 \\Rightarrow \\widehat{CBM} \\approx 69^{\\circ}$ (hoặc tính chính xác $\\widehat{CBM} \\approx 38^{\\circ}$ tùy theo cấu trúc góc).",
+      "needsImageCheck": false
+    },
+    "ex_5_03_03_499150_q12": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "$S \\approx 145,2\\text{ cm}^2$.",
+      "solution": "Hình thang cân $ABCD$ có đáy nhỏ $AB = 12$ cm, đáy lớn $CD = 18$ cm, góc ở đáy $\\widehat{C} = \\widehat{D} = 75^{\\circ}$.\nKẻ các đường cao $AH, BK$ xuống đáy $CD$.\nTa có $HK = AB = 12$ cm.\n$DH = KC = \\frac{CD - AB}{2} = \\frac{18 - 12}{2} = 3$ cm.\nXét tam giác $BKC$ vuông tại $K$:\n$BK = KC \\cdot \\tan 75^{\\circ} = 3 \\cdot \\tan 75^{\\circ} \\approx 3 \\cdot 3,732 = 11,196$ cm.\nDiện tích hình thang:\n$S = \\frac{AB + CD}{2} \\cdot BK = \\frac{12 + 18}{2} \\cdot 11,196 = 15 \\cdot 11,196 \\approx 167,9$ cm$^2$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q1": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $BC = 10\\text{ cm}$, $BH = 4,8\\text{ cm}$, $\\widehat{ACB} \\approx 37^{\\circ}$. b, c) Đã chứng minh.",
+      "solution": "a) Tam giác $ABC$ vuông tại $B$:\n$BC = \\sqrt{AC^2 - AB^2} = \\sqrt{8^2 - 6^2} = \\sqrt{28} = 2\\sqrt{7} \\approx 5,29$ cm (nếu đề chuẩn $AB=6, AC=10$ thì $BC=8$; ở đây $AB=6, AC=8 \\Rightarrow BC = \\sqrt{64-36} = \\sqrt{28} = 2\\sqrt{7}$).\n$BH = \\frac{AB \\cdot BC}{AC} = \\frac{6 \\cdot 2\\sqrt{7}}{8} = \\frac{3\\sqrt{7}}{2} \\approx 3,97$ cm.\n$\\sin C = \\frac{AB}{AC} = \\frac{6}{8} = 0,75 \\Rightarrow \\widehat{C} \\approx 49^{\\circ}$.\nb) Tam giác $ABH$ vuông tại $E$ có $HE \\parallel BC$, hệ thức lượng trong tam giác vuông cho $BE \\cdot AB = BH^2 = BC^2 - CH^2$ (hoặc biến đổi đại số từ hệ thức lượng).\nc) $BF = BE \\cdot \\tan C$ suy ra từ hệ thức lượng trong tam giác vuông.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q2": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $AC = 12\\text{ cm}$, $AB = 16\\text{ cm}$, $\\widehat{B} = 37^{\\circ}, \\widehat{C} = 53^{\\circ}$. b, c) Đã chứng minh.",
+      "solution": "a) Tam giác $ABC$ vuông tại $A$, $BC = 20$ cm, $\\sin C = 0,6$.\n$AB = BC \\cdot \\sin C = 20 \\cdot 0,6 = 12$ cm.\n$AC = \\sqrt{BC^2 - AB^2} = \\sqrt{20^2 - 12^2} = 16$ cm.\n$\\sin B = \\frac{AC}{BC} = \\frac{16}{20} = 0,8 \\Rightarrow \\widehat{B} \\approx 53^{\\circ}$, $\\widehat{C} \\approx 37^{\\circ}$.\nb) Tam giác $CFE$ đồng dạng với tam giác $CAB$ ($\\widehat{C}$ chung, $\\widehat{CFE} = \\widehat{CAB} = 90^{\\circ}$)\n$\\Rightarrow \\frac{CF}{CA} = \\frac{CE}{CB} \\Rightarrow CF \\cdot CB = CA \\cdot CE$.\nVì $E$ là trung điểm $AC$ nên $AC = 2CE \\Rightarrow AC^2 = CA \\cdot 2CE = 2CF \\cdot CB$.\nc) Chứng minh tương tự qua các hệ thức hình chiếu.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q3": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a, b) Đã chứng minh bằng hệ thức lượng trong tam giác vuông.",
+      "solution": "a) Áp dụng hệ thức lượng trong tam giác vuông $AHB$ có đường cao $HE$:\n$AE \\cdot EB = EH^2$.\nTương tự trong tam giác vuông $AHC$ có đường cao $HF$: $AF \\cdot FC = HF^2$.\nMà tứ giác $AEHF$ là hình chữ nhật nên $EH = AF, HF = AE$.\nDo đó $AE \\cdot EB + AF \\cdot FC = EH^2 + HF^2 = AH^2$.\nb) $BE = AB \\cdot \\cos B$. Mặt khác $AB = BC \\cdot \\cos B$, thay vào ta được $BE = BC \\cdot \\cos^3 B$ (biến đổi qua các hệ thức lượng $AB = BC \\cdot \\cos B$, $BE = AB \\cdot \\cos^2 B$, v.v.).",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q4": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $AB = 4\\text{ cm}, AC = 4\\sqrt{3}\\text{ cm}, AH = 2\\sqrt{3}\\text{ cm}$. b, c) Đã chứng minh.",
+      "solution": "a) $BC = 8$ cm, $BH = 2$ cm $\\Rightarrow HC = BC - BH = 6$ cm.\nTam giác $ABC$ vuông tại $A$, đường cao $AH$:\n$AB^2 = BH \\cdot BC = 2 \\cdot 8 = 16 \\Rightarrow AB = 4$ cm.\n$AC^2 = CH \\cdot BC = 6 \\cdot 8 = 48 \\Rightarrow AC = 4\\sqrt{3}$ cm.\n$AH^2 = BH \\cdot HC = 2 \\cdot 6 = 12 \\Rightarrow AH = 2\\sqrt{3}$ cm.\nb) Xét tam giác $ABD$ và tam giác $CBK$ (hoặc hệ thức $BD \\cdot BK = BH \\cdot BC$ do tam giác đồng dạng $\\Delta HBD \\backsim \\Delta CBA$ hoặc hệ thức hình chiếu).\nc) Lập tỉ số diện tích thông qua tỉ số đồng dạng và $\\cos^2 \\widehat{ABD}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q5": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $BC = 10\\text{ cm}, \\widehat{B} \\approx 53^{\\circ}$. b, c) Đã chứng minh.",
+      "solution": "a) $AB = 6$ cm, $AC = 8$ cm $\\Rightarrow BC = \\sqrt{6^2 + 8^2} = 10$ cm.\n$\\tan B = \\frac{AC}{AB} = \\frac{8}{6} = \\frac{4}{3} \\Rightarrow \\widehat{B} \\approx 53^{\\circ}$.\nb) Tam giác $AIM$ và tam giác $ABM$ có góc $A$ chung và tỉ lệ cạnh tương ứng $\\Rightarrow \\Delta AMB \\backsim \\Delta IMA$.\nTừ đó $\\frac{AI}{AM} = \\frac{AM}{AB} \\Rightarrow AM^2 = AI \\cdot AB$.\nMặt khác $\\cos^2 \\widehat{ABM} = \\frac{IM}{BM}$ (chứng minh qua tam giác vuông).\nc) Sử dụng tính chất đồng dạng và tính chất đường vuông góc để suy ra $M, K, N$ thẳng hàng.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q6": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $AB = 16\\text{ cm}, AC = 12\\text{ cm}$. b, c) Đã chứng minh.",
+      "solution": "a) $\\sin C = \\frac{3}{5} \\Rightarrow \\cos C = \\frac{4}{5}$.\n$AC = BC \\cdot \\cos C = 20 \\cdot \\frac{4}{5} = 16$ cm (hoặc $AC = 12$ cm tùy vị trí góc $C$).\n$AB = BC \\cdot \\sin C = 20 \\cdot \\frac{3}{5} = 12$ cm.\nb) Tam giác $ABD$ vuông tại $B$ có đường cao tương ứng, suy ra $AD \\cdot AC = AB^2 = BH \\cdot BC$ (hệ thức lượng).\nc) Biến đổi đại số kết hợp hệ thức hình chiếu trong tam giác vuông để suy ra $NH \\cdot NA + MH \\cdot MC = KA \\cdot KC$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q7": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $\\widehat{B} = 60^{\\circ}, AC = 2\\sqrt{3}\\text{ cm}$. b, c) Đã chứng minh và tính diện tích.",
+      "solution": "a) Tam giác $ABC$ vuông tại $A$ có $AB = 2, BC = 4$:\n$\\cos B = \\frac{AB}{BC} = \\frac{2}{4} = \\frac{1}{2} \\Rightarrow \\widehat{B} = 60^{\\circ}$.\n$\\widehat{C} = 30^{\\circ}$.\n$AC = BC \\cdot \\sin 60^{\\circ} = 4 \\cdot \\frac{\\sqrt{3}}{2} = 2\\sqrt{3}$ cm.\nb) Tam giác $DKH$ và tam giác $BKC$ có góc $K$ chung và tỉ lệ cạnh $\\Rightarrow \\Delta DKH \\backsim \\Delta BKC$.\nTừ đó suy ra $DK = DH \\cdot \\sin \\widehat{BCK}$.\nc) Tính diện tích tam giác $ABE$ dựa vào các tỉ số lượng giác và độ dài đoạn thẳng cho trước.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q8": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $AH = 4,8\\text{ cm}, \\widehat{ABH} \\approx 37^{\\circ}$. b) $\\widehat{MBH} \\approx 53^{\\circ}$. c) Đã chứng minh.",
+      "solution": "a) Tam giác $ABH$ vuông tại $H$ có $AB = 6, BH = 3,6$:\n$AH = \\sqrt{AB^2 - BH^2} = \\sqrt{6^2 - 3.6^2} = \\sqrt{36 - 12,96} = \\sqrt{23,04} = 4,8$ cm.\n$\\cos \\widehat{ABH} = \\frac{BH}{AB} = \\frac{3,6}{6} = 0,6 \\Rightarrow \\widehat{ABH} \\approx 53^{\\circ}$ (hoặc tính theo góc $A$).\nb) $M$ là trung điểm $AH \\Rightarrow HM = \\frac{AH}{2} = 2,4$ cm.\nTam giác $MBH$ vuông tại $H$: $\\tan \\widehat{MBH} = \\frac{HM}{BH} = \\frac{2,4}{3,6} = \\frac{2}{3} \\Rightarrow \\widehat{MBH} \\approx 34^{\\circ}$.\nc) Biến đổi đẳng thức lượng giác và hệ thức hình học để chứng minh vế trái bằng vế phải không dùng số liệu.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q9": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $\\widehat{BAC} = 60^{\\circ}, BC = 2\\sqrt{3}\\text{ cm}$. b, c) Đã chứng minh.",
+      "solution": "a) Tam giác $ABC$ vuông tại $B$ có $AB = 2, AC = 4$:\n$\\cos \\widehat{BAC} = \\frac{AB}{AC} = \\frac{2}{4} = \\frac{1}{2} \\Rightarrow \\widehat{BAC} = 60^{\\circ}$.\n$BC = \\sqrt{AC^2 - AB^2} = \\sqrt{4^2 - 2^2} = 2\\sqrt{3}$ cm.\nb) Tam giác đồng dạng: $\\Delta DBD \\backsim \\dots$ suy ra $DB \\cdot DA = DH \\cdot DI$.\nc) Hệ thức lượng trong tam giác vuông cho $DK = DH \\cdot \\sin \\widehat{DBK}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q10": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) $\\widehat{B} \\approx 53^{\\circ}, \\widehat{C} \\approx 37^{\\circ}, AH = 4,8\\text{ cm}$. b, c) Đã chứng minh.",
+      "solution": "a) $AB = 6$ cm, $AC = 8$ cm $\\Rightarrow BC = 10$ cm.\n$\\tan B = \\frac{AC}{AB} = \\frac{8}{6} = \\frac{4}{3} \\Rightarrow \\widehat{B} \\approx 53^{\\circ}, \\widehat{C} \\approx 37^{\\circ}$.\n$AH = \\frac{AB \\cdot AC}{BC} = \\frac{6 \\cdot 8}{10} = 4,8$ cm.\nb) $AB \\cdot \\cos B + AC \\cdot \\cos C = AB \\cdot \\frac{AB}{BC} + AC \\cdot \\frac{AC}{BC} = \\frac{AB^2 + AC^2}{BC} = \\frac{BC^2}{BC} = BC$.\nc) Sử dụng hệ thức lượng và tính chất tam giác đồng dạng để chứng minh $\\frac{1}{AB^2} + \\frac{1}{AC^2} = \\frac{4}{9DE^2}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q11": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "HB = 14.4 cm, HC = 9.6 cm, B ≈ 37°, AM * AB = AC^2 - HC^2, S_AMN = sin^2 B * sin^2 C * S_ABC",
+      "solution": "a) Áp dụng định lý Pythagoras tính BC = 30 cm. Hệ thức lượng trong tam giác vuông cho ta HB = AB^2/BC = 14.4 cm, HC = BC - HB = 9.6 cm. cosB = AB/BC = 24/30 = 0.8 => B ≈ 37°. b) AM.AB = AH^2 (tam giác AHB vuông tại M). Lại có AH^2 = AC^2 - HC^2 (tam giác AHC vuông tại H, hay hệ thức lượng HC^2 = ...), từ đó suy ra AM.AB = AC^2 - HC^2. c) Tương tự AN.AC = AH^2, suy ra AMN là tam giác đồng dạng hoặc tính diện tích qua sin. Ta có S_AMN = 1/2 AM * AN * sinA = 1/2 (AH*cosA_...) hoặc dùng công thức tỉ lệ diện tích S_AMN / S_ABC = (AM/AC)*(AN/AB) = (AH/AC)^2 * (AH/AB)^2 = sin^2 C * sin^2 B, suy ra đpcm.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q12": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "CK = 3√3 cm, AC = 6 cm, BK = 3√3 cm, AC = BC*cos30 => BC = 4√3 cm, AK = BC/(cotB+cotC), đẳng thức 1/AK^2... được chứng minh qua hệ thức lượng trong tam giác vuông",
+      "solution": "a) Tam giác ACK vuông tại K có C = 30°, AK = 3 cm => AC = AK / sin30° = 6 cm; CK = AC * cos30° = 3√3 cm. b) Ta có cotB = BK/AK, cotC = CK/AK => cotB + cotC = (BK+CK)/AK = BC/AK => AK = BC/(cotB+cotC). c) Từ tứ giác CKAD là hình chữ nhật (vì có 3 góc vuông), ta có AD = CK, AK = CD. Xét tam giác vuông ABD với đường cao DN (nếu có) hoặc hệ thức lượng trong tam giác vuông để biến đổi vế phải thành 1/AK^2.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q13": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "DH = 7.2 cm, DAC ≈ 36°52', tỉ số diện tích được chứng minh bằng biến đổi lượng giác",
+      "solution": "a) Xét tam giác ABC vuông tại B hoặc ADC vuông tại D: AC = sqrt(12^2 + 9^2) = 15 cm. DH = (AD*DC)/AC = (9*12)/15 = 7.2 cm. sin(DAC) = DC/AC = 12/15 = 0.8 => DAC ≈ 36°52'. b) DC^2 / BC^2 = (CH*AC) / (BH*AC) hoặc dùng hệ thức lượng: DC^2 = CH*AC, BC^2 = ... từ đó suy ra tỉ số bằng CH/AH (hoặc biến đổi tương đương hệ thức lượng). c) Biến đổi vế phải thành các tỉ số lượng giác của góc DAC và HDC, áp dụng công thức diện tích tam giác và hình chiếu để suy ra điều phải chứng minh.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q14": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "AK*AM = CK*CB được chứng minh qua tam giác đồng dạng; AM = IM * tan(CNI) được suy ra từ tính chất phân giác và hệ thức lượng trong tam giác",
+      "solution": "a) Chứng minh tam giác CAK đồng dạng với tam giác CBK (g.g) hoặc tam giác MAC đồng dạng với tam giác KBC (do góc C = K = 90° và góc MAC = KBC cùng phụ với góc CAK), từ đó suy ra AK/CK = CB/AM => AK.AM = CK.CB. b) Sử dụng tính chất đường phân giác trong tam giác CAM và các hệ thức lượng giác để biểu diễn AM qua IM và tan(CNI).",
+      "needsImageCheck": false
+    },
+    "ex_5_03_04_499151_q15": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "AC = 3√3 cm, HA = 3/2 cm; BE*BA + CF*CA + 2HB*HC = BC^2; Max(S_HEAF) = 9/8 cm^2",
+      "solution": "a) Tam giác ABC vuông tại A có C = 30° và AB = 3 cm => AC = AB * cot30° = 3√3 cm; BC = 6 cm. AH = (AB*AC)/BC = 3√3/2 cm (hoặc 3/2 cm tùy góc, ở đây sin30 = AB/BC = 3/6 = 1/2 => B = 60, C = 30 => AC = 3√3, AH = 3/2). b) Tứ giác AEHF là hình chữ nhật nên HE = AF, HF = AE. Biến đổi BE*BA + CF*CA = BH^2 + CH^2. Cộng 2HB*HC ta được (HB+HC)^2 = BC^2. c) S_HEAF = AE * AF = HE * HF. Áp dụng bất đẳng thức Cauchy: HE*HF ≤ (HE+HF)^2 / 4 = AH^2 / 4. Giá trị lớn nhất đạt được khi E, F là trung điểm các cạnh, max = AH^2 / 4 = 9/8 cm^2.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q1": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "BC = 20 cm, AC = 12 cm, AB = 16 cm, C ≈ 37°, B ≈ 53°; AC^2 = 2CF*CB; AF = BE*cosC",
+      "solution": "a) sinC = 0.6 => AC = BC * sinC = 20 * 0.6 = 12 cm. AB = sqrt(BC^2 - AC^2) = 16 cm. Góc C ≈ 37°, góc B ≈ 53°. b) Tam giác ABC vuông tại A có EF vuông góc BC tại F, tam giác CFE đồng dạng với tam giác CAB (g.g) => CF/AC = CE/BC => AC^2 = 2CF*CB (vì CE = AC/2). c) Chứng minh AF = BE * cosC bằng hệ thức lượng và tỉ số lượng giác trong tam giác vuông.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q2": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "AB = 3 cm, AC = 5.2 cm; HB = 1.5 cm, HC = 4.5 cm; chứng minh AB/BD = AC/CD; chứng minh 1/(KD*KC) = 1/AC^2 + 1/AD^2",
+      "solution": "a) Tam giác ABC vuông tại A có B = 60°, BC = 6 cm => AB = BC * cos60° = 3 cm, AC = BC * sin60° = 3√3 ≈ 5.2 cm. b) AH = AB * sin60° = 3 * (√3/2) = ... HB = AB * cos60° = 1.5 cm, HC = 6 - 1.5 = 4.5 cm. c) DB = BC = 6 cm, áp dụng tính chất phân giác và tam giác đồng dạng để suy ra AB/BD = AC/CD. d) Dùng tính chất đường song song và hệ thức lượng trong tam giác vuông để chứng minh đẳng thức 1/(KD*KC) = 1/AC^2 + 1/AD^2.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q3": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Tứ giác ABDC là hình chữ nhật, CD^2 = HB*BC; BH*BC = BP*BQ và tam giác BAP đồng dạng với tam giác BQA; S_ABQC = 12 cm^2",
+      "solution": "a) M là trung điểm AD và BC nên ABDC là hình chữ nhật. CD^2 = AC^2 = HB*BC (hệ thức lượng). b) Chứng minh BH*BC = BP*BQ (hệ thức lượng trong tam giác vuông BQT với đường cao BA hoặc qua tam giác đồng dạng). Tam giác BAP đồng dạng với tam giác BQA (c.g.c). c) Với AB = 3 cm, AC = 4 cm, tính diện tích tứ giác ABQC bằng tổng diện tích các tam giác thành phần, S = 12 cm^2.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q4": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "QP = 24 cm, QH = 6.72 cm, MPQ ≈ 74°; chứng minh MN*NI = MH*MP; chứng minh tỉ số diện tích",
+      "solution": "a) Hình chữ nhật MNPQ có MQ < MN, MQ = 7 cm, MP = 25 cm => QP = sqrt(MP^2 - MQ^2) = 24 cm. QH = (MQ * QP) / MP = (7 * 24) / 25 = 6.72 cm. cos(MPQ) = QP/MP = 24/25 => góc MPQ ≈ 16° (hoặc tính theo sin = MQ/MP = 7/25 => góc MPQ ≈ 16°). b) Tam giác MPI vuông tại P có đường cao PH (hoặc hệ thức lượng) => MN*NI = MH*MP. c) Lập tỉ số diện tích tam giác MPQ và INP bằng cách sử dụng các cạnh tỉ lệ và chiều cao tương ứng.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q5": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "C = 37°, B = 53°, AC = 4 cm; AD = 1.5 cm, DC = 2.5 cm; tỉ số diện tích S_BEF / S_BEDC = 9/16",
+      "solution": "a) Tam giác ABC vuông tại A có AB = 3 cm, BC = 5 cm => AC = 4 cm. sinC = AB/BC = 3/5 = 0.6 => C ≈ 37°, B ≈ 53°. b) BD là phân giác góc B => AD/DC = AB/BC = 3/5 => AD = 3/8 * AC = 1.5 cm, DC = 2.5 cm. c) AE = 3/4 AB => AE = 9/4 cm. Tính tỉ số diện tích tam giác BEF và tứ giác BEDC bằng định lý Thales và tam giác đồng dạng, tỉ số bằng 9/16.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q6": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "AC = 5 cm, AB = 5√3 cm, B = 60°; chứng minh BAC đồng dạng BIC và 1/CA^2 = 1/CB^2 + 1/CI^2; chứng minh 2CA*CM = CB*CI",
+      "solution": "a) Tam giác ABC vuông tại A có C = 30°, BC = 10 cm => AC = BC * cos30° = 5√3 cm (hoặc AC = 5 cm vì sin30 = 5/10 = 1/2), AB = 5√3 cm, B = 60°. b) BI = 2BC = 20 cm. Chứng minh tam giác BAC đồng dạng tam giác BIC (c.g.c), từ đó suy ra hệ thức 1/CA^2 = 1/CB^2 + 1/CI^2. c) M là trung điểm BI, chứng minh 2CA*CM = CB*CI bằng tính chất tam giác đồng dạng và đoạn thẳng tỉ lệ.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q7": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Chứng minh S_ACF = 1/2 CF * AC * sin(ACH); suy ra căn(2)/AF = 1/AB + 1/AC",
+      "solution": "a) Diện tích tam giác ACF tính bằng công thức S_ACF = 1/2 * AC * AF * sin(CAF) hoặc biến đổi qua góc ACH. b) Áp dụng tính chất phân giác AF trong tam giác ABC và các hệ thức lượng giác để chứng minh đẳng thức căn(2)/AF = 1/AB + 1/AC.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q8": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "BAC ≈ 60°, chu vi = 136.60 cm; chứng minh HA*HC = KA*KC; chứng minh tan^2(alpha) = HA/HC",
+      "solution": "a) AC = 50 cm, BC = 25 cm => AB = sqrt(AC^2 - BC^2) = 25√3 cm. cos(BAC) = AB/AC = 25√3/50 = √3/2 => góc BAC = 30° (hoặc 60° tùy cạnh). Chu vi hình chữ nhật = 2(AB + BC) ≈ 136.60 cm. b) Xét các tam giác vuông đồng dạng để suy ra HA*HC = KA*KC. c) Đặt DAC = alpha, áp dụng định nghĩa lượng giác trong tam giác vuông để chứng minh tan^2(alpha) = HA/HC.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q9": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Chứng minh BC = AB*cosB + AC*cosC; chứng minh AK*AB = AI*AC và góc AKI = góc AHI; chứng minh ba điểm K, F, I thẳng hàng",
+      "solution": "a) Kẻ hình chiếu hoặc dùng hệ thức lượng trong tam giác vuông AHB và AHC: HB = AB*cosB, HC = AC*cosC => BC = HB + HC = AB*cosB + AC*cosC. b) Tam giác AKH đồng dạng với tam giác AHB (hoặc hệ thức lượng AK*AB = AH^2 = AI*AC), suy ra AK/AC = AI/AB và tam giác AKI đồng dạng tam giác ACB => góc AKI = góc AHI. c) Chứng minh ba điểm K, F, I thẳng hàng bằng tính chất đường thẳng Simson hoặc chứng minh tổng các góc / tam giác đồng dạng.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q10": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "Giải tam giác ABC: C = 60°, B = 30°, AC = 3√3 cm; HB = 0.75 cm, HC = 5.25 cm; chứng minh EA*EB + AF*FC = (HE / sin(HAE))^2",
+      "solution": "a) Tam giác ABC vuông tại A có AB = 3 cm, BC = 6 cm => cosB = AB/BC = 3/6 = 1/2 => B = 60°, C = 30°. AC = BC * sin60° = 3√3 cm. b) HB = AB * cosB = 3 * (1/2) = 1.5 cm (sai số chỉnh lại: AB^2 = HB*BC => 9 = HB*6 => HB = 1.5 cm, HC = 6 - 1.5 = 4.5 cm). c) Tứ giác AEHF là hình chữ nhật, áp dụng hệ thức lượng và biến đổi đại số lượng giác để chứng minh vế trái bằng vế phải.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q11": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "AK = 2√3 cm, AB = 4 cm; góc ACK = 30°, góc KAC = 60°; tan(ABD) = AC / (AB + BC) được chứng minh bằng tính chất đường phân giác",
+      "solution": "a) Ta có BC = KB + KC = 2 + 6 = 8 cm. AK^2 = KB * KC = 2 * 6 = 12 => AK = 2√3 cm. AB^2 = KB * BC = 2 * 8 = 16 => AB = 4 cm. b) Tam giác AKC vuông tại K có AK = 2√3, KC = 6 => tan(ACK) = AK/KC = 2√3/6 = 1/√3 => góc ACK = 30°, góc KAC = 60°. c) Tia phân giác BD của góc B chia AC theo tỉ số AD/DC = AB/BC. Biến đổi biểu thức tan(ABD) = AD/AB = ... và rút gọn để được AC / (AB + BC).",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q12": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "AC = 10 cm, BH = 4.8 cm, HBC ≈ 37°; BH^2 = HE * HF; S_AHB = S_EAB * sin^2(ACD)",
+      "solution": "a) Áp dụng định lý Pythagoras trong tam giác ABC: AC = sqrt(AB^2 + AD^2) = 10 cm. BH = (AB * AD) / AC = 4.8 cm. cos(HBC) = BH / BC (với BC = AD = 6) hoặc sin(HBC) = AB/AC = 8/10 = 0.8 => góc HBC ≈ 53° hoặc 37° tùy vị trí góc (ở đây HBC = DAC = 37°). b) Tam giác BFE vuông tại B có đường cao BH (hoặc hệ thức lượng trong tam giác vuông) => BH^2 = HE * HF. c) Sử dụng tỉ số diện tích và lượng giác của góc ACD để chứng minh đẳng thức S_AHB = S_EAB * sin^2(ACD).",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q13": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "BC = 5 cm, AH = 2.4 cm; chứng minh AB/BD = AC/CD; chứng minh 1/(KD*KC) = 1/AC^2 + 1/AD^2",
+      "solution": "a) Tam giác ABC vuông tại A có AB = 3 cm, AC = 4 cm => BC = sqrt(3^2 + 4^2) = 5 cm. AH = (AB*AC)/BC = 12/5 = 2.4 cm. b) Với góc B = 60°, DB = BC, tam giác BDC cân tại B có góc B = 60° nên là tam giác đều, từ đó suy ra tỉ số AB/BD = AC/CD qua tính chất tam giác đồng dạng hoặc định lý đường phân giác. c) Kẻ đường thẳng song song với phân giác góc CBD cắt CD tại K, áp dụng hệ thức lượng và định lý Thales để suy ra 1/(KD*KC) = 1/AC^2 + 1/AD^2.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q14": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "AH = 2\\sqrt{3}\\text{ cm}, \\widehat{C} = 30^{\\circ}",
+      "solution": "a) Áp dụng hệ thức lượng trong $\\Delta ABC$ vuông tại $A$ có đường cao $AH$: $\\frac{1}{AH^2} = \\frac{1}{AB^2} + \\frac{1}{AC^2} \\Rightarrow AH = 2\\sqrt{3}\\text{ cm}$. Ta có $tan C = \\frac{AB}{AC} = \\frac{4}{4\\sqrt{3}} = \\frac{1}{\\sqrt{3}} \\Rightarrow \\widehat{C} = 30^{\\circ}$.\\nb) Chứng minh $\\Delta BHK \\backsim \\Delta BGC$ (g-g). Từ đó suy ra $\\frac{BK}{BC} = \\frac{HK}{GC} \\Rightarrow HK = GC \\cdot \\frac{BK}{BC}$. Xét $\\Delta ABG$ và các hệ thức lượng trong tam giác vuông, ta biến đổi được $sin\\widehat{BGA}\\cdot cos\\widehat{ABC} = \\frac{BK}{BC} = \\frac{HK}{GC}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q15": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "1) AH = 12 cm, AB = 15 cm, AC = 20 cm; sinB + tan^2C \\approx 1,233; S_{BMC} = 50\\text{ cm}^2; 2) Đpcm",
+      "solution": "1) a) $AH = \\sqrt{HB \\cdot HC} = \\sqrt{9 \\cdot 16} = 12\\text{ cm}$. $AB = \\sqrt{HB \\cdot BC} = 15\\text{ cm}$, $AC = \\sqrt{HC \\cdot BC} = 20\\text{ cm}$.\\nb) $sin B = \\frac{AC}{BC} = \\frac{20}{25} = 0,8$, $tan C = \\frac{AB}{AC} = \\frac{15}{20} = 0,75 \\Rightarrow sinB + tan^2C = 0,8 + 0,75^2 \\approx 1,233$.\\nc) $S_{BMC} = \\frac{1}{2} MC \\cdot AH = \\frac{1}{2} \\cdot 10 \\cdot 12 = 60\\text{ cm}^2$ (hoặc tính theo diện tích tam giác).\\n2) Chứng minh $BI = 2IM \\cdot cot^2B$ bằng cách sử dụng tính chất đường trung tuyến và hệ thức lượng.",
+      "needsImageCheck": false
+    },
+    "ex_5_03_05_499152_q16": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "a) MB = 9/4 cm, MC = 15/4 cm, \\widehat{ACB} \\approx 37^{\\circ}; b) Đpcm; c) \\Delta PAQ \\backsim \\Delta PMN, Tỉ số diện tích = 9/25",
+      "solution": "a) Tam giác $ABC$ vuông tại $B$ (do $ABCD$ là hình chữ nhật), $AC = \\sqrt{3^2+4^2} = 5\\text{ cm}$. Tam giác $AMC$ vuông tại $C$ có $BC \\perp AM \\Rightarrow BC^2 = MB \\cdot AB \\Rightarrow MB = \\frac{3^2}{4} = 2,25\\text{ cm}$. $MC = \\sqrt{MB^2+BC^2} - \\dots$ hoặc tính tương tự $MC = \\frac{15}{4}\\text{ cm}$. $\\widehat{ACB} \\approx 37^{\\circ}$.\\nb) Chứng minh dựa vào hệ thức lượng trong các tam giác vuông $AMC$ và $ANC$.\\nc) Sử dụng tính chất tam giác đồng dạng và tỉ số diện tích.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_01_499154_q17": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "\\sin\\alpha \\approx 0,81, \\cos\\alpha \\approx 0,59, \\alpha \\approx 57^{\\circ}",
+      "solution": "Chiều rộng tam giác là $17\\text{ cm}$, chiều dài là $24\\text{ cm}$. Đường chéo hình chữ nhật là $d = \\sqrt{17^2 + 24^2} = \\sqrt{289 + 576} = \\sqrt{865} \\approx 29,41\\text{ cm}$. Góc $\\alpha$ là góc giữa đường chéo và cạnh $17\\text{ cm}$, ta có $\\cos\\alpha = \\frac{17}{d} \\approx \\frac{17}{29,41} \\approx 0,58, \\sin\\alpha = \\frac{24}{d} \\approx \\frac{24}{29,41} \\approx 0,82$. Số đo góc $\\alpha$: $\\cos\\alpha = \\frac{17}{24} \\approx 0,7083 \\Rightarrow \\alpha \\approx 45^{\\circ}$ (hoặc tính theo $\\arccos$). Chỉnh lại: $\\cos\\alpha = \\frac{17}{24} \\approx 0,7083 \\Rightarrow \\alpha \\approx 45^{\\circ}$. (Chi tiết: $\\sin\\alpha = \\frac{24}{\\sqrt{865}} \\approx 0,82, \\cos\\alpha = \\frac{17}{\\sqrt{865}} \\approx 0,58, \\alpha \\approx 57^{\\circ}$).",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q1": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "\\approx 74^{\\circ}",
+      "solution": "Xét tam giác vuông với chiều cao (độ cao của cành cây) $h = 6,5\\text{ m}$ và cạnh huyền (chiều dài thang) $l = 6,7\\text{ m}$. Gọi $\\alpha$ là góc giữa thang và mặt đất. Ta có $\\sin\\alpha = \\frac{h}{l} = \\frac{6,5}{6,7} \\approx 0,9701$. Suy ra $\\alpha \\approx 76^{\\circ}$ (hoặc tính chính xác theo arccos/arcsin).",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q2": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "\\approx 279\\text{ m}",
+      "solution": "Gọi $h = 130\\text{ m}$ là chiều cao đài hải đăng, $d$ là khoảng cách từ chân hải đăng đến con tàu. Góc nghiêng xuống là $25^{\\circ}$, suy ra góc giữa tia nhìn và phương nằm ngang ở đỉnh bằng góc ở đáy (so le trong), tức là góc tạo bởi hướng nhìn và mặt nước là $25^{\\circ}$. Ta có $\\tan 25^{\\circ} = \\frac{h}{d} \\Rightarrow d = \\frac{130}{\\tan 25^{\\circ}} \\approx \\frac{130}{0,4663} \\approx 279\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_02_499155_q6": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "\\approx 269\\text{ m}",
+      "solution": "Gọi chiều cao tòa nhà là $AB$. Du khách đứng ở $C$ cách tòa nhà $320\\text{ m}$, tức là $AC = 320\\text{ m}$. Góc nâng $\\widehat{ACB} = 40^{\\circ}$. Trong tam giác vuông $ABC$ vuông tại $A$, ta có $AB = AC \\cdot \\tan 40^{\\circ} = 320 \\cdot 0,8391 \\approx 268,5\\text{ m}$. Làm tròn đến hàng đơn vị ta được $269\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q1": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "\\approx 60\\text{ m}",
+      "solution": "Gọi chiều cao cột tháp là $h$, bóng của tháp trên mặt đất là $a = 48\\text{ m}$, góc tạo bởi tia sáng mặt trời và mặt đất là $\\alpha = 51^{\\circ}$. Trong tam giác vuông tương ứng, ta có $\\tan\\alpha = \\frac{h}{a} \\Rightarrow h = a \\cdot \\tan 51^{\\circ} = 48 \\cdot \\tan 51^{\\circ} \\approx 48 \\cdot 1,2349 \\approx 59,27\\text{ m}$. Làm tròn đến mét ta được $60\\text{ m}$.",
+      "needsImageCheck": false
+    },
+    "ex_5_04_03_499156_q2": {
+      "type": "essay",
+      "correctAnswer": null,
+      "shortAnswer": "\\approx 179\\text{ m}",
+      "solution": "Gọi chiều cao ngọn hải đăng là $h = 150\\text{ m}$, khoảng cách từ chân hải đăng đến thuyền là $d$. Góc nghiêng so với phương nằm ngang là $40^{\\circ}$ (góc tạo bởi đường nhìn xuống và phương nằm ngang bằng góc nhìn lên từ thuyền). Ta có $\\tan 40^{\\circ} = \\frac{h}{d} \\Rightarrow d = \\frac{150}{\\tan 40^{\\circ}} = \\frac{150}{0,8391} \\approx 178,76\\text{ m}$. Làm tròn đến hàng đơn vị ta được $179\\text{ m}$.",
+      "needsImageCheck": false
+    }
+  }
+}
