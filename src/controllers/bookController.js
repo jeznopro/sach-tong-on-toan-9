@@ -1,5 +1,21 @@
+const crypto = require('crypto');
 const db = require('../database/db');
 const bookAnswerService = require('../services/bookAnswerService');
+
+let draftTableReady = false;
+async function ensureImportDraftTable() {
+  if (draftTableReady) return;
+  await db.prepare(`
+    CREATE TABLE IF NOT EXISTS book_import_drafts (
+      id TEXT PRIMARY KEY,
+      teacher_id INTEGER NOT NULL,
+      payload_json TEXT NOT NULL,
+      expires_at TEXT NOT NULL,
+      created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+    )
+  `).run();
+  draftTableReady = true;
+}
 
 function formatStudentSubmissionRow(r) {
   let grading = {};
@@ -475,7 +491,7 @@ async function reviewTeacherBookSubmission(req, res, next) {
 async function getTeacherChapterAnswers(req, res, next) {
   try {
     const chapterIdx = Number(req.params.chapterIdx);
-    if (Number.isNaN(chapterIdx) || chapterIdx < 0 || chapterIdx > 10) {
+    if (Number.isNaN(chapterIdx) || chapterIdx < 0 || chapterIdx > 20) {
       return res.status(400).json({ success: false, message: 'Chỉ số chương không hợp lệ.' });
     }
     const bookId = (req.query.bookId || 'toan9_tap1').trim();
@@ -522,6 +538,56 @@ async function updateTeacherAnswerOverride(req, res, next) {
   }
 }
 
+/**
+ * [Giáo viên] Lưu nháp đề từ Sách Tổng Ôn vào Turso DB để chuyển sang Web Soạn Đề (liên thông 2 tên miền)
+ */
+async function createTeacherImportDraft(req, res, next) {
+  try {
+    await ensureImportDraftTable();
+    const { title, questions } = req.body || {};
+    if (!Array.isArray(questions) || questions.length === 0) {
+      return res.status(400).json({ success: false, message: 'Danh sách câu hỏi trống.' });
+    }
+    const id = crypto.randomBytes(16).toString('hex');
+    const nowIso = new Date().toISOString();
+    const expiresIso = new Date(Date.now() + 15 * 60 * 1000).toISOString();
+    try { await db.prepare('DELETE FROM book_import_drafts WHERE expires_at < ?').run(nowIso); } catch (e) {}
+    await db.prepare(`
+      INSERT INTO book_import_drafts (id, teacher_id, payload_json, expires_at)
+      VALUES (?, ?, ?, ?)
+    `).run(id, req.user.id, JSON.stringify({ title: String(title || ''), questions }), expiresIso);
+    return res.json({ success: true, draftId: id });
+  } catch (error) {
+    next(error);
+  }
+}
+
+/**
+ * [Giáo viên] Nhận lại nháp đề từ Sách Tổng Ôn (1 lần dùng)
+ */
+async function getTeacherImportDraft(req, res, next) {
+  try {
+    await ensureImportDraftTable();
+    const id = String(req.params.draftId || '').trim();
+    if (!id) return res.status(400).json({ success: false, message: 'Thiếu mã bản nháp.' });
+    const nowIso = new Date().toISOString();
+    const row = await db.prepare(`
+      SELECT id, teacher_id, payload_json, expires_at
+      FROM book_import_drafts
+      WHERE id = ? AND teacher_id = ?
+    `).get(id, req.user.id);
+    if (!row || row.expires_at < nowIso) {
+      return res.status(404).json({ success: false, message: 'Bản nháp đề từ sách đã hết hạn hoặc không tồn tại.' });
+    }
+    let payload = {};
+    try { payload = JSON.parse(row.payload_json || '{}'); } catch (e) {}
+    try { await db.prepare('DELETE FROM book_import_drafts WHERE id = ?').run(id); } catch (e) {}
+    return res.json({ success: true, payload });
+  } catch (error) {
+    next(error);
+  }
+}
+
 module.exports = {
   getProgress,
   saveExerciseProgress,
@@ -531,5 +597,7 @@ module.exports = {
   getTeacherBookSubmissionDetail,
   reviewTeacherBookSubmission,
   getTeacherChapterAnswers,
-  updateTeacherAnswerOverride
+  updateTeacherAnswerOverride,
+  createTeacherImportDraft,
+  getTeacherImportDraft
 };

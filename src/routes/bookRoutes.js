@@ -21,5 +21,7 @@ router.get('/teacher/submissions/:id', authenticate, requireTeacher, bookControl
 router.put('/teacher/submissions/:id/review', authenticate, requireTeacher, bookController.reviewTeacherBookSubmission);
 router.get('/teacher/answers/:chapterIdx', authenticate, requireTeacher, bookController.getTeacherChapterAnswers);
 router.put('/teacher/answers/:questionId', authenticate, requireTeacher, bookController.updateTeacherAnswerOverride);
+router.post('/teacher/import-draft', authenticate, requireTeacher, bookController.createTeacherImportDraft);
+router.get('/teacher/import-draft/:draftId', authenticate, requireTeacher, bookController.getTeacherImportDraft);
 
 module.exports = router;

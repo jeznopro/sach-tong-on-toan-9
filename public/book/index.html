@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#788268">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <title>Sách Tổng Ôn Toán 9 – Tập 1 &amp; Tập 2 | Bàn Học Tương Tác</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -3353,7 +3356,7 @@
       } catch (err) {}
     });
 
-    function sendExerciseToAssignmentBuilder(exId) {
+    async function sendExerciseToAssignmentBuilder(exId) {
       const chData = state.chaptersCache[state.currentChapterIdx];
       const ex = chData?.exercises?.[exId];
       const meta = state.flatExercises.find(x => x.id === exId);
@@ -3366,8 +3369,22 @@
           content: questionToText(q)
         }))
       };
-      sessionStorage.setItem('book_import_payload', JSON.stringify(payload));
       const mainOrigin = window.location.origin === 'http://localhost:3001' ? 'http://localhost:3000' : 'https://n-thi-v-o-10.vercel.app';
+
+      showBookToast('⏳ Đang chuyển bộ câu hỏi sang trình Soạn đề giao lớp...');
+      try {
+        const res = await apiFetch('/api/book/teacher/import-draft', {
+          method: 'POST',
+          body: JSON.stringify(payload)
+        });
+        if (res && res.draftId) {
+          openPeerWithSso(`${mainOrigin}/teacher/assignment-create.html?action=from-book&draftId=${encodeURIComponent(res.draftId)}`, false);
+          return;
+        }
+      } catch (err) {
+        showBookToast('⚠️ Lỗi lưu nháp chuyển đề: ' + err.message);
+      }
+      sessionStorage.setItem('book_import_payload', JSON.stringify(payload));
       openPeerWithSso(`${mainOrigin}/teacher/assignment-create.html?action=from-book`, false);
     }
 
