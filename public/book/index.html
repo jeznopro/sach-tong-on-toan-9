@@ -1386,7 +1386,9 @@
       <button type="button" class="tb-btn hide-mobile" onclick="document.getElementById('import-progress-file').click()" title="Nhập lại tiến độ từ tệp JSON">📂</button>
       <input type="file" id="import-progress-file" accept=".json" style="display:none;" onchange="importProgressJson(event)">
       <a href="/teacher/book-submissions.html" id="btn-teacher-submissions" class="tb-btn" style="display:none;" title="Xem bài nộp của học sinh & Kho đáp án (Chỉ GV)">📥 <span class="hide-mobile">Bài nộp HS</span></a>
+      <a href="#" id="btn-user-profile" class="tb-btn" style="display:none;" title="Hồ sơ & quản lý thông tin">👤 <span class="hide-mobile" id="btn-user-profile-name">Hồ sơ</span></a>
       <a href="/" id="btn-back-portal" class="tb-btn" style="display:none;" title="Quay về cổng học tập">🏠 <span class="hide-mobile">Cổng Web</span></a>
+      <button type="button" id="btn-book-logout" class="tb-btn" style="display:none;" onclick="logoutBookSynced()" title="Đăng xuất khỏi cả 2 hệ thống">🚪</button>
     </div>
   </header>
 
@@ -1678,17 +1680,32 @@
       if (isWebOnline()) {
         const portalBtn = document.getElementById('btn-back-portal');
         const teacherSubBtn = document.getElementById('btn-teacher-submissions');
+        const profileBtn = document.getElementById('btn-user-profile');
+        const profileNameEl = document.getElementById('btn-user-profile-name');
+        const logoutBtn = document.getElementById('btn-book-logout');
         try {
           const authRes = await apiFetch('/api/auth/me');
           if (authRes && authRes.user) {
             state.user = authRes.user;
+            try { localStorage.setItem('user', JSON.stringify(authRes.user)); } catch (e) {}
+            const mainOrigin = window.location.origin === 'http://localhost:3001' ? 'http://localhost:3000' : 'https://n-thi-v-o-10.vercel.app';
             if (portalBtn) {
               portalBtn.style.display = 'inline-flex';
-              portalBtn.href = authRes.user.role === 'teacher' ? 'https://n-thi-v-o-10.vercel.app/teacher/index.html' : 'https://n-thi-v-o-10.vercel.app/student/index.html';
-            portalBtn.innerHTML = '🏠 <span class="hide-mobile">Web Ôn vào 10</span>';
+              portalBtn.href = authRes.user.role === 'teacher' ? `${mainOrigin}/teacher/index.html` : `${mainOrigin}/student/index.html`;
+              portalBtn.innerHTML = '🏠 <span class="hide-mobile">Web Ôn vào 10</span>';
+            }
+            if (profileBtn) {
+              profileBtn.style.display = 'inline-flex';
+              profileBtn.href = authRes.user.role === 'teacher' ? `${mainOrigin}/teacher/classes.html` : `${mainOrigin}/student/profile.html`;
+              const shortName = (authRes.user.full_name || 'Hồ sơ').trim().split(/\s+/).slice(-2).join(' ');
+              if (profileNameEl) profileNameEl.textContent = authRes.user.role === 'teacher' ? 'QL Học sinh' : shortName;
+              profileBtn.title = authRes.user.role === 'teacher' ? 'Quản lý Lớp & Thông tin Học sinh' : `Hồ sơ cá nhân (${authRes.user.full_name})`;
             }
             if (teacherSubBtn && authRes.user.role === 'teacher') {
               teacherSubBtn.style.display = 'inline-flex';
+            }
+            if (logoutBtn) {
+              logoutBtn.style.display = 'inline-flex';
             }
           }
         } catch (e) {
@@ -3296,6 +3313,46 @@
       if (msgsBox) msgsBox.scrollTop = msgsBox.scrollHeight;
     }
 
+    async function openPeerWithSso(targetHref, openNewTab = false) {
+      let u;
+      try { u = new URL(targetHref, window.location.origin); } catch (e) { window.location.href = targetHref; return; }
+      const nextPath = (u.pathname || '/') + (u.search || '') + (u.hash || '');
+      let popup = openNewTab ? window.open('about:blank', '_blank') : null;
+      if (state.user && isWebOnline()) {
+        try {
+          const res = await apiFetch('/api/auth/sso-ticket', { method: 'POST' });
+          if (res && res.ticket) {
+            const ssoUrl = `${u.origin}/api/auth/sso-exchange?ticket=${encodeURIComponent(res.ticket)}&next=${encodeURIComponent(nextPath)}`;
+            if (popup) popup.location.href = ssoUrl; else window.location.href = ssoUrl;
+            return;
+          }
+        } catch (e) {}
+      }
+      if (popup) popup.location.href = u.toString(); else window.location.href = u.toString();
+    }
+
+    async function logoutBookSynced() {
+      if (!confirm('Bạn có chắc chắn muốn đăng xuất khỏi cả 2 hệ thống không?')) return;
+      try { await apiFetch('/api/auth/logout', { method: 'POST' }); } catch (e) {}
+      try { localStorage.removeItem('token'); localStorage.removeItem('user'); } catch (e) {}
+      const mainOrigin = window.location.origin === 'http://localhost:3001' ? 'http://localhost:3000' : 'https://n-thi-v-o-10.vercel.app';
+      const returnUrl = window.location.origin + '/login.html';
+      window.location.href = `${mainOrigin}/api/auth/sso-logout?next=${encodeURIComponent(returnUrl)}`;
+    }
+
+    document.addEventListener('click', (e) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const link = e.target.closest('a[href]');
+      if (!link || !state.user) return;
+      try {
+        const u = new URL(link.href, window.location.origin);
+        if (u.origin !== window.location.origin && ['https://n-thi-v-o-10.vercel.app', 'http://localhost:3000'].includes(u.origin)) {
+          e.preventDefault();
+          openPeerWithSso(link.href, link.getAttribute('target') === '_blank');
+        }
+      } catch (err) {}
+    });
+
     function sendExerciseToAssignmentBuilder(exId) {
       const chData = state.chaptersCache[state.currentChapterIdx];
       const ex = chData?.exercises?.[exId];
@@ -3310,7 +3367,8 @@
         }))
       };
       sessionStorage.setItem('book_import_payload', JSON.stringify(payload));
-      window.location.href = 'https://n-thi-v-o-10.vercel.app/teacher/assignment-create.html?action=from-book';
+      const mainOrigin = window.location.origin === 'http://localhost:3001' ? 'http://localhost:3000' : 'https://n-thi-v-o-10.vercel.app';
+      openPeerWithSso(`${mainOrigin}/teacher/assignment-create.html?action=from-book`, false);
     }
 
     function changeFontSize(delta) {

@@ -151,7 +151,7 @@
     </form>
 
     <div class="note-box">
-      💡 Học sinh làm đến đâu tự động lưu lên đám mây đến đó; giáo viên đăng nhập sẽ có thêm mục <b>Bài nộp HS &amp; Kho Đáp án (Tập 1 &amp; Tập 2)</b>.
+      🔗 <b>Đăng nhập liên thông 2 chiều:</b> Dùng chung 1 tài khoản với <b>Web Ôn thi vào 10</b> — khi bấm chuyển giữa 2 trang hệ thống sẽ tự động đăng nhập mà không cần nhập lại mật khẩu.
     </div>
 
     <div class="footer-links">
@@ -164,6 +164,12 @@
     const form = document.getElementById('login-form');
     const errBox = document.getElementById('err-box');
     const submitBtn = document.getElementById('submit-btn');
+
+    const ssoErr = new URLSearchParams(window.location.search).get('sso_err');
+    if (ssoErr) {
+      errBox.textContent = 'Phiên liên thông đã hết hạn hoặc không hợp lệ. Vui lòng đăng nhập lại.';
+      errBox.style.display = 'block';
+    }
 
     // Nếu đã đăng nhập sẵn thì chuyển thẳng vào sách
     fetch('/api/auth/me', { credentials: 'include' })
@@ -196,6 +202,10 @@
         if (!res.ok || !data.success) {
           throw new Error(data.message || 'Đăng nhập thất bại.');
         }
+        try {
+          if (data.token) localStorage.setItem('token', data.token);
+          if (data.user) localStorage.setItem('user', JSON.stringify(data.user));
+        } catch (e) {}
         const next = new URLSearchParams(window.location.search).get('next');
         window.location.href = (next && next.startsWith('/')) ? next : '/';
       } catch (err) {

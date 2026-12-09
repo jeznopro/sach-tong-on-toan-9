@@ -183,7 +183,7 @@ async function checkAuthAndLoad(expectedRole = null) {
       userAvatarEl.setAttribute('title', `${user.full_name} (${user.role === 'teacher' ? 'Giáo viên Toán' : 'Học sinh'})`);
     }
 
-    // Gắn sự kiện nút đăng xuất
+    // Gắn sự kiện nút đăng xuất (đồng bộ 2 chiều giữa Web Sách Tổng Ôn 9 & Web Ôn vào 10)
     const logoutBtn = document.getElementById('logout-btn');
     if (logoutBtn) {
       logoutBtn.innerHTML = '🚪';
@@ -191,15 +191,9 @@ async function checkAuthAndLoad(expectedRole = null) {
       logoutBtn.setAttribute('aria-label', 'Đăng xuất');
       logoutBtn.onclick = async (e) => {
         e.preventDefault();
-        const confirmLogout = await showConfirm('Đăng xuất', 'Bạn có chắc chắn muốn đăng xuất khỏi hệ thống không?');
+        const confirmLogout = await showConfirm('Đăng xuất', 'Bạn có chắc chắn muốn đăng xuất khỏi cả 2 hệ thống không?');
         if (confirmLogout) {
-          try {
-            await apiRequest('/api/auth/logout', { method: 'POST' });
-          } catch (e) {
-            // bỏ qua
-          }
-          localStorage.clear();
-          window.location.href = '/login.html';
+          await performSyncedLogout();
         }
       };
     }
@@ -599,4 +593,103 @@ document.addEventListener('DOMContentLoaded', () => {
     setTimeout(() => cleanOrRestoreEmojis(true), 300);
     setTimeout(() => cleanOrRestoreEmojis(true), 1200);
   }
+});
+
+// ============================================================
+// ĐĂNG NHẬP / ĐĂNG XUẤT LIÊN THÔNG 2 CHIỀU (CROSS-SITE SSO)
+// ============================================================
+const SSO_MAIN_ORIGIN = 'https://n-thi-v-o-10.vercel.app';
+const SSO_BOOK_ORIGIN = 'https://sach-tong-on-toan-9.vercel.app';
+
+function getPeerOrigin() {
+  const cur = window.location.origin;
+  if (cur === SSO_MAIN_ORIGIN) return SSO_BOOK_ORIGIN;
+  if (cur === SSO_BOOK_ORIGIN) return SSO_MAIN_ORIGIN;
+  if (cur === 'http://localhost:3000') return 'http://localhost:3001';
+  if (cur === 'http://localhost:3001') return 'http://localhost:3000';
+  return SSO_MAIN_ORIGIN;
+}
+
+function isPeerSiteUrl(href) {
+  if (!href) return false;
+  try {
+    const u = new URL(href, window.location.origin);
+    if (u.origin === window.location.origin) return false;
+    return [SSO_MAIN_ORIGIN, SSO_BOOK_ORIGIN, 'http://localhost:3000', 'http://localhost:3001'].includes(u.origin);
+  } catch (e) {
+    return false;
+  }
+}
+
+async function openCrossSiteWithSso(targetHref, openNewTab = false) {
+  let u;
+  try {
+    u = new URL(targetHref, window.location.origin);
+  } catch (e) {
+    window.location.href = targetHref;
+    return;
+  }
+
+  const nextPath = (u.pathname || '/') + (u.search || '') + (u.hash || '');
+  let popup = null;
+  if (openNewTab) {
+    popup = window.open('about:blank', '_blank');
+  }
+
+  try {
+    const headers = { 'Accept': 'application/json' };
+    const token = localStorage.getItem('token');
+    if (token) headers['Authorization'] = 'Bearer ' + token;
+    const resp = await fetch('/api/auth/sso-ticket', {
+      method: 'POST',
+      headers,
+      credentials: 'include'
+    });
+    const data = await resp.json();
+    if (resp.ok && data && data.ticket) {
+      const ssoUrl = `${u.origin}/api/auth/sso-exchange?ticket=${encodeURIComponent(data.ticket)}&next=${encodeURIComponent(nextPath)}`;
+      if (popup) {
+        popup.location.href = ssoUrl;
+      } else {
+        window.location.href = ssoUrl;
+      }
+      return;
+    }
+  } catch (e) {}
+
+  if (popup) {
+    popup.location.href = u.toString();
+  } else {
+    window.location.href = u.toString();
+  }
+}
+
+async function performSyncedLogout() {
+  try {
+    await apiRequest('/api/auth/logout', { method: 'POST' });
+  } catch (e) {}
+  try {
+    localStorage.removeItem('token');
+    localStorage.removeItem('user');
+  } catch (e) {}
+
+  const peer = getPeerOrigin();
+  const returnUrl = window.location.origin + '/login.html';
+  if (peer && peer !== window.location.origin && window.location.protocol.startsWith('http')) {
+    window.location.href = `${peer}/api/auth/sso-logout?next=${encodeURIComponent(returnUrl)}`;
+  } else {
+    window.location.href = '/login.html';
+  }
+}
+
+document.addEventListener('click', (e) => {
+  if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const link = e.target.closest('a[href]');
+  if (!link) return;
+  const href = link.getAttribute('href');
+  if (!isPeerSiteUrl(href)) return;
+  if (!localStorage.getItem('token') && !localStorage.getItem('user')) return;
+  e.preventDefault();
+  const openNewTab = link.getAttribute('target') === '_blank';
+  openCrossSiteWithSso(link.href, openNewTab);
 });
