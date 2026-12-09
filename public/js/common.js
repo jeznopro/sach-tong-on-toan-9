@@ -339,6 +339,22 @@ function enforceIconOnlyNavbar() {
     logoutBtn.setAttribute('title', 'Đăng xuất');
     logoutBtn.setAttribute('aria-label', 'Đăng xuất');
   }
+
+  // 5. Hỗ trợ lăn chuột cuộn ngang cho thanh menu khi nhiều mục & tự căn mục active vào khung nhìn
+  document.querySelectorAll('.nav-menu, .student-nav-menu').forEach(menu => {
+    if (menu.dataset.hscrollBound) return;
+    menu.dataset.hscrollBound = '1';
+    menu.addEventListener('wheel', (e) => {
+      if (menu.scrollWidth > menu.clientWidth && Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+        e.preventDefault();
+        menu.scrollLeft += e.deltaY;
+      }
+    }, { passive: false });
+    const activeItem = menu.querySelector('a.active');
+    if (activeItem) {
+      try { activeItem.scrollIntoView({ inline: 'nearest', block: 'nearest' }); } catch (e) {}
+    }
+  });
 }
 
 function cleanOrRestoreEmojis(isMinimal) {

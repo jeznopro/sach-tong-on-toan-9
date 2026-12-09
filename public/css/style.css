@@ -1319,17 +1319,24 @@ h1, h2, h3, h4, .brand-text h1, .page-title h2, .card-title, .stat-info h3 {
   gap: 16px;
 }
 
+.nav-container > nav {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+}
+
 .nav-brand {
   display: flex;
   align-items: center;
-  gap: 0;
+  gap: 10px;
   text-decoration: none;
   color: var(--text-main);
+  flex-shrink: 0;
 }
 
 .brand-logo {
-  width: 42px;
-  height: 42px;
+  width: 40px;
+  height: 40px;
   background: var(--primary);
   color: #fff;
   border-radius: 10px;
@@ -1337,7 +1344,7 @@ h1, h2, h3, h4, .brand-text h1, .page-title h2, .card-title, .stat-info h3 {
   align-items: center;
   justify-content: center;
   font-weight: 800;
-  font-size: 1.35rem;
+  font-size: 1.3rem;
   box-shadow: 0 1px 3px rgba(48, 46, 41, 0.12);
   transition: transform 0.15s ease;
   cursor: pointer;
@@ -1347,37 +1354,93 @@ h1, h2, h3, h4, .brand-text h1, .page-title h2, .card-title, .stat-info h3 {
   transform: scale(1.05);
 }
 
-/* Ẩn hoàn toàn chữ thương hiệu và chữ các menu trên thanh điều hướng trên cùng */
+/* Hiển thị đầy đủ chữ menu + cuộn ngang mượt khi thanh điều hướng dài */
 .navbar .brand-text {
-  display: none !important;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+.navbar .brand-text h1 {
+  font-size: 1.02rem;
+  font-weight: 800;
+  margin: 0;
+  color: var(--text-main);
+}
+.navbar .brand-text p {
+  font-size: 0.72rem;
+  margin: 0;
+  color: var(--text-muted);
 }
 
 .navbar .nav-text {
-  display: none !important;
+  display: inline !important;
+  white-space: nowrap !important;
 }
 
 .navbar .user-info {
-  display: none !important;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.18;
+  white-space: nowrap;
+}
+.navbar .user-name {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+.navbar .user-role {
+  font-size: 0.7rem;
+  color: var(--text-muted);
 }
 
 .nav-menu, .student-nav-menu {
   display: flex !important;
   align-items: center !important;
-  gap: 10px !important;
+  flex-wrap: nowrap !important;
+  gap: 8px !important;
   list-style: none !important;
   margin: 0 !important;
-  padding: 0 !important;
+  padding: 5px 2px 6px !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-color) transparent;
+}
+.nav-menu::-webkit-scrollbar,
+.student-nav-menu::-webkit-scrollbar {
+  height: 5px;
+}
+.nav-menu::-webkit-scrollbar-track,
+.student-nav-menu::-webkit-scrollbar-track {
+  background: transparent;
+}
+.nav-menu::-webkit-scrollbar-thumb,
+.student-nav-menu::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 999px;
+}
+.nav-menu::-webkit-scrollbar-thumb:hover,
+.student-nav-menu::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+.nav-menu li, .student-nav-menu li {
+  flex-shrink: 0 !important;
 }
 
 .nav-link, .student-nav-menu li a {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  width: 42px !important;
-  height: 42px !important;
-  padding: 0 !important;
+  width: auto !important;
+  height: 38px !important;
+  padding: 0 13px !important;
+  gap: 7px !important;
   border-radius: 10px !important;
-  font-size: 1.25rem !important;
+  font-size: 0.87rem !important;
+  font-weight: 600 !important;
+  white-space: nowrap !important;
   color: var(--text-main) !important;
   background: var(--bg-card) !important;
   border: 1.5px solid var(--border-color) !important;
@@ -1389,7 +1452,7 @@ h1, h2, h3, h4, .brand-text h1, .page-title h2, .card-title, .stat-info h3 {
 }
 
 .nav-link .nav-icon, .student-nav-menu li a .nav-icon {
-  font-size: 1.25rem !important;
+  font-size: 1.05rem !important;
   line-height: 1 !important;
   display: inline-flex !important;
   align-items: center !important;
@@ -1400,8 +1463,8 @@ h1, h2, h3, h4, .brand-text h1, .page-title h2, .card-title, .stat-info h3 {
   color: var(--primary) !important;
   border-color: var(--primary) !important;
   background-color: var(--bg-card-hover) !important;
-  transform: translateY(-2px) scale(1.05) !important;
-  box-shadow: 0 4px 12px rgba(48, 46, 41, 0.1) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 3px 10px rgba(48, 46, 41, 0.09) !important;
 }
 
 .nav-link.active, .student-nav-menu li a.active {
@@ -1421,9 +1484,17 @@ h1, h2, h3, h4, .brand-text h1, .page-title h2, .card-title, .stat-info h3 {
 .user-badge {
   display: inline-flex !important;
   align-items: center !important;
+  gap: 8px !important;
   padding: 0 !important;
   background: transparent !important;
   border: none !important;
+}
+
+@media (max-width: 1120px) {
+  .navbar .brand-text,
+  .navbar .user-info {
+    display: none !important;
+  }
 }
 
 .user-avatar {
@@ -1928,22 +1999,27 @@ textarea.form-control {
 /* RESPONSIVE FOR MOBILE */
 @media (max-width: 768px) {
   .nav-menu {
-    display: none;
+    display: none !important;
     position: absolute;
     top: 60px;
     left: 0;
     right: 0;
     background: var(--bg-card);
     flex-direction: column;
-    padding: 16px;
+    padding: 16px !important;
     border-bottom: 1px solid var(--border-color);
     box-shadow: 0 10px 25px rgba(0,0,0,0.1);
     z-index: 999;
     gap: 8px !important;
+    overflow-x: visible !important;
   }
 
   .nav-menu.show {
     display: flex !important;
+  }
+
+  .nav-menu.show li {
+    width: 100%;
   }
 
   .nav-menu.show .nav-link {
