@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sách Tổng Ôn Toán 9 – Tập 1 | Bàn Học Tương Tác</title>
+  <title>Sách Tổng Ôn Toán 9 – Tập 1 &amp; Tập 2 | Bàn Học Tương Tác</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -349,6 +349,127 @@
     .toc-ex-badge.done { background: var(--success-light); color: var(--success); border-color: var(--success); }
     .toc-ex-badge.working { background: var(--warning-light); color: var(--warning); border-color: var(--warning); }
     .toc-ex-badge.idonly { background: var(--bg-subtle); color: var(--text-muted); }
+    .toc-ex-badge.theory { background: var(--primary-light); color: var(--primary); border-color: var(--primary); font-weight: 700; }
+
+    /* VOLUME SWITCHER */
+    .vol-switcher {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      background: var(--bg-card);
+      padding: 3px;
+      border-radius: 9px;
+      border: 1.5px solid var(--border-color);
+    }
+    .vol-btn {
+      padding: 5px 6px;
+      border-radius: 6px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .vol-btn:hover { color: var(--text-main); background: var(--bg-subtle); }
+    .vol-btn.active { background: var(--primary); color: #fff; box-shadow: var(--shadow-sm); }
+
+    .topbar-vol-group {
+      display: inline-flex;
+      gap: 3px;
+      padding: 2px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      margin-left: 6px;
+      flex-shrink: 0;
+    }
+    .topbar-vol-btn {
+      padding: 4px 9px;
+      border: none;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .topbar-vol-btn:hover { color: var(--text-main); }
+    .topbar-vol-btn.active { background: var(--primary); color: #fff; }
+
+    .toc-vol-divider {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--primary);
+      padding: 8px 6px 5px;
+      margin-top: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .toc-vol-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border-color);
+    }
+
+    /* THEORY VIEW CARD */
+    .theory-doc-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-color);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .theory-h1 {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 20px 0 10px;
+      padding-bottom: 5px;
+      border-bottom: 1.5px solid var(--border-color);
+    }
+    .theory-h1:first-child { margin-top: 0; }
+    .theory-h2 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 14px 0 6px;
+    }
+    .theory-p {
+      margin: 6px 0;
+      line-height: 1.7;
+    }
+    .theory-p.center { text-align: center; }
+    .theory-example-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin: 12px 0;
+    }
+    .theory-example-box > div { margin: 4px 0; line-height: 1.65; }
+    .theory-note-box {
+      background: var(--warning-light);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--warning);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin: 12px 0;
+    }
+    .theory-note-box > div { margin: 4px 0; line-height: 1.65; }
 
     /* MAIN CONTENT */
     .book-main {
@@ -1241,9 +1362,14 @@
       <div class="brand-pill">
         <div class="brand-icon">📚</div>
         <div class="brand-title-wrap">
-          <div class="brand-title" id="book-main-title">Sách Tổng Ôn Toán 9 – Tập 1</div>
-          <div class="brand-sub" id="book-sub-title">8 Chương • 55 Chủ đề • 2.139 câu hỏi</div>
+          <div class="brand-title" id="book-main-title">Sách Tổng Ôn Toán 9 – Tập 1 &amp; 2</div>
+          <div class="brand-sub" id="book-sub-title">15 Chương • 86 Chủ đề • 4.142 câu hỏi</div>
         </div>
+      </div>
+      <div class="topbar-vol-group hide-mobile" id="topbar-vol-group" role="tablist" aria-label="Chọn tập sách">
+        <button type="button" class="topbar-vol-btn" data-vol="1" onclick="setActiveVolume('1')">📗 Tập 1</button>
+        <button type="button" class="topbar-vol-btn" data-vol="2" onclick="setActiveVolume('2')">📘 Tập 2</button>
+        <button type="button" class="topbar-vol-btn active" data-vol="all" onclick="setActiveVolume('all')">Cả 2 tập</button>
       </div>
     </div>
 
@@ -1267,10 +1393,16 @@
   <div class="book-shell">
     <aside class="book-sidebar" id="book-sidebar">
       <div class="sidebar-controls">
-        <input type="text" class="search-box" id="toc-search-input" placeholder="🔍 Tìm chủ đề, bài, mã ID (499002)...">
+        <div class="vol-switcher" id="sidebar-vol-switcher" role="tablist" aria-label="Chọn tập sách">
+          <button type="button" class="vol-btn" data-vol="1" onclick="setActiveVolume('1')">📗 Tập 1</button>
+          <button type="button" class="vol-btn" data-vol="2" onclick="setActiveVolume('2')">📘 Tập 2</button>
+          <button type="button" class="vol-btn active" data-vol="all" onclick="setActiveVolume('all')">📚 Cả 2 tập</button>
+        </div>
+        <input type="text" class="search-box" id="toc-search-input" placeholder="🔍 Tìm chủ đề, bài, mã ID (499002, 425002)...">
         <div class="toc-filters">
-          <button type="button" class="toc-chip active" data-filter="all" onclick="setTocFilter('all')">Tất cả (153)</button>
-          <button type="button" class="toc-chip" data-filter="exercises" onclick="setTocFilter('exercises')">Có bài tập (115)</button>
+          <button type="button" class="toc-chip active" id="chip-filter-all" data-filter="all" onclick="setTocFilter('all')">Tất cả</button>
+          <button type="button" class="toc-chip" id="chip-filter-exercises" data-filter="exercises" onclick="setTocFilter('exercises')">Có bài tập</button>
+          <button type="button" class="toc-chip" id="chip-filter-theory" data-filter="theory" onclick="setTocFilter('theory')">📖 Lý thuyết</button>
           <button type="button" class="toc-chip" data-filter="working" onclick="setTocFilter('working')">Đang làm</button>
           <button type="button" class="toc-chip" data-filter="done" onclick="setTocFilter('done')">Đã xong</button>
           <button type="button" class="toc-chip" data-filter="flagged" onclick="setTocFilter('flagged')">⭐ Đánh dấu</button>
@@ -1327,8 +1459,9 @@
       flatExercises: [],
       currentExId: null,
       currentChapterIdx: 0,
-      expandedChapters: { 0: true },
+      expandedChapters: { 0: true, 8: true },
       expandedTopics: {},
+      activeVolume: 'all', // '1' | '2' | 'all'
       tocFilter: 'all',
       searchQuery: '',
       viewMode: 'scroll', // 'scroll' | 'focus'
@@ -1598,10 +1731,13 @@
       state.manifest = await loadManifest();
       state.flatExercises = [];
       for (const ch of state.manifest.chapters) {
+        const chVol = ch.volume || (ch.chapterIdx >= 8 ? 2 : 1);
+        ch.volume = chVol;
         for (const tp of ch.topics) {
           for (const ex of tp.exercises) {
             state.flatExercises.push({
               ...ex,
+              volume: chVol,
               chapterIdx: ch.chapterIdx,
               chapterTitle: ch.title,
               topicIdx: tp.topicIdx,
@@ -1611,14 +1747,30 @@
         }
       }
 
-      updateGlobalProgressUi();
+      // Restore active volume from URL (?vol=2 / ?tap=2) or localStorage
+      const urlParams = new URLSearchParams(window.location.search);
+      const qVol = urlParams.get('vol') || urlParams.get('tap');
+      const savedVol = localStorage.getItem('book_active_volume');
+      if (qVol === '1' || qVol === '2' || qVol === 'all') {
+        state.activeVolume = qVol;
+      } else if (savedVol === '1' || savedVol === '2' || savedVol === 'all') {
+        state.activeVolume = savedVol;
+      }
 
       // Restore last opened exercise or URL hash
       const hashId = (window.location.hash || '').replace(/^#/, '');
       const lastId = localStorage.getItem('book_toan9_last_ex');
-      const initialEx = state.flatExercises.find(x => x.id === hashId)
-        || state.flatExercises.find(x => x.id === lastId)
-        || state.flatExercises[0];
+      let initialEx = state.flatExercises.find(x => x.id === hashId);
+      if (initialEx && state.activeVolume !== 'all' && String(initialEx.volume) !== state.activeVolume) {
+        state.activeVolume = String(initialEx.volume);
+      }
+      if (!initialEx) {
+        const volList = getVisibleVolumeExercises();
+        initialEx = volList.find(x => x.id === lastId) || volList[0] || state.flatExercises[0];
+      }
+
+      syncVolumeButtonsUi();
+      updateGlobalProgressUi();
 
       if (initialEx) {
         state.expandedChapters[initialEx.chapterIdx] = true;
@@ -1628,17 +1780,84 @@
       renderToc();
     }
 
+    function getVisibleVolumeChapters() {
+      if (!state.manifest) return [];
+      if (state.activeVolume === 'all') return state.manifest.chapters;
+      const vNum = Number(state.activeVolume);
+      return state.manifest.chapters.filter(c => (c.volume || (c.chapterIdx >= 8 ? 2 : 1)) === vNum);
+    }
+
+    function getVisibleVolumeExercises() {
+      if (state.activeVolume === 'all') return state.flatExercises;
+      const vNum = Number(state.activeVolume);
+      return state.flatExercises.filter(x => x.volume === vNum);
+    }
+
+    function syncVolumeButtonsUi() {
+      document.querySelectorAll('.vol-btn, .topbar-vol-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.vol === state.activeVolume);
+      });
+    }
+
+    async function setActiveVolume(vol) {
+      if (vol !== '1' && vol !== '2' && vol !== 'all') return;
+      state.activeVolume = vol;
+      localStorage.setItem('book_active_volume', vol);
+      syncVolumeButtonsUi();
+      updateGlobalProgressUi();
+
+      const volExs = getVisibleVolumeExercises();
+      const curInVol = volExs.some(x => x.id === state.currentExId);
+      if (!curInVol && volExs.length > 0) {
+        const first = volExs[0];
+        state.expandedChapters[first.chapterIdx] = true;
+        state.expandedTopics[`${first.chapterIdx}_${first.topicIdx}`] = true;
+        await selectExercise(first.id);
+      } else {
+        renderToc();
+      }
+    }
+
     function updateGlobalProgressUi() {
       if (!state.manifest) return;
+      const visChapters = getVisibleVolumeChapters();
+      const visExs = getVisibleVolumeExercises();
       let doneQs = 0;
-      for (const ex of state.flatExercises) {
+      let totalQs = 0;
+      let exWithQs = 0;
+      let theoryCnt = 0;
+      for (const ex of visExs) {
+        totalQs += ex.questionCount || 0;
+        if (ex.isTheory) theoryCnt++;
+        else if (!ex.isOnlineIdOnly) exWithQs++;
         const p = state.progress[ex.id];
         if (p && Array.isArray(p.completed)) {
           doneQs += p.completed.length;
         }
       }
-      const totalQs = state.manifest.totalQuestions || 2139;
+      const topicCnt = visChapters.reduce((acc, c) => acc + (c.topics?.length || 0), 0);
+
+      const titleEl = document.getElementById('book-main-title');
+      const subEl = document.getElementById('book-sub-title');
+      if (titleEl) {
+        if (state.activeVolume === '1') titleEl.textContent = 'Sách Tổng Ôn Toán 9 – Tập 1';
+        else if (state.activeVolume === '2') titleEl.textContent = 'Sách Tổng Ôn Toán 9 – Tập 2';
+        else titleEl.textContent = 'Sách Tổng Ôn Toán 9 – Tập 1 & 2';
+      }
+      if (subEl) {
+        subEl.textContent = `${visChapters.length} Chương • ${topicCnt} Chủ đề • ${totalQs.toLocaleString('vi-VN')} câu hỏi`;
+      }
       document.getElementById('global-progress-pill').textContent = `✅ ${doneQs} / ${totalQs.toLocaleString('vi-VN')}`;
+
+      const chipAll = document.getElementById('chip-filter-all');
+      const chipEx = document.getElementById('chip-filter-exercises');
+      const chipTh = document.getElementById('chip-filter-theory');
+      if (chipAll) chipAll.textContent = `Tất cả (${visExs.length})`;
+      if (chipEx) chipEx.textContent = `Có bài tập (${exWithQs})`;
+      if (chipTh) {
+        chipTh.textContent = `📖 Lý thuyết (${theoryCnt})`;
+        chipTh.style.display = theoryCnt > 0 ? 'inline-block' : 'none';
+      }
     }
 
     function setTocFilter(f) {
@@ -1665,7 +1884,8 @@
       const ansCnt = p?.answers ? Object.keys(p.answers).length : 0;
       const flagCnt = p?.flagged?.length || 0;
 
-      if (state.tocFilter === 'exercises' && ex.isOnlineIdOnly) return false;
+      if (state.tocFilter === 'exercises' && (ex.isOnlineIdOnly || ex.isTheory)) return false;
+      if (state.tocFilter === 'theory' && !ex.isTheory) return false;
       if (state.tocFilter === 'done' && !(ex.questionCount > 0 && doneCnt >= ex.questionCount)) return false;
       if (state.tocFilter === 'working' && !((doneCnt > 0 || ansCnt > 0) && doneCnt < ex.questionCount)) return false;
       if (state.tocFilter === 'flagged' && flagCnt === 0) return false;
@@ -1684,7 +1904,9 @@
       const q = state.searchQuery;
 
       let html = '';
-      for (const ch of state.manifest.chapters) {
+      let lastVolRendered = null;
+      const visChapters = getVisibleVolumeChapters();
+      for (const ch of visChapters) {
         let chDone = 0;
         let chTotal = ch.questionCount || 0;
         const chMatchText = q && ch.title.toLowerCase().includes(q);
@@ -1721,7 +1943,9 @@
             const isDone = ex.questionCount > 0 && doneCnt >= ex.questionCount;
             const isWorking = !isDone && (doneCnt > 0 || (p?.answers && Object.keys(p.answers).length > 0));
             let badgeHtml = '';
-            if (ex.isOnlineIdOnly) {
+            if (ex.isTheory) {
+              badgeHtml = `<span class="toc-ex-badge theory">Lý thuyết</span>`;
+            } else if (ex.isOnlineIdOnly) {
               badgeHtml = `<span class="toc-ex-badge idonly">Mã ID</span>`;
             } else if (isDone) {
               badgeHtml = `<span class="toc-ex-badge done">✓ ${doneCnt}/${ex.questionCount}</span>`;
@@ -1756,6 +1980,12 @@
         }
 
         if (visibleTopics === 0) continue;
+
+        const chVol = ch.volume || (ch.chapterIdx >= 8 ? 2 : 1);
+        if (state.activeVolume === 'all' && chVol !== lastVolRendered) {
+          lastVolRendered = chVol;
+          html += `<div class="toc-vol-divider">${chVol === 1 ? '📗 TẬP 1 · CHƯƠNG 0 – CHƯƠNG 7' : '📘 TẬP 2 · CHƯƠNG 8 – CHƯƠNG 14'}</div>`;
+        }
 
         const isOpen = Boolean(q || state.tocFilter !== 'all' || state.expandedChapters[ch.chapterIdx]);
         const pct = chTotal > 0 ? Math.min(100, Math.round((chDone / chTotal) * 100)) : 0;
@@ -1810,11 +2040,50 @@
       document.getElementById('book-main').scrollTop = 0;
     }
 
+    function renderTheoryBlocksHtml(blocks) {
+      if (!blocks || !blocks.length) return '';
+      return blocks.map(b => {
+        if (b.type === 'h1') {
+          return `<h2 class="theory-h1">${fixInlineImgSrcs(b.html)}</h2>`;
+        }
+        if (b.type === 'h2') {
+          return `<h3 class="theory-h2">${fixInlineImgSrcs(b.html)}</h3>`;
+        }
+        if (b.type === 'p') {
+          const indentPx = b.indent ? Math.min(36, Math.round(b.indent * 22)) : 0;
+          const styleAttr = indentPx ? ` style="padding-left:${indentPx}px;"` : '';
+          return `<div class="theory-p ${b.center ? 'center' : ''}"${styleAttr}>${fixInlineImgSrcs(b.html)}</div>`;
+        }
+        if (b.type === 'example') {
+          return `<div class="theory-example-box">${(b.lines || []).map(ln => `<div>${fixInlineImgSrcs(ln)}</div>`).join('')}</div>`;
+        }
+        if (b.type === 'note') {
+          return `<div class="theory-note-box">${(b.lines || []).map(ln => `<div>${fixInlineImgSrcs(ln)}</div>`).join('')}</div>`;
+        }
+        if (b.type === 'img') {
+          const src = resolveImgSrc(b.src);
+          return `<img class="q-img" src="${escapeHtml(src)}" alt="Hình minh họa" loading="lazy" onclick="openLightbox(this.src)">`;
+        }
+        if (b.type === 'subparts') {
+          const colsClass = b.cols >= 3 ? 'cols-3' : (b.cols === 2 ? 'cols-2' : 'cols-1');
+          return `<div class="subparts-grid ${colsClass}">` +
+            b.items.map(it => `<div class="subpart-item">${it.label ? `<strong>${escapeHtml(it.label)}</strong> ` : ''}${fixInlineImgSrcs(it.html)}</div>`).join('') +
+            `</div>`;
+        }
+        if (b.type === 'table') {
+          return `<div class="book-table-wrap"><table class="book-table ${b.borderless ? 'borderless' : ''}">` +
+            b.rows.map(r => `<tr>` + r.map(c => `<td>${fixInlineImgSrcs(c)}</td>`).join('') + `</tr>`).join('') +
+            `</table></div>`;
+        }
+        return '';
+      }).join('');
+    }
+
     function renderStemBlocksHtml(blocks) {
       if (!blocks || !blocks.length) return '';
       return blocks.map(b => {
         if (b.type === 'p') {
-          return `<div class="stem-p">${b.html}</div>`;
+          return `<div class="stem-p">${fixInlineImgSrcs(b.html)}</div>`;
         }
         if (b.type === 'img') {
           const src = resolveImgSrc(b.src);
@@ -2194,15 +2463,17 @@
       const container = document.getElementById('book-content-inner');
       if (!ex) return;
 
-      const flatIdx = state.flatExercises.findIndex(x => x.id === ex.id);
-      const prevEx = flatIdx > 0 ? state.flatExercises[flatIdx - 1] : null;
-      const nextEx = flatIdx >= 0 && flatIdx < state.flatExercises.length - 1 ? state.flatExercises[flatIdx + 1] : null;
+      const navList = getVisibleVolumeExercises();
+      const flatIdx = navList.findIndex(x => x.id === ex.id);
+      const prevEx = flatIdx > 0 ? navList[flatIdx - 1] : null;
+      const nextEx = flatIdx >= 0 && flatIdx < navList.length - 1 ? navList[flatIdx + 1] : null;
 
       const p = state.progress[ex.id] || { completed: [], flagged: [] };
       const doneCnt = Array.isArray(p.completed) ? p.completed.length : 0;
 
       const exSub = state.submissions[ex.id] || null;
-      const isOnlineEx = !ex.isOnlineIdOnly;
+      const isTheoryEx = Boolean(ex.isTheory);
+      const isOnlineEx = !ex.isOnlineIdOnly && !isTheoryEx;
       const submitBtnLabel = exSub ? '🔄 Nộp lại bài &amp; Kiểm tra đáp án' : '📩 Nộp bài &amp; Kiểm tra đáp án';
       const studentSubmitBtn = isOnlineEx
         ? `<button type="button" class="tb-btn primary" onclick="submitCurrentExercise('${ex.id}')">${submitBtnLabel}</button>`
@@ -2278,7 +2549,25 @@
 
       // Questions body
       let questionsHtml = '';
-      if (ex.isOnlineIdOnly) {
+      if (isTheoryEx) {
+        const nextPractice = nextEx && !nextEx.isTheory && nextEx.chapterIdx === meta.chapterIdx && nextEx.topicIdx === meta.topicIdx ? nextEx : null;
+        questionsHtml = `
+          <section class="theory-doc-card">
+            ${renderTheoryBlocksHtml(ex.theoryBlocks)}
+          </section>
+          ${nextPractice ? `
+            <section class="ex-footer-submit-card">
+              <div>
+                <strong style="font-size:0.96rem;">Đã nắm vững Kiến thức nền tảng?</strong>
+                <div style="font-size:0.82rem; color:var(--text-muted);">
+                  Chuyển ngay sang phần <strong>${escapeHtml(nextPractice.title)}</strong> (${nextPractice.questionCount} câu hỏi) để luyện tập!
+                </div>
+              </div>
+              <button type="button" class="tb-btn primary" onclick="selectExercise('${nextPractice.id}')">✏️ Làm bài tập ngay ➡️</button>
+            </section>
+          ` : ''}
+        `;
+      } else if (ex.isOnlineIdOnly) {
         questionsHtml = `
           <div class="intro-card" style="text-align:center; padding: 28px;">
             <div style="font-size:2rem; margin-bottom:8px;">🔖</div>
@@ -2329,7 +2618,9 @@
               <div class="ex-meta-pills">
                 <span class="meta-pill">🔖 ID: ${escapeHtml(ex.bookId)}</span>
                 ${ex.pages ? `<span class="meta-pill">📖 ${escapeHtml(ex.pages)}</span>` : ''}
-                <span class="meta-pill green">✅ Hoàn thành: ${doneCnt} / ${ex.questionCount} câu</span>
+                ${isTheoryEx
+                  ? `<span class="meta-pill green">📘 Lý thuyết &amp; Ví dụ mẫu</span>`
+                  : `<span class="meta-pill green">✅ Hoàn thành: ${doneCnt} / ${ex.questionCount} câu</span>`}
                 ${ex.imageCount ? `<span class="meta-pill">🖼️ ${ex.imageCount} hình vẽ</span>` : ''}
               </div>
             </div>
@@ -2340,7 +2631,7 @@
           </div>
           <div class="ex-nav-actions">
             <button type="button" class="tb-btn" ${prevEx ? `onclick="selectExercise('${prevEx.id}')"` : 'disabled'}>⬅️ Bài trước</button>
-            <span style="font-size:0.82rem; color:var(--text-muted);">Bài ${flatIdx + 1} / ${state.flatExercises.length}</span>
+            <span style="font-size:0.82rem; color:var(--text-muted);">Mục ${flatIdx + 1} / ${navList.length}</span>
             <button type="button" class="tb-btn" ${nextEx ? `onclick="selectExercise('${nextEx.id}')"` : 'disabled'}>Bài tiếp ➡️</button>
           </div>
         </section>

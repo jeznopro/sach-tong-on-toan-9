@@ -68,7 +68,7 @@ app.get('/api/classes', authenticate, requireTeacher, async (req, res, next) => 
 // Phục vụ tệp tĩnh Frontend
 app.use(express.static(path.join(__dirname, '../public')));
 
-// Trang chính -> mở thẳng Sách Tổng Ôn Toán 9 – Tập 1
+// Trang chính -> mở thẳng Sách Tổng Ôn Toán 9 – Tập 1 & Tập 2
 app.get('/', (req, res) => {
   res.sendFile(path.join(__dirname, '../public/book/index.html'));
 });
@@ -89,7 +89,7 @@ app.use(errorHandler);
 
 if (require.main === module) {
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`📚 SÁCH TỔNG ÔN TOÁN 9 – TẬP 1 đang chạy tại http://localhost:${PORT}`);
+    console.log(`📚 SÁCH TỔNG ÔN TOÁN 9 – TẬP 1 & TẬP 2 đang chạy tại http://localhost:${PORT}`);
   });
 }
 

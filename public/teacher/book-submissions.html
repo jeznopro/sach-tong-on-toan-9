@@ -179,7 +179,7 @@
     <div class="page-header">
       <div class="page-title">
         <h2>📥 Bài nộp Sách Tổng Ôn 9 &amp; Kho Đáp án Chi tiết</h2>
-        <p>Xem bài giải tự luận + ảnh học sinh đã gửi và tra cứu/chỉnh sửa bộ đáp án 2.139 câu (chỉ Giáo viên xem)</p>
+        <p id="teacher-book-subtitle">Xem bài giải tự luận + ảnh học sinh đã gửi và tra cứu/chỉnh sửa kho đáp án Sách Tổng Ôn Toán 9 – Tập 1 &amp; Tập 2 (chỉ Giáo viên xem)</p>
       </div>
       <div class="page-actions" style="display:flex; gap:8px; flex-wrap:wrap;">
         <a href="/" class="btn btn-secondary">📚 Mở Sách Tổng Ôn</a>
@@ -188,7 +188,7 @@
 
     <div class="tab-bar">
       <button type="button" class="tab-btn active" id="tab-btn-subs" onclick="switchTab('subs')">📥 Bài học sinh đã nộp</button>
-      <button type="button" class="tab-btn" id="tab-btn-keys" onclick="switchTab('keys')">🔑 Kho Đáp án &amp; Lời giải chi tiết (2.139 câu)</button>
+      <button type="button" class="tab-btn" id="tab-btn-keys" onclick="switchTab('keys')">🔑 Kho Đáp án &amp; Lời giải chi tiết</button>
     </div>
 
     <!-- TAB 1: DANH SÁCH BÀI NỘP CỦA HỌC SINH -->
@@ -714,7 +714,7 @@
         if (chManifest && chManifest.topics) {
           for (const tp of chManifest.topics) {
             for (const exM of tp.exercises) {
-              if (!exM.isOnlineIdOnly) {
+              if (!exM.isOnlineIdOnly && !exM.isTheory) {
                 options.push(`<option value="${exM.id}">${escapeHtml(tp.title)} — ${escapeHtml(exM.title)} (${exM.questionCount} câu)</option>`);
               }
             }
@@ -849,12 +849,41 @@
       }
     }
 
+    function populateChapterDropdowns(manifest) {
+      if (!manifest || !Array.isArray(manifest.chapters)) return;
+      const subSel = document.getElementById('sub-filter-chapter');
+      const keySel = document.getElementById('key-chapter-select');
+      const tabKeysBtn = document.getElementById('tab-btn-keys');
+      if (tabKeysBtn && manifest.totalQuestions) {
+        tabKeysBtn.textContent = `🔑 Kho Đáp án & Lời giải chi tiết (${manifest.totalQuestions.toLocaleString('vi-VN')} câu)`;
+      }
+      const vol1 = manifest.chapters.filter(c => (c.volume || (c.chapterIdx >= 8 ? 2 : 1)) === 1 && c.questionCount > 0);
+      const vol2 = manifest.chapters.filter(c => (c.volume || (c.chapterIdx >= 8 ? 2 : 1)) === 2 && c.questionCount > 0);
+      const makeGroups = (includeAll) => {
+        let html = includeAll ? '<option value="">Tất cả các chương (Tập 1 &amp; Tập 2)</option>' : '';
+        if (vol1.length) {
+          html += '<optgroup label="📗 Tập 1 (Chương 0 – 6)">' +
+            vol1.map(c => `<option value="${c.chapterIdx}">${escapeHtml(c.title)} (${c.questionCount} câu)</option>`).join('') +
+            '</optgroup>';
+        }
+        if (vol2.length) {
+          html += '<optgroup label="📘 Tập 2 (Chương 8 – 14)">' +
+            vol2.map(c => `<option value="${c.chapterIdx}">${escapeHtml(c.title)} (${c.questionCount} câu)</option>`).join('') +
+            '</optgroup>';
+        }
+        return html;
+      };
+      if (subSel) subSel.innerHTML = makeGroups(true);
+      if (keySel) keySel.innerHTML = makeGroups(false);
+    }
+
     async function initPage() {
       const user = await checkAuthAndLoad('teacher');
       if (!user) return;
       try {
         const mRes = await fetch('/book/data/manifest.json');
         pageState.manifest = await mRes.json();
+        populateChapterDropdowns(pageState.manifest);
       } catch (e) {}
       await Promise.all([loadClassesFilter(), loadTeacherSubmissions()]);
     }
