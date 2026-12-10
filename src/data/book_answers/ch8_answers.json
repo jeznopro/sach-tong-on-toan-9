@@ -1,1 +1,388 @@
-{}
+{
+  "bookId": "toan9_tap1",
+  "chapterIdx": 8,
+  "chapterTitle": "Chương 8. Hàm số y = ax². Phương trình bậc hai một ẩn",
+  "answers": {
+    "ex_8_01_02_425003_q3": {
+      "type": "checklist",
+      "correctAnswer": {
+        "1": "Đ",
+        "2": "S",
+        "3": "Đ",
+        "4": "S"
+      },
+      "shortAnswer": "1-Đ, 2-S, 3-Đ, 4-S",
+      "solution": "1) Đúng: $x=-3 \\Rightarrow y=\\frac{1}{6}(-3)^2=1,5$. 2) Sai: $y=\\frac{1}{6}x^2 \\ge 0$ nên không thể bằng $-3$. 3) Đúng: hệ số $a=\\frac{1}{6}>0$ nên nghịch biến khi $x<0$. 4) Sai: GTNN của $y$ là $0$ khi $x=0$.",
+      "needsImageCheck": false
+    },
+    "ex_8_01_02_425003_q4": {
+      "type": "checklist",
+      "correctAnswer": {
+        "1": "Đ",
+        "2": "S",
+        "3": "Đ",
+        "4": "Đ"
+      },
+      "shortAnswer": "1-Đ, 2-S, 3-Đ, 4-Đ",
+      "solution": "1) Đúng: $R' = \\frac{1}{2}R \\Rightarrow S' = \\pi(\\frac{R}{2})^2 = \\frac{1}{4}S$. 2) Sai: $R$ tăng $5$ lần thì $S$ tăng $5^2 = 25$ lần. 3) Đúng: $S \\approx 3,14 \\cdot (0,75)^2 \\approx 1,77\\text{ m}^2$. 4) Đúng (lưu ý đơn vị chuẩn là $\\text{cm}$): $R = \\sqrt{\\frac{32}{3,14}} \\approx 3,19\\text{ cm}$.",
+      "needsImageCheck": false
+    },
+    "ex_8_01_04_425005_q1": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $y = -x^2$.",
+      "solution": "Thay $x=-3$ vào $y=-x^2$ ta được $y=-(-3)^2=-9$, đúng bằng tung độ điểm $M(-3;-9)$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_01_04_425005_q2": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $\\left(\\sqrt{3};6\\right)$.",
+      "solution": "Thay $x=\\sqrt{3}$ vào $y=2x^2$ ta được $y=2(\\sqrt{3})^2=6$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_8_01_04_425005_q3": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $20$.",
+      "solution": "Điểm $A(a;-1)\\in(P)\\Rightarrow -1=-\\frac{1}{4}a^2\\Rightarrow a^2=4$. Điểm $B(b;-4)\\in(P)\\Rightarrow -4=-\\frac{1}{4}b^2\\Rightarrow b^2=16$. Vậy $a^2+b^2=4+16=20$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q1": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $x^2 - 4 = 0.$",
+      "solution": "$x^2 - 4 = 0$ có dạng $ax^2+bx+c=0$ với $a=1\\ne 0, b=0, c=-4$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q2": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $\\left(2\\sqrt{2} - \\sqrt{8}\\right)z^2 + 3z + 5 = 0.$",
+      "solution": "Vì $2\\sqrt{2}-\\sqrt{8}=2\\sqrt{2}-2\\sqrt{2}=0$ nên hệ số $a=0$, phương trình trở thành $3z+5=0$ (bậc nhất). Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q3": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $2t(t + 1) = (t + 3)^2.$",
+      "solution": "Rút gọn D: $2t^2+2t=t^2+6t+9\\Leftrightarrow t^2-4t-9=0$ là phương trình bậc hai (A và C triệt tiêu $x^2, z^2$; B là bậc ba). Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q4": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $m \\ne 0.$",
+      "solution": "Điều kiện để phương trình là bậc hai là hệ số của $x^2$ khác $0$, tức $m \\ne 0$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q5": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $m \\ne \\frac{1}{3}.$",
+      "solution": "Điều kiện $1 - 3m \\ne 0 \\Leftrightarrow m \\ne \\frac{1}{3}$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q6": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $m \\ne \\{-1; 1\\}.$",
+      "solution": "Điều kiện $m^2 - 1 \\ne 0 \\Leftrightarrow m \\ne \\pm 1$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q7": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $m = 2.$",
+      "solution": "Phương trình bậc hai khi hệ số $x^3$ bằng $0$ và hệ số $x^2$ khác $0$: $4-m^2=0$ và $-(m+2)\\ne 0 \\Leftrightarrow m=2$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q8": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $1.$",
+      "solution": "Phương trình bậc nhất khi $m^2+2m-3=0$ và $-(m-1)\\ne 0 \\Leftrightarrow m\\in\\{-3;1\\}$ và $m\\ne 1 \\Rightarrow m=-3$. Có $1$ giá trị. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q9": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $m \\ge 2$ và $m \\ne 3.$",
+      "solution": "Điều kiện xác định $m-2\\ge 0\\Leftrightarrow m\\ge 2$, và hệ số $a\\ne 0\\Leftrightarrow \\sqrt{m-2}-1\\ne 0\\Leftrightarrow m\\ne 3$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q10": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $9.$",
+      "solution": "Điều kiện $m+3\\ne 0$ và $m-1\\ne 0 \\Leftrightarrow m\\ne -3, m\\ne 1$. Trong đoạn $[-5;5]$ có $11$ số nguyên, bỏ $-3$ và $1$ còn $9$ giá trị. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q11": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $1.$",
+      "solution": "Điều kiện $1-m^2>0\\Leftrightarrow -1<m<1$. Vì $m\\in\\mathbb{Z}$ nên chỉ có $m=0$ ($1$ giá trị). Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q12": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $P = -\\frac{1}{9}.$",
+      "solution": "Chuyển vế: $(1-9m^2)x^2 - 2(3m+1)x + 1 = 0$. Không là bậc hai khi $1-9m^2=0\\Leftrightarrow m=\\pm\\frac{1}{3}$. Tích $P=\\frac{1}{3}\\cdot(-\\frac{1}{3})=-\\frac{1}{9}$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q13": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $64.$",
+      "solution": "$\\Delta = b^2 - 4ac = (-2)^2 - 4\\cdot 3\\cdot(-5) = 4 + 60 = 64$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q14": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $30.$",
+      "solution": "$a=-1, b'=5, c=5 \\Rightarrow \\Delta' = b'^2 - ac = 5^2 - (-1)\\cdot 5 = 25 + 5 = 30$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q15": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $S = \\{-2; 4\\}.$ (lỗi in dấu, nghiệm đúng là $\\{2; 4\\}$)",
+      "solution": "$x^2 - 6x + 8 = 0 \\Leftrightarrow (x-2)(x-4)=0 \\Leftrightarrow x=2$ hoặc $x=4$, tập nghiệm đúng là $S=\\{2;4\\}$ (bản in gốc bị thừa dấu trừ ở đáp án C). Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q16": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $2.$",
+      "solution": "Vì $a = -3 < 0$ và $c = m^2+1 > 0$ nên $ac < 0$ với mọi $m$, suy ra phương trình luôn có $2$ nghiệm phân biệt. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q17": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $2.$",
+      "solution": "Vì $a = m^2-2m+2 = (m-1)^2+1 > 0$ và $c = -5 < 0$ nên $ac < 0$ với mọi $m$, suy ra phương trình luôn có $2$ nghiệm phân biệt. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q18": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $-3.$",
+      "solution": "Theo hệ thức Viète, tích hai nghiệm là $x_1x_2 = \\frac{c}{a} = \\frac{-6}{2} = -3$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q19": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $-9.$",
+      "solution": "$x^2-3x+2=0\\Leftrightarrow x_1=1, x_2=2$. Khi đó $x_1 - 5x_2 = 1 - 10 = -9$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q20": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $-1.$",
+      "solution": "Theo Viète: $x_1+x_2=-7$, $x_1x_2=-12$. Vậy $7(x_1+x_2)-4x_1x_2 = 7(-7)-4(-12) = -49+48 = -1$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q21": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $1.$",
+      "solution": "$(2x-1)(2x+1)-7x=1 \\Leftrightarrow 4x^2-7x-2=0 \\Leftrightarrow (4x+1)(x-2)=0 \\Rightarrow x_1=-\\frac{1}{4}, x_2=2$. Vậy $4x_1+x_2 = -1+2 = 1$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q22": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $-10.$",
+      "solution": "$(3x+2)^2-x(x-4)=28 \\Leftrightarrow 8x^2+16x-24=0 \\Leftrightarrow x^2+2x-3=0 \\Rightarrow x_1=-3, x_2=1$. Vậy $3x_1-|x_2| = -9-1 = -10$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q23": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $11.$",
+      "solution": "Theo Viète: $x_1+x_2=3$, $x_1x_2=-1$. Ta có $x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2 = 9 - 2(-1) = 11$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q24": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $\\frac{6}{5}.$",
+      "solution": "$x^2+2x-3=0 \\Rightarrow x_1=-3, x_2=1$. Thay vào: $E = \\frac{2(-3)(1)}{3(-3)+4(1)} = \\frac{-6}{-5} = \\frac{6}{5}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q25": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $20.$",
+      "solution": "Thay $x=2$: $4+2b+c-3=0 \\Rightarrow c=-1-2b$. Khi đó $P = 5(-1-2b)-b^2 = -(b+5)^2+20 \\le 20$. GTLN là $20$ khi $b=-5$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_01_425007_q26": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $0.$",
+      "solution": "Thay $x=-1$: $a+2+c=0 \\Rightarrow c=-a-2$. Khi đó $P = a^2 - 8(-a-2) = a^2+8a+16 = (a+4)^2 \\ge 0$. GTNN là $0$ khi $a=-4$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_02_425008_q27": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $72.$",
+      "solution": "Từ $\\frac{3}{x-2}=\\frac{6}{y-4}\\Rightarrow y-4=2(x-2)\\Rightarrow y=2x$. Thay vào $xy=18\\Rightarrow 2x^2=18\\Rightarrow x=3, y=6$ (do $x,y>0$). Vậy $A=2\\cdot 3^3+3\\cdot 6=54+18=72$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_03_425009_q1": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $m = 2.$",
+      "solution": "Thay $x=-1$: $m(-1)^2 - 3(-1) - 5 = 0 \\Leftrightarrow m + 3 - 5 = 0 \\Leftrightarrow m = 2$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_03_425009_q2": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $x = -1.$",
+      "solution": "Theo hệ thức Viète: $x_1x_2 = \\frac{-10}{2} = -5$. Với $x_1=5$ suy ra $x_2 = -1$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_03_425009_q3": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $m = 2.$",
+      "solution": "Thay $x=3$: $9 - 6(m-1) + m - 5 = 0 \\Leftrightarrow -5m + 10 = 0 \\Leftrightarrow m = 2$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_03_425009_q4": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $m = \\frac{5}{4}.$",
+      "solution": "Thay $x=-2$: $4(m^2+1) - 2(3m-4) + m - 11 = 0 \\Leftrightarrow 4m^2 - 5m + 1 = 0$. Tổng các giá trị $m$ là $\\frac{5}{4}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_03_425009_q5": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $m > \\frac{1}{3}.$",
+      "solution": "Phương trình vô nghiệm khi $\\Delta' = (-1)^2 - 3m < 0 \\Leftrightarrow 1 - 3m < 0 \\Leftrightarrow m > \\frac{1}{3}$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_03_425009_q6": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $2.$",
+      "solution": "Phương trình có nghiệm kép khi $\\Delta' = m^2 - 4 = 0 \\Leftrightarrow m = \\pm 2$. Có $2$ giá trị. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_03_425009_q7": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $m = \\frac{1}{2}.$",
+      "solution": "Nghiệm kép khi $\\Delta' = (m-1)^2 - m^2 = -2m + 1 = 0 \\Leftrightarrow m = \\frac{1}{2}$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_03_425009_q8": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $m = -3.$",
+      "solution": "Với $m = -3$, phương trình trở thành $-6x + 7 = 0$ có nghiệm duy nhất $x = \\frac{7}{6}$ (với $m=3$ thành $7=0$ vô nghiệm). Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_03_425009_q9": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $m > 0.$",
+      "solution": "Hai nghiệm trái dấu khi $ac < 0 \\Leftrightarrow 1\\cdot(-2023m) < 0 \\Leftrightarrow m > 0$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_02_03_425009_q10": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $4.$",
+      "solution": "Hai nghiệm trái dấu khi $ac < 0 \\Leftrightarrow (m-1)(m+4) < 0 \\Leftrightarrow -4 < m < 1$. Các giá trị nguyên: $m \\in \\{-3, -2, -1, 0\\}$ ($4$ giá trị). Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_8_03_01_425012_q1": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $-\\frac{1}{2}$.",
+      "solution": "Theo Viète: $S = 4$, $P = -8 \\Rightarrow \\frac{S}{P} = \\frac{4}{-8} = -\\frac{1}{2}$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_03_01_425012_q2": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $-9$.",
+      "solution": "Theo hệ thức Viète: $x_1 + x_2 = -\\frac{b}{a} = -9$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_8_03_01_425012_q3": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $-7$.",
+      "solution": "Theo Viète: $x_1x_2 = -\\frac{3}{2} \\Rightarrow 4x_1x_2 - 1 = 4\\cdot(-\\frac{3}{2}) - 1 = -7$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_03_01_425012_q4": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $\\frac{6}{5}$.",
+      "solution": "Theo Viète: $x_1+x_2=8$, $x_1x_2=10 \\Rightarrow T = \\frac{3(x_1+x_2)}{2x_1x_2} = \\frac{24}{20} = \\frac{6}{5}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_8_03_01_425012_q5": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $-30$.",
+      "solution": "Theo Viète: $x_1+x_2=3$, $x_1x_2=-\\frac{5}{4}$. Ta có $P = 8x_1x_2(x_1+x_2) = 8\\cdot(-\\frac{5}{4})\\cdot 3 = -30$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_8_03_01_425012_q6": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $-\\frac{2}{3}$.",
+      "solution": "Theo Viète: $x_1+x_2=2$, $x_1x_2=\\frac{1}{3}$. Ta có $(x_1-1)(x_2-1) = x_1x_2 - (x_1+x_2) + 1 = \\frac{1}{3} - 2 + 1 = -\\frac{2}{3}$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_03_03_425014_q3": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $\\frac{1}{5}$.",
+      "solution": "Thay $x=-1$: $2 - (k+3) - 4k + 2 = 0 \\Leftrightarrow 1 - 5k = 0 \\Leftrightarrow k = \\frac{1}{5}$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_8_03_03_425014_q4": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $8$.",
+      "solution": "Thay $x=1$: $1 - (5a-1) + 2a + 4 = 0 \\Leftrightarrow 6 - 3a = 0 \\Leftrightarrow a = 2$. Khi đó $x_1x_2 = 2a+4 = 8 \\Rightarrow x_2 = 8$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_8_03_03_425014_q5": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $2$.",
+      "solution": "Thay $x=1$: $m + (2m-1) - m + 3 = 0 \\Leftrightarrow 2m + 2 = 0 \\Leftrightarrow m_0 = -1$. Vậy $T = (-1)^2 + 1 = 2$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_8_03_03_425014_q6": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $(-4; -3)$.",
+      "solution": "Theo Viète: $\\frac{a-3b}{2}=1$ và $\\frac{4a-b}{2}=-2 \\Rightarrow \\begin{cases}a-3b=2\\\\4a-b=-4\\end{cases} \\Rightarrow a=-\\frac{14}{11}, b=-\\frac{12}{11}$. Khi đó $T = a^2+5b = -\\frac{464}{121} \\approx -3,83 \\in (-4;-3)$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_8_03_03_425014_q7": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $5$.",
+      "solution": "Với $m=1$: $-2x+2=0\\Rightarrow x=1\\in\\mathbb{Z}$ (nhận). Với $m\\ne 1$: $a+b+c=0\\Rightarrow x_1=1$, $x_2=\\frac{m+1}{m-1}=1+\\frac{2}{m-1}$. Để các nghiệm đều nguyên thì $(m-1)\\in\\{\\pm 1;\\pm 2\\}\\Rightarrow m\\in\\{-1;0;2;3\\}$. Tổng cộng có $5$ giá trị $m\\in\\{-1;0;1;2;3\\}$. Chọn A.",
+      "needsImageCheck": false
+    }
+  }
+}

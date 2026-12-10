@@ -1,1 +1,28 @@
-{}
+{
+  "bookId": "toan9_tap1",
+  "chapterIdx": 10,
+  "chapterTitle": "Chương 10. Đường tròn ngoại tiếp. Đường tròn nội tiếp",
+  "answers": {
+    "ex_10_02_02_425082_q1": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. Hình thang cân, hình chữ nhật, hình vuông.",
+      "solution": "Một tứ giác nội tiếp đường tròn khi và chỉ khi tổng hai góc đối bằng $180^\\circ$. Hình thang cân, hình chữ nhật và hình vuông đều thỏa mãn điều kiện này. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_10_02_02_425082_q2": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $105^\\circ$.",
+      "solution": "Vì tứ giác $MNPQ$ nội tiếp đường tròn $(O)$ nên $\\hat{M} + \\hat{P} = 180^\\circ \\Rightarrow \\hat{P} = 180^\\circ - 75^\\circ = 105^\\circ$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_10_02_02_425082_q3": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $6$ tứ giác.",
+      "solution": "Do $D, E$ thuộc đường tròn đường kính $BC$ nên $CD \\perp AB, BE \\perp AC$, suy ra $H$ là trực tâm $\\triangle ABC$ và $AF \\perp BC$. Có $6$ tứ giác nội tiếp: $ADHE, BDHF, CEHF, BCED, ABFE, ACDF$. Chọn B.",
+      "needsImageCheck": false
+    }
+  }
+}

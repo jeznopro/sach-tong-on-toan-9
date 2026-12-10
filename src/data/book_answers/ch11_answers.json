@@ -1,1 +1,21 @@
-{}
+{
+  "bookId": "toan9_tap1",
+  "chapterIdx": 11,
+  "chapterTitle": "Chương 11. Đa giác đều",
+  "answers": {
+    "ex_11_01_01_425092_q15": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $5$.",
+      "solution": "Số đường chéo của đa giác $n$ cạnh là $\\frac{n(n-3)}{2}$. Với ngũ giác ($n = 5$), số đường chéo là $\\frac{5 \\cdot 2}{2} = 5$ ($AC, AD, BD, BE, CE$). Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_11_01_01_425092_q16": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $12\\text{ cm}$.",
+      "solution": "Lục giác đều có $6$ cạnh bằng nhau nên chu vi là $6 \\cdot 2 = 12\\text{ cm}$. Chọn C.",
+      "needsImageCheck": false
+    }
+  }
+}

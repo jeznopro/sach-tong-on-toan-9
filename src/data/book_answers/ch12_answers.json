@@ -1,1 +1,798 @@
-{}
+{
+  "bookId": "toan9_tap1",
+  "chapterIdx": 12,
+  "chapterTitle": "Chương 12. Hình học trực quan",
+  "answers": {
+    "ex_12_01_01_425096_q1": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $S_{xq} = 2\\pi rl$.",
+      "solution": "Diện tích xung quanh hình trụ là $S_{xq} = 2\\pi rh = 2\\pi rl$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q2": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $S_{tp} = 2\\pi rl + 2\\pi r^2$.",
+      "solution": "Diện tích toàn phần hình trụ gồm diện tích xung quanh cộng hai đáy: $S_{tp} = 2\\pi rl + 2\\pi r^2$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q3": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $V_{(T)} = \\pi r^2 h$.",
+      "solution": "Thể tích khối trụ là $V_{(T)} = \\pi r^2 h$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q4": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $70\\pi\\ (\\text{cm}^2)$.",
+      "solution": "$S_{xq} = 2\\pi rh = 2\\pi \\cdot 5 \\cdot 7 = 70\\pi\\ (\\text{cm}^2)$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q5": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $6\\pi a^2$.",
+      "solution": "$S_{tp} = 2\\pi rl + 2\\pi r^2 = 2\\pi a(2a) + 2\\pi a^2 = 6\\pi a^2$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q6": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $\\pi a^3$.",
+      "solution": "Khối trụ có $r = a, h = a \\Rightarrow V = \\pi r^2 h = \\pi a^3$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q7": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $2\\sqrt{2}\\pi$.",
+      "solution": "Ta có $2\\pi r^2 = S_{tp} - S_{xq} = 4\\pi \\Rightarrow r = \\sqrt{2}$. Từ $2\\pi rh = 4\\pi \\Rightarrow h = \\sqrt{2}$. Vậy $V = \\pi r^2 h = 2\\sqrt{2}\\pi$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q8": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $V = 8\\pi$.",
+      "solution": "Quay quanh $MN$ nối trung điểm $AB, CD$: $r = \\frac{AB}{2} = 2$, $h = AD = 2 \\Rightarrow V = \\pi \\cdot 2^2 \\cdot 2 = 8\\pi$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q9": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $64\\pi\\ (\\text{cm}^2)$.",
+      "solution": "Quay quanh $MN$: $r = 4\\text{ cm}, h = 8\\text{ cm} \\Rightarrow S_{xq} = 2\\pi \\cdot 4 \\cdot 8 = 64\\pi\\ (\\text{cm}^2)$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q10": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $4\\text{ cm}$.",
+      "solution": "$S_{tp} = 2\\pi rh + 2\\pi r^2 = 120\\pi \\Rightarrow 12\\pi h + 72\\pi = 120\\pi \\Rightarrow h = 4\\text{ cm}$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q11": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $9\\text{ cm}$.",
+      "solution": "Với $l = h = 3r$: $V = \\pi r^2(3r) = 3\\pi r^3 = 81\\pi \\Rightarrow r = 3\\text{ cm} \\Rightarrow l = 9\\text{ cm}$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q12": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $12\\pi\\ (\\text{cm}^3)$.",
+      "solution": "$V = \\pi r^2 h = \\pi \\cdot 2^2 \\cdot 3 = 12\\pi\\ (\\text{cm}^3)$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q13": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $78\\pi\\ (\\text{cm}^2)$.",
+      "solution": "$S_{tp} = 2\\pi \\cdot 3 \\cdot 10 + 2\\pi \\cdot 3^2 = 60\\pi + 18\\pi = 78\\pi\\ (\\text{cm}^2)$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q14": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $126\\pi$.",
+      "solution": "$S_{xq} = 2\\pi \\cdot 7 \\cdot 9 = 126\\pi$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q15": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $120\\pi$.",
+      "solution": "$S_{tp} = 2\\pi \\cdot 5 \\cdot 7 + 2\\pi \\cdot 5^2 = 70\\pi + 50\\pi = 120\\pi$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q16": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $2\\text{ m}$.",
+      "solution": "Khoảng cách giữa trục và đường sinh chính là bán kính đáy $r$. Từ $\\pi r^2 = 4\\pi \\Rightarrow r = 2\\text{ m}$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q17": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $\\frac{\\pi}{4}\\ (\\text{dm}^3)$.",
+      "solution": "Đường kính $d = 1\\text{ dm} \\Rightarrow r = 0,5\\text{ dm}, h = 1\\text{ dm} \\Rightarrow V = \\pi (0,5)^2 \\cdot 1 = \\frac{\\pi}{4}\\ (\\text{dm}^3)$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q18": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $4a^2\\pi$.",
+      "solution": "Hình trụ có $r = a, h = a \\Rightarrow S_{tp} = 2\\pi a^2 + 2\\pi a^2 = 4\\pi a^2$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q19": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $\\frac{2}{\\sqrt{3}}\\pi a^2$.",
+      "solution": "Trong $\\triangle BCD$ vuông tại $C$: $CD = a, \\widehat{BDC}=30^\\circ \\Rightarrow BC = AD = a\\tan 30^\\circ = \\frac{a}{\\sqrt{3}}$. Quay quanh $AD$: $r = a, h = \\frac{a}{\\sqrt{3}} \\Rightarrow S_{xq} = 2\\pi rh = \\frac{2}{\\sqrt{3}}\\pi a^2$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q20": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. Bán kính đáy bằng ba lần đường sinh.",
+      "solution": "$\\frac{S_{tp}}{S_{xq}} = \\frac{2\\pi rl + 2\\pi r^2}{2\\pi rl} = 1 + \\frac{r}{l} = 4 \\Rightarrow r = 3l$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q21": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $2\\pi\\ (\\text{cm}^3)$.",
+      "solution": "Quay quanh $OO'$: $r = 1\\text{ cm}, h = 2\\text{ cm} \\Rightarrow V = \\pi \\cdot 1^2 \\cdot 2 = 2\\pi\\ (\\text{cm}^3)$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q22": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $1{,}6\\text{ m}$.",
+      "solution": "Cùng chiều cao $h$: $\\pi R^2 h = \\pi(1^2 + 1,2^2)h \\Rightarrow R = \\sqrt{2,44} \\approx 1,56\\text{ m}$ (gần nhất với $1,6\\text{ m}$). Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q23": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $1{,}8\\text{ m}$.",
+      "solution": "Cùng chiều cao $h$: $R = \\sqrt{1^2 + 1,5^2} = \\sqrt{3,25} \\approx 1,80\\text{ m}$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q24": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $\\frac{2}{3}$.",
+      "solution": "Cùng thể tích: $R_1^2 h_1 = R_2^2 h_2 \\Rightarrow \\left(\\frac{R_1}{R_2}\\right)^2 = \\frac{h_2}{h_1} = \\frac{4}{9} \\Rightarrow \\frac{R_1}{R_2} = \\frac{2}{3}$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q25": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $S_{tp} = 4\\pi$.",
+      "solution": "Quay quanh $MN$ nối trung điểm $AD, BC$: $r = \\frac{AD}{2} = 1$, $h = AB = 1 \\Rightarrow S_{tp} = 2\\pi \\cdot 1\\cdot 1 + 2\\pi \\cdot 1^2 = 4\\pi$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q26": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $24\\pi a^2$.",
+      "solution": "$\\triangle ABC$ vuông cân tại $B$ ($\\widehat{ACB}=45^\\circ$) nên $AB = BC = \\frac{2\\sqrt{3}a}{\\sqrt{2}} = \\sqrt{6}a$. Quay quanh $AB$: $r = h = \\sqrt{6}a \\Rightarrow S_{tp} = 4\\pi r^2 = 24\\pi a^2$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q27": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $S_{xq} = 4\\pi a^2$.",
+      "solution": "Pythagore: $BC = \\sqrt{AC^2 - AB^2} = \\sqrt{5a^2 - a^2} = 2a$. Quay quanh $AB$: $r = 2a, h = a \\Rightarrow S_{xq} = 2\\pi(2a)(a) = 4\\pi a^2$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q28": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $9\\pi a^3$.",
+      "solution": "Quay quanh $AD$: $r = AB = 3a, h = AD = a \\Rightarrow V = \\pi (3a)^2 a = 9\\pi a^3$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q29": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $\\pi a^3$.",
+      "solution": "Quay quanh $MN$: $r = \\frac{AD}{2} = a, h = AB = a \\Rightarrow V = \\pi a^2 \\cdot a = \\pi a^3$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_01_425096_q30": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $V_1 = kV_2$.",
+      "solution": "Đặt $AB = a \\Rightarrow BC = ka$. Ta có $V_1 = \\pi (ka)^2 a = k^2\\pi a^3$ và $V_2 = \\pi a^2 (ka) = k\\pi a^3 \\Rightarrow V_1 = kV_2$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_02_425097_q7": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $R = h$.",
+      "solution": "$S_{tp} = 2S_{xq} \\Leftrightarrow 2\\pi Rh + 2\\pi R^2 = 4\\pi Rh \\Leftrightarrow R = h$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_02_425097_q12": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $6\\pi$.",
+      "solution": "Thiết diện qua trục là hình vuông $\\Rightarrow h = 2r$. Ta có $S_{xq} = 2\\pi r(2r) = 4\\pi r^2 = 4\\pi \\Rightarrow r = 1$. Khi đó $S_{tp} = 4\\pi + 2\\pi\\cdot 1^2 = 6\\pi$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_02_425097_q13": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $64\\pi\\text{ cm}^2$.",
+      "solution": "Thiết diện hình vuông $\\Rightarrow h = 2r = 8\\text{ cm}$. Vậy $S_{xq} = 2\\pi \\cdot 4 \\cdot 8 = 64\\pi\\text{ cm}^2$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_02_425097_q14": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $16\\pi\\ (\\text{cm}^3)$.",
+      "solution": "Thiết diện hình vuông $\\Rightarrow h = 2r = 4\\text{ cm}$. Vậy $V = \\pi \\cdot 2^2 \\cdot 4 = 16\\pi\\ (\\text{cm}^3)$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_02_425097_q15": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $2R^2\\sqrt{2}$.",
+      "solution": "Thiết diện qua trục là hình chữ nhật có hai cạnh $2R$ và $h = R\\sqrt{2} \\Rightarrow S = 2R \\cdot R\\sqrt{2} = 2R^2\\sqrt{2}$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_02_425097_q16": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $\\frac{69\\pi}{2}\\ (\\text{cm}^2)$.",
+      "solution": "Ta có $2Rh = 30$ và $2R + h = 13$ với $h > 2R \\Rightarrow h = 10\\text{ cm}, 2R = 3\\text{ cm} \\Rightarrow R = 1,5\\text{ cm}$. Khi đó $S_{tp} = 2\\pi Rh + 2\\pi R^2 = 30\\pi + 4,5\\pi = \\frac{69\\pi}{2}\\ (\\text{cm}^2)$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_02_425097_q17": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $\\frac{a}{2\\pi}$.",
+      "solution": "Đường sinh $l = 2a$ nên chu vi đáy bằng $a$: $2\\pi r = a \\Rightarrow r = \\frac{a}{2\\pi}$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_02_425097_q18": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $2\\pi^2$.",
+      "solution": "Cạnh hình vuông là $\\frac{8\\pi}{4} = 2\\pi \\Rightarrow h = 2\\pi$ và $2\\pi r = 2\\pi \\Rightarrow r = 1$. Thể tích $V = \\pi \\cdot 1^2 \\cdot 2\\pi = 2\\pi^2$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_02_425097_q19": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $4340\\text{ cm}^3$.",
+      "solution": "Hình hộp: $V_1 = 14 \\cdot 20 \\cdot 10 = 2800\\text{ cm}^3$. Nửa hình trụ ($r=7\\text{ cm}, h=20\\text{ cm}$, lấy $\\pi\\approx\\frac{22}{7}$): $V_2 = \\frac{1}{2}\\cdot\\frac{22}{7}\\cdot 7^2\\cdot 20 = 1540\\text{ cm}^3$. Tổng $V = 4340\\text{ cm}^3$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_01_02_425097_q20": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $7\\pi r^3$.",
+      "solution": "Thể tích trụ ngoài $V_1 = \\pi (2r)^2 (2r) = 8\\pi r^3$, lỗ khoan $V_2 = \\pi r^2 \\cdot r = \\pi r^3 \\Rightarrow V = 7\\pi r^3$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q1": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $5\\text{ cm}$.",
+      "solution": "$l = \\sqrt{r^2 + h^2} = \\sqrt{3^2 + 4^2} = 5\\text{ cm}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q2": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $15\\pi\\ (\\text{cm}^2)$.",
+      "solution": "$l = \\sqrt{3^2 + 4^2} = 5\\text{ cm} \\Rightarrow S_{xq} = \\pi rl = \\pi \\cdot 3 \\cdot 5 = 15\\pi\\ (\\text{cm}^2)$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q3": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $3a$.",
+      "solution": "$S_{xq} = \\pi al = 3\\pi a^2 \\Rightarrow l = 3a$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q4": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $S_{xq} = 15\\pi$.",
+      "solution": "$l = \\sqrt{3^2 + 4^2} = 5 \\Rightarrow S_{xq} = \\pi \\cdot 3 \\cdot 5 = 15\\pi$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q5": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $V = 12\\pi$.",
+      "solution": "Từ $\\pi \\cdot 3 \\cdot l = 15\\pi \\Rightarrow l = 5 \\Rightarrow h = \\sqrt{5^2 - 3^2} = 4$. Vậy $V = \\frac{1}{3}\\pi \\cdot 3^2 \\cdot 4 = 12\\pi$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q6": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $\\ell = \\sqrt{41}$.",
+      "solution": "Quay quanh $AB$: đường sinh là cạnh huyền $BC = \\sqrt{4^2 + 5^2} = \\sqrt{41}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q7": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $96\\pi\\ (\\text{cm}^2)$.",
+      "solution": "$S_{tp} = \\pi rl + \\pi r^2 = \\pi\\cdot 6\\cdot 10 + \\pi\\cdot 6^2 = 96\\pi\\ (\\text{cm}^2)$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q8": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $72\\pi\\ (\\text{cm}^3)$.",
+      "solution": "$r^2 = l^2 - h^2 = 9^2 - 3^2 = 72 \\Rightarrow V = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi \\cdot 72 \\cdot 3 = 72\\pi\\ (\\text{cm}^3)$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q9": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $16\\pi\\ (\\text{cm}^3)$.",
+      "solution": "$\\pi \\cdot 4 \\cdot l = 20\\pi \\Rightarrow l = 5 \\Rightarrow h = \\sqrt{5^2 - 4^2} = 3 \\Rightarrow V = \\frac{1}{3}\\pi \\cdot 4^2 \\cdot 3 = 16\\pi\\ (\\text{cm}^3)$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q10": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $24\\pi\\ (\\text{cm}^2)$.",
+      "solution": "$l = \\sqrt{3^2 + 4^2} = 5 \\Rightarrow S_{tp} = \\pi \\cdot 3 \\cdot 5 + \\pi \\cdot 3^2 = 24\\pi\\ (\\text{cm}^2)$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q11": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $2\\pi R^2$.",
+      "solution": "Bán kính đáy là $R$, đường sinh $l = 2R \\Rightarrow S_{xq} = \\pi R(2R) = 2\\pi R^2$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q12": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $h = 3\\sqrt{3}$.",
+      "solution": "Diện tích đáy $\\pi r^2 = 9\\pi \\Rightarrow r = 3 \\Rightarrow l = 2r = 6 \\Rightarrow h = \\sqrt{6^2 - 3^2} = 3\\sqrt{3}$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q13": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $S_{xq} = 6\\pi$.",
+      "solution": "Quay quanh $AC$: $r = AB = 2, h = AC = \\sqrt{5} \\Rightarrow l = \\sqrt{4 + 5} = 3 \\Rightarrow S_{xq} = \\pi \\cdot 2 \\cdot 3 = 6\\pi$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q14": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $16\\pi\\text{ dm}^3$.",
+      "solution": "$\\pi r^2 = 16\\pi \\Rightarrow r = 4$; $\\pi rl = 20\\pi \\Rightarrow l = 5 \\Rightarrow h = 3 \\Rightarrow V = \\frac{1}{3}\\pi \\cdot 16 \\cdot 3 = 16\\pi\\text{ dm}^3$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q15": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $V = 96\\pi\\ (\\text{cm}^3)$.",
+      "solution": "$\\pi r^2 = \\frac{3}{5}\\pi rl \\Rightarrow r = \\frac{3}{5}l \\Rightarrow l = \\frac{5}{3}\\cdot 6 = 10\\text{ cm} \\Rightarrow h = \\sqrt{10^2 - 6^2} = 8\\text{ cm}$. Vậy $V = \\frac{1}{3}\\pi \\cdot 36 \\cdot 8 = 96\\pi\\ (\\text{cm}^3)$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q16": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $V = \\frac{4\\pi\\sqrt{5}}{3}$.",
+      "solution": "$\\pi r^2 = 10\\pi - 6\\pi = 4\\pi \\Rightarrow r = 2$; $\\pi rl = 6\\pi \\Rightarrow l = 3 \\Rightarrow h = \\sqrt{5} \\Rightarrow V = \\frac{1}{3}\\pi \\cdot 4 \\cdot \\sqrt{5} = \\frac{4\\pi\\sqrt{5}}{3}$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q17": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $4\\ (\\text{cm})$.",
+      "solution": "$S_{xq} = \\pi \\cdot \\frac{1}{2} \\cdot l = 2\\pi \\Rightarrow l = 4\\text{ cm}$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q18": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $V = 96\\pi$.",
+      "solution": "Từ $S_{xq}=\\pi\\cdot 6\\cdot l=60\\pi\\Rightarrow l=10\\Rightarrow h=\\sqrt{10^2-6^2}=8$. Vậy $V=\\frac{1}{3}\\pi\\cdot 6^2\\cdot 8=96\\pi$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q19": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $\\frac{8\\pi a^2}{3}$.",
+      "solution": "Quay $\\triangle ABC$ vuông cân tại $A$ quanh $AB$: $r=AC=2a, h=AB=2a\\Rightarrow V=\\frac{1}{3}\\pi(2a)^2(2a)=\\frac{8\\pi a^3}{3}$ (bản in gốc viết nhầm $a^2$ thay vì $a^3$ ở đáp án C). Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q20": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $\\pi a^2\\sqrt{2}$.",
+      "solution": "Tam giác vuông cân có cạnh huyền $a\\sqrt{2}$ nên mỗi cạnh góc vuông bằng $a$. Khi quay quanh một cạnh góc vuông: $r=a, l=a\\sqrt{2}\\Rightarrow S_{xq}=\\pi a^2\\sqrt{2}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q21": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $\\pi a^2$.",
+      "solution": "$\\triangle ABC$ vuông tại $B$, $AB=a, \\hat{A}=30^\\circ\\Rightarrow r=BC=a\\tan 30^\\circ=\\frac{a}{\\sqrt{3}}, l=AC=\\frac{2a}{\\sqrt{3}}$. Vậy $S_{tp}=\\pi r(l+r)=\\pi\\frac{a}{\\sqrt{3}}\\cdot\\frac{3a}{\\sqrt{3}}=\\pi a^2$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q22": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. hình nón.",
+      "solution": "Khi quay đường gấp khúc $BCA$ quanh cạnh góc vuông $AB$ ta nhận được một hình nón tròn xoay (mặt xung quanh và đáy). Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q23": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. khối nón.",
+      "solution": "Khi quay cả miền tam giác vuông $ABC$ quanh cạnh góc vuông $AB$ ta nhận được một khối nón. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q24": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $\\pi a^3$.",
+      "solution": "Trong $\\triangle ABC$ vuông tại $A$: $AC=\\frac{AB}{\\tan 60^\\circ}=\\frac{a\\sqrt{3}}{\\sqrt{3}}=a$. Quay quanh $AC$: $r=a\\sqrt{3}, h=a\\Rightarrow V=\\frac{1}{3}\\pi(3a^2)a=\\pi a^3$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q25": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $\\frac{a\\sqrt{3}}{4}$.",
+      "solution": "Hình nón sinh bởi tam giác đều cạnh $a$ có $r=\\frac{a}{2}, l=a\\Rightarrow S_{tp}=\\pi\\frac{a}{2}(a+\\frac{a}{2})=\\frac{3}{4}\\pi a^2$. Mặt cầu: $4\\pi R^2=\\frac{3}{4}\\pi a^2\\Rightarrow R=\\frac{a\\sqrt{3}}{4}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q26": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $\\frac{\\pi a^2}{2}$.",
+      "solution": "Hình nón có $r=\\frac{a}{2}, l=a\\Rightarrow S_{xq}=\\pi rl=\\frac{\\pi a^2}{2}$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q27": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $\\frac{a\\sqrt{3}}{2}$.",
+      "solution": "Tam giác đều cạnh $2a$ có $r=a, l=2a, h=a\\sqrt{3}$. Khoảng cách từ tâm đáy đến đường sinh là $d=\\frac{r\\cdot h}{l}=\\frac{a\\cdot a\\sqrt{3}}{2a}=\\frac{a\\sqrt{3}}{2}$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q28": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $V = 3\\pi a^3$.",
+      "solution": "Góc ở đỉnh $60^\\circ\\Rightarrow$ nửa góc ở đỉnh $30^\\circ\\Rightarrow r=\\frac{l}{2}, h=\\frac{l\\sqrt{3}}{2}$. Từ $S_{xq}=\\pi\\frac{l^2}{2}=6\\pi a^2\\Rightarrow l=2\\sqrt{3}a, r=\\sqrt{3}a, h=3a$. Vậy $V=\\frac{1}{3}\\pi(3a^2)(3a)=3\\pi a^3$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q29": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $6\\pi\\sqrt{3}\\ (\\text{cm}^3)$.",
+      "solution": "Nửa góc ở đỉnh $60^\\circ\\Rightarrow l=\\frac{r}{\\sin 60^\\circ}=\\frac{3}{\\frac{\\sqrt{3}}{2}}=2\\sqrt{3}\\text{ cm}$. Vậy $S_{xq}=\\pi\\cdot 3\\cdot 2\\sqrt{3}=6\\pi\\sqrt{3}\\text{ cm}^2$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q30": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $V = \\frac{4\\pi a^3}{3}$.",
+      "solution": "Quay quanh $AB$: $r=AC=2a, h=AB=a\\Rightarrow V=\\frac{1}{3}\\pi(2a)^2 a=\\frac{4\\pi a^3}{3}$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_01_425100_q31": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $S = 200\\pi\\text{ cm}^2$.",
+      "solution": "Góc giữa đường sinh và đáy là $60^\\circ\\Rightarrow r=\\frac{h}{\\tan 60^\\circ}=10\\text{ cm}, l=20\\text{ cm}$. Vậy $S_{xq}=\\pi\\cdot 10\\cdot 20=200\\pi\\text{ cm}^2$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_02_425101_q7": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $20\\text{ cm}$.",
+      "solution": "Khi trải mặt xung quanh hình nón thành hình quạt tròn thì bán kính hình quạt chính bằng độ dài đường sinh của hình nón: $l = 20\\text{ cm}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_02_425101_q8": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $V = \\frac{\\pi a^3\\sqrt{3}}{3}$.",
+      "solution": "$\\beta=30^\\circ, l=2a\\Rightarrow r=l\\sin 30^\\circ=a, h=l\\cos 30^\\circ=a\\sqrt{3}$. Vậy $V=\\frac{1}{3}\\pi a^2\\cdot a\\sqrt{3}=\\frac{\\pi a^3\\sqrt{3}}{3}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_02_425101_q9": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $\\frac{\\pi a^3}{3}$.",
+      "solution": "Góc ở đỉnh $90^\\circ\\Rightarrow$ nửa góc ở đỉnh $45^\\circ\\Rightarrow h=r=a\\Rightarrow V=\\frac{1}{3}\\pi a^2\\cdot a=\\frac{\\pi a^3}{3}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_02_425101_q10": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $\\frac{1}{8}$.",
+      "solution": "Vì $h_2=2h_1$ và $l_2=2l_1$ nên $r_2=\\sqrt{l_2^2-h_2^2}=2r_1$. Do đó $\\frac{V_1}{V_2}=\\left(\\frac{1}{2}\\right)^3=\\frac{1}{8}$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_02_425101_q11": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $3\\sqrt{2}\\pi a^2\\ (\\text{cm}^2)$.",
+      "solution": "Thiết diện qua trục là tam giác vuông cân có $h=r$ nên diện tích $S=\\frac{1}{2}(2r)h=r^2=3a^2\\Rightarrow r=a\\sqrt{3}, l=r\\sqrt{2}=a\\sqrt{6}$. Vậy $S_{xq}=\\pi rl=3\\sqrt{2}\\pi a^2$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_02_425101_q12": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $S_{xq} = 2\\pi a^2$.",
+      "solution": "Góc ở đỉnh $60^\\circ\\Rightarrow$ thiết diện qua trục là tam giác đều cạnh $2a$, nên $l=2a$. Vậy $S_{xq}=\\pi a(2a)=2\\pi a^2$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_02_425101_q13": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $S_{xq} = \\frac{\\pi a^2\\sqrt{2}}{4}$.",
+      "solution": "Thiết diện qua trục là tam giác vuông cân tại đỉnh có cạnh huyền $2r=a\\Rightarrow r=\\frac{a}{2}, l=\\frac{a}{\\sqrt{2}}$. Vậy $S_{xq}=\\pi\\frac{a}{2}\\cdot\\frac{a}{\\sqrt{2}}=\\frac{\\pi a^2\\sqrt{2}}{4}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_02_425101_q14": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $\\frac{\\pi a^3}{3}$.",
+      "solution": "Cạnh huyền $2r=2a\\Rightarrow r=a, h=a$. Vậy $V=\\frac{1}{3}\\pi a^2\\cdot a=\\frac{\\pi a^3}{3}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_02_425101_q15": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $\\frac{250\\sqrt{2}}{3}\\pi\\ (\\text{cm}^3)$.",
+      "solution": "Diện tích tam giác vuông cân $r^2=50\\Rightarrow r=h=5\\sqrt{2}\\text{ cm}$. Vậy $V=\\frac{1}{3}\\pi\\cdot 50\\cdot 5\\sqrt{2}=\\frac{250\\sqrt{2}}{3}\\pi\\ (\\text{cm}^3)$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_02_425101_q16": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $9\\pi\\left(1 + \\sqrt{2}\\right)$.",
+      "solution": "Diện tích thiết diện $r^2=9\\Rightarrow r=3, l=3\\sqrt{2}$. Vậy $S_{tp}=\\pi\\cdot 3(3+3\\sqrt{2})=9\\pi(1+\\sqrt{2})$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_02_425101_q17": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $\\left(2 + \\sqrt{2}\\right)\\pi$.",
+      "solution": "Diện tích thiết diện $r^2=\\sqrt{2}, l=r\\sqrt{2}\\Rightarrow S_{tp}=\\pi r^2(1+\\sqrt{2})=\\pi\\sqrt{2}(1+\\sqrt{2})=(2+\\sqrt{2})\\pi$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_02_425101_q18": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $V = 3\\pi$.",
+      "solution": "Thiết diện qua trục là tam giác đều có bán kính đường tròn nội tiếp $r_{nt}=1\\Rightarrow$ cạnh $2R=2\\sqrt{3}\\Rightarrow R=\\sqrt{3}, h=3$. Vậy $V=\\frac{1}{3}\\pi(\\sqrt{3})^2\\cdot 3=3\\pi$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_02_425101_q19": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $\\frac{4\\pi}{3}\\text{ cm}^3$.",
+      "solution": "Khối trụ và khối nón có cùng $r=1\\text{ cm}, h=2\\text{ cm}$. Thể tích còn lại là $V=V_{\\text{trụ}}-V_{\\text{nón}}=\\frac{2}{3}\\pi r^2 h=\\frac{4\\pi}{3}\\text{ cm}^3$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_02_02_425101_q20": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $\\frac{1750\\pi}{3}$.",
+      "solution": "Xô là hình nón cụt có $R=10\\text{ cm}, r=5\\text{ cm}, h=10\\text{ cm}$. Thể tích $V=\\frac{1}{3}\\pi h(R^2+r^2+Rr)=\\frac{1}{3}\\pi\\cdot 10(100+25+50)=\\frac{1750\\pi}{3}\\text{ cm}^3$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q1": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $12\\pi R^2$.",
+      "solution": "Diện tích mặt cầu: $S=4\\pi(R\\sqrt{3})^2=12\\pi R^2$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q2": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $V = \\frac{4\\pi R^3}{3}$.",
+      "solution": "Thể tích hình cầu bán kính $R$ là $V=\\frac{4}{3}\\pi R^3$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q3": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $4\\pi a^2$.",
+      "solution": "Đường kính $2a\\Rightarrow R=a\\Rightarrow S=4\\pi a^2$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q4": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $V = a^3$.",
+      "solution": "Đường chéo hình lập phương cạnh $x$ là $x\\sqrt{3}=a\\sqrt{3}\\Rightarrow x=a\\Rightarrow V=a^3$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q5": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $2\\sqrt{2}a^3$.",
+      "solution": "Đường chéo mặt đáy $AC=x\\sqrt{2}=2a\\Rightarrow x=a\\sqrt{2}\\Rightarrow V=(a\\sqrt{2})^3=2\\sqrt{2}a^3$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q6": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $V = 24\\sqrt{3}$.",
+      "solution": "Đường chéo $x\\sqrt{3}=6\\Rightarrow x=2\\sqrt{3}\\Rightarrow V=(2\\sqrt{3})^3=24\\sqrt{3}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q7": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $120\\text{ cm}^3$.",
+      "solution": "Thể tích hình hộp chữ nhật là $V=3\\cdot 4\\cdot 10=120\\text{ cm}^3$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q8": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $V = 4a^3\\sqrt{5}$.",
+      "solution": "Chiều cao $AA'=\\sqrt{A'B^2-AB^2}=\\sqrt{9a^2-4a^2}=a\\sqrt{5}$. Thể tích $V=(2a)^2\\cdot a\\sqrt{5}=4a^3\\sqrt{5}$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q9": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $2\\sqrt{2}a^3$.",
+      "solution": "Mặt chéo $ACC'A'$ có diện tích $x\\cdot x\\sqrt{2}=2\\sqrt{2}a^2\\Rightarrow x=a\\sqrt{2}\\Rightarrow V=2\\sqrt{2}a^3$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q10": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $\\sqrt{a^2 + b^2 + c^2}$.",
+      "solution": "Độ dài đường chéo hình hộp chữ nhật kích thước $a,b,c$ là $d=\\sqrt{a^2+b^2+c^2}$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q11": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $V = 6a^3$.",
+      "solution": "$AA'=\\sqrt{AC'^2-AB^2-AD^2}=\\sqrt{14a^2-a^2-4a^2}=3a\\Rightarrow V=a\\cdot 2a\\cdot 3a=6a^3$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q12": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $8a^3$.",
+      "solution": "$AA'=\\sqrt{A'C^2-AB^2-BC^2}=\\sqrt{21a^2-a^2-4a^2}=4a\\Rightarrow V=a\\cdot 2a\\cdot 4a=8a^3$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q13": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $108\\text{ cm}^3$.",
+      "solution": "$AA'=\\sqrt{9^2-3^2-6^2}=\\sqrt{36}=6\\text{ cm}\\Rightarrow V=3\\cdot 6\\cdot 6=108\\text{ cm}^3$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q14": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $\\frac{9}{4}$.",
+      "solution": "$V_{\\text{trụ}}=\\pi r^2(3r)=3\\pi r^3$, $V_{\\text{cầu}}=\\frac{4}{3}\\pi r^3\\Rightarrow \\frac{V_{\\text{trụ}}}{V_{\\text{cầu}}}=\\frac{3}{4/3}=\\frac{9}{4}$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q15": {
+      "type": "mcq",
+      "correctAnswer": "A",
+      "shortAnswer": "A. $\\frac{1}{4}\\pi d^3$.",
+      "solution": "Hình trụ có bán kính $r=\\frac{d}{2}$, chiều cao $h=d\\Rightarrow V_{\\text{trụ}}=\\pi\\left(\\frac{d}{2}\\right)^2 d=\\frac{1}{4}\\pi d^3$. Chọn A.",
+      "needsImageCheck": false
+    },
+    "ex_12_03_02_425105_q19": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $8\\pi a^2\\text{ cm}^2$.",
+      "solution": "Diện tích toàn bộ gồm mặt xung quanh hình trụ $2\\pi a(2a)=4\\pi a^2$ và hai nửa mặt cầu khoét rỗng $4\\pi a^2$, tổng bằng $8\\pi a^2\\text{ cm}^2$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_04_02_425109_q10": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $64\\text{ cm}^2$.",
+      "solution": "Ta có $l=\\frac{3}{2}R, r=\\frac{3}{4}R$. Diện tích toàn phần nón là $\\pi r(l+r)=\\frac{27}{16}\\pi R^2$. Tổng diện tích $\\left(4+\\frac{27}{16}\\right)\\pi R^2=\\frac{91}{16}\\pi R^2=91\\Rightarrow \\pi R^2=16\\Rightarrow S_{\\text{cầu}}=4\\pi R^2=64\\text{ cm}^2$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_04_02_425109_q11": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $9\\pi(\\sqrt{5} + 2)\\text{ cm}^2$.",
+      "solution": "Thể tích $V=\\frac{2}{3}\\pi R^3+\\frac{1}{3}\\pi R^2(2R)=\\frac{4}{3}\\pi R^3=36\\pi\\Rightarrow R=3\\text{ cm}$. Đường sinh nón $l=\\sqrt{3^2+6^2}=3\\sqrt{5}\\text{ cm}$. Diện tích bề mặt $S=2\\pi R^2+\\pi Rl=18\\pi+9\\sqrt{5}\\pi=9\\pi(\\sqrt{5}+2)\\text{ cm}^2$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_04_02_425109_q12": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $8$.",
+      "solution": "Tỉ số cần tìm là $\\frac{\\pi(r_2^2-r_1^2)h}{\\pi r_1^2 h}=\\frac{(3r_1)^2-r_1^2}{r_1^2}=8$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_04_02_425109_q13": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $906,9\\text{ (cm}^3\\text{)}$.",
+      "solution": "Bán kính $r=5\\text{ cm}$, chiều cao mỗi nón $h=5\\tan 60^\\circ=5\\sqrt{3}\\text{ cm}$, chiều cao trụ $H=10\\sqrt{3}\\text{ cm}$. Phần ngoài hai nón chiếm $\\frac{2}{3}V_{\\text{trụ}}=\\frac{2}{3}\\pi\\cdot 25\\cdot 10\\sqrt{3}\\approx 906,9\\text{ cm}^3$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_04_02_425109_q14": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $\\frac{1225\\pi}{3}\\text{ (cm}^3\\text{)}$.",
+      "solution": "Cốc hình nón cụt: $V=\\frac{1}{3}\\pi h(R^2+r^2+Rr)=\\frac{1}{3}\\pi\\cdot 7(10^2+5^2+10\\cdot 5)=\\frac{1225\\pi}{3}\\text{ cm}^3$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_04_02_425109_q15": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $2,7\\text{ cm}$.",
+      "solution": "Mực nước sau khi thả bằng đường kính bi $2r$: $\\pi(5,4)^2\\cdot 4,5+\\frac{4}{3}\\pi r^3=\\pi(5,4)^2(2r)\\Leftrightarrow \\frac{4}{3}r^3-58,32r+131,22=0$. Với $0<r<4,5$ ta tìm được $r=2,7\\text{ cm}$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_04_02_425109_q16": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $24$ lần.",
+      "solution": "Thể tích ca bán cầu $V_{\\text{ca}}=\\frac{2}{3}\\pi\\cdot 3^3=18\\pi\\text{ cm}^3$. Thể tích thùng trụ $V_{\\text{thùng}}=\\pi\\cdot 12^2\\cdot 3=432\\pi\\text{ cm}^3$. Số lần múc là $\\frac{432\\pi}{18\\pi}=24$ lần. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_04_02_425109_q17": {
+      "type": "mcq",
+      "correctAnswer": "C",
+      "shortAnswer": "C. $\\frac{5}{9}$.",
+      "solution": "Cốc trụ có bán kính $r$, chiều cao $H=6r\\Rightarrow V_{\\text{trụ}}=6\\pi r^3$. Viên bi: $V_{\\text{cầu}}=\\frac{4}{3}\\pi r^3$. Khối nón có chiều cao $h=6r-2r=4r\\Rightarrow V_{\\text{nón}}=\\frac{4}{3}\\pi r^3$. Nước còn lại $6\\pi r^3-\\frac{8}{3}\\pi r^3=\\frac{10}{3}\\pi r^3$, tỉ số $\\frac{10/3}{6}=\\frac{5}{9}$. Chọn C.",
+      "needsImageCheck": false
+    },
+    "ex_12_04_02_425109_q18": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $1$.",
+      "solution": "$S_1=3\\cdot 4\\pi r^2=12\\pi r^2$. Hình trụ có chiều cao $h=6r\\Rightarrow S_2=2\\pi r(6r)=12\\pi r^2$. Tỉ số $\\frac{S_1}{S_2}=1$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_04_02_425109_q19": {
+      "type": "mcq",
+      "correctAnswer": "B",
+      "shortAnswer": "B. $1070,8\\text{ cm}^3$.",
+      "solution": "Hình trụ ngoài có $R=6,6\\text{ cm}, H=13,2\\text{ cm}$. Hai nửa hình cầu trong ghép thành hình cầu bán kính $r=\\frac{13,2-2}{2}=5,6\\text{ cm}$. Lượng thủy tinh $V=\\pi(6,6)^2(13,2)-\\frac{4}{3}\\pi(5,6)^3\\approx 1070,8\\text{ cm}^3$. Chọn B.",
+      "needsImageCheck": false
+    },
+    "ex_12_04_02_425109_q20": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $48\\pi\\text{ (m}^2\\text{)}$.",
+      "solution": "Đường sinh trụ $l=4r$. Thể tích $V=\\frac{4}{3}\\pi r^3+\\pi r^2(4r)=\\frac{16}{3}\\pi r^3=\\frac{128\\pi}{3}\\Rightarrow r=2\\text{ m}, l=8\\text{ m}$. Diện tích mặt ngoài $S=4\\pi r^2+2\\pi rl=16\\pi+32\\pi=48\\pi\\text{ m}^2$. Chọn D.",
+      "needsImageCheck": false
+    },
+    "ex_12_04_02_425109_q21": {
+      "type": "mcq",
+      "correctAnswer": "D",
+      "shortAnswer": "D. $170\\text{ dm}^3$.",
+      "solution": "Mỗi chiếc kem gồm hình nón cụt ($h=7,2; R=3,2; r=0,8$) và nửa hình cầu ($R=3,2$): $V_1=\\frac{1}{3}\\pi(7,2)(3,2^2+0,8^2+3,2\\cdot 0,8)+\\frac{2}{3}\\pi(3,2)^3\\approx 169,96\\text{ cm}^3$. Với $1000$ chiếc cần $169,96\\text{ dm}^3\\approx 170\\text{ dm}^3$. Chọn D.",
+      "needsImageCheck": false
+    }
+  }
+}
